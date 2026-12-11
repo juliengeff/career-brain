@@ -11,14 +11,9 @@ A [Growth Leaps](https://www.growth-leaps.com) project ·
 
 ## Install (paid Claude plan)
 
-```
-/plugin marketplace add juliengeff/career-brain
-/plugin install career-brain@growth-leaps
-```
+In Claude, open Customize → Plugins, find **Career Brain** in Discover, and select Add. Until the directory listing is live, choose Add → Add marketplace and enter the repository name shown at the top of this page, then add Career Brain from the Growth Leaps marketplace.
 
-Then, in a folder Claude can access, say **"set up my Career Brain"** and answer
-the coach's questions. After that: **"coach me"**, **"fix my resume"**,
-**"rewrite my LinkedIn"**, or **"prep me for an interview."**
+Then, in a folder Claude can access, say **"set up my Career Brain"** and answer the coach's questions. After that: **"coach me"**, **"fix my resume"**, **"rewrite my LinkedIn"**, or **"prep me for an interview"**.
 
 ## What's inside
 
