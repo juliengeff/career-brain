@@ -1,7 +1,6 @@
-#!/usr/bin/env python3
 """Convert a ChatGPT data export into one Markdown file per career or hobby conversation.
 Raw output for a career-coaching plugin: nothing written here is a verified fact.
-Usage: python import_chatgpt.py SOURCE [--out DIR] [--keywords FILE] [--keep-all] [--force]
+Usage: run this file with SOURCE [--out DIR] [--keywords FILE] [--keep-all] [--force]
 SOURCE is the export .zip or a conversations.json. Files go to DIR/imported/chatgpt/.
 Only the active branch of each conversation is kept (edited messages leave side branches).
 Standard library only; no network; input files are never modified or deleted.

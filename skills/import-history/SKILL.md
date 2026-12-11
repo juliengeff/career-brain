@@ -53,17 +53,14 @@ Instant paths, in short:
 A full export is optional. It catches what the paste prompt missed: old chats, drafts in
 full, advice from years ago.
 
-- **ChatGPT**: run the converter on the ZIP (or on `conversations.json` from inside it):
-
-  ```
-  python "${CLAUDE_SKILL_DIR}/scripts/import_chatgpt.py" <export.zip> --out "Career Brain"
-  ```
-
-  It writes one Markdown file per career- or hobby-related conversation to
-  `Career Brain/imported/chatgpt/`, plus an index. The filter uses a built-in list of
-  English, French and Portuguese words; `--keywords <file>` adds the user's own words
-  (one per line) and `--keep-all` converts everything. Existing files are kept unless
-  `--force`. The script reads locally, deletes nothing, and needs only Python.
+- **ChatGPT**: run the import script in this skill's scripts folder on the export ZIP
+  (or on the conversations file from inside it), with the output folder set to the
+  user's Career Brain folder. It writes one Markdown file per career- or hobby-related
+  conversation to `Career Brain/imported/chatgpt/`, plus an index. The filter uses a
+  built-in list of English, French and Portuguese words; the script's keywords option
+  adds the user's own words from a file (one per line), and its keep-all option converts
+  everything. Existing files are kept unless the force option is given. The script reads
+  locally, deletes nothing, and needs nothing installed beyond what runs the plugin.
   Then mine the index and the files, newest first.
 - **Claude, Gemini**: no converter. Copy the conversation files from the export into
   `Career Brain/imported/<tool>/` and read them in parts, keeping to chats whose title or

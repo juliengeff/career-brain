@@ -113,14 +113,14 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(lines[0], "# Rewrite my resume summary")
         self.assertEqual(lines[1], "")
         self.assertEqual(lines[2], '- Source: ChatGPT export, conversation "Rewrite my resume summary"')
-        self.assertRegex(lines[3], r"^- Date: 2025-03-12 · last message 2025-03-12$")
+        self.assertEqual(lines[3], "- Date: 2025-03-12 · last message 2025-03-12")
         self.assertEqual(lines[4], "- Messages: 4")
         self.assertTrue(lines[5].startswith("- Matched: "))
         self.assertEqual(lines[6], "- Status: raw import. Nothing in this file is a verified fact.")
         self.assertEqual(lines[7], "")
         self.assertEqual(lines[8], "---")
         self.assertEqual(lines[9], "")
-        self.assertRegex(lines[10], r"^\*\*You · 2025-03-12 \d\d:\d\d\*\*$")
+        self.assertRegex(lines[10], r"\A\*\*You · 2025-03-12 \d\d:\d\d\*\*\Z")
 
     def test_image_part_skipped(self):
         run([FIXTURE, "--out", self.out])
