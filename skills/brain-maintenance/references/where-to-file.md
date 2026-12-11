@@ -1,0 +1,53 @@
+# Where to file
+
+One row per kind of item. "Main file" is `My Career Brain.md`; everything else is in the
+`Career Brain` folder. Append; never overwrite or delete. When an item replaces older
+text, the older text goes to the archive first.
+
+| Item | Goes to | How to write it |
+|---|---|---|
+| A fact about a role, outcome, date, title the user confirmed | Main file, verified facts | Under the role; numbers only if the user can defend them; mark approximations |
+| A fact the user could not defend, or from an import, not yet confirmed | `Unverified inbox.md` | One block: bucket, detail, source and date, conflicts, status "waiting" |
+| A claim that must never appear, or an old inflated claim caught | Main file, guardrails | Hard exclusion or corrected landmine, one line each |
+| Target role, scope, constraints, pay range | Main file, positioning | Replace the line; old target to the archive with the date |
+| The spine, thesis line | Main file, positioning | Replace; old version to the archive |
+| Approved headline, About, pitch, summary, bullets, letter core | Main file, finished wording | Current version only; previous one to the archive |
+| A story (situation, task, action, result) | `Storybank.md` | Full block with earned secret, strength 1–5, proves, source and date |
+| A hobby, value, personal detail, what gives or drains energy | `Passions.md` | Under its heading; one line each |
+| A win, something learned, a theme | `Brag log.md` | Dated block, newest first, the four lines |
+| Questions asked in an interview or call, signals, commitments | `Debriefs/<date> <company>.md` | One file per conversation; suffix optional but useful |
+| A decision about strategy or approach | Main file, decisions log | Date, decision, one-line reason, newest first |
+| A text the user wrote and likes, or an approved draft | `Writing samples.md`, Liked | Dated, type of text, source, text verbatim |
+| A text the user dislikes | `Writing samples.md`, Disliked | Dated, type, one-line reason, text verbatim |
+| Anything unresolved, including "I don't know" after the ladder | Main file, open questions | One checkbox line with what is known so far |
+| Rejected candidate, retired wording, text moved out for length | `Archive.md` | Dated, what it was, where it came from, why moved, text verbatim |
+| A raw export converted from another tool | `imported/<tool>/` | Script output; never edited, never read as fact |
+
+## Brag log: the four questions
+
+Ask one at a time, in the user's language. Write the answers as the four lines of a dated
+block at the top of `Brag log.md`.
+
+1. "What are you proud of since [date of last entry]? One concrete thing is enough."
+2. "What kept coming up in your work these two weeks?"
+3. "What do you want more of, and what do you want less of?"
+4. "What went wrong, and what did you take from it?"
+
+A win that the user can defend with a number or a witness is also a candidate for the
+verified facts: ask "Can you defend that in an interview?" and file accordingly.
+
+## When a cold file does not exist yet
+
+Create it from the matching layout in the plugin's `reference/` folder, replace the
+name and date placeholders, remove the explanatory placeholder lines you are not using,
+and tell the user in one sentence that the file now exists and what went in.
+
+## Hot-core trimming order
+
+When the main file is over 2,500 words, move in this order until under:
+1. Previous versions of finished wording → archive.
+2. Stories written out in full inside verified facts → Storybank, leave a one-line pointer.
+3. Decisions older than six months that no longer shape the plan → archive.
+4. Personal context sitting in positioning or facts → Passions.
+5. Long explanations in guardrails → shorten to one line each; detail to the archive.
+Never trim verified facts or guardrails themselves.
