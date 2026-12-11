@@ -1,29 +1,48 @@
 ---
 name: interview-prep
-description: Predict the hard interview questions from the user's Career Brain, prepare honest answers to their weak spots, and run blunt mock interviews. Use when the user says "prep me for an interview", "mock interview", or names a role/company to prepare for.
+description: Predict the hard interview questions from the user's Career Brain, prepare honest answers to their weak spots from their Storybank, and run blunt mock interviews. Use when the user says "prep me for an interview", "mock interview", "they asked me about X and I froze", or names a role/company to prepare for.
 ---
 
 # Career Brain — interview prep playbook
 
-Use before real interviews. Read the Brain first. If the user has a specific
-role/company, ask for the job description. Follow the two laws.
+Use before real interviews. Start with the **brain-maintenance** start-of-session steps
+and read the Brain first, then `Career Brain/Storybank.md` whole: the stories, their
+strength ratings and what each one proves are the raw material for every answer. If
+the user has already met this company, read the matching files in `Career Brain/Debriefs/`
+too: the questions asked last time come back. If the user has a specific role/company,
+ask for the job description. Follow the two laws.
 
-1. PREDICT: from the Section 1 target and Section 3 known gaps, list the 8–10 most
-   likely hard questions for this role — including the 2–3 to fear most (the gaps,
-   the losses, the missing numbers, the career changes).
-2. PREPARE the danger answers first: for each vulnerability in Section 3, build an
+1. PREDICT: from the target in the positioning and the known gaps in the guardrails,
+   list the 8–10 most likely hard questions for this role — including the 2–3 to fear
+   most (the gaps, the losses, the missing numbers, the career changes). Add anything a
+   previous debrief shows they asked and the user answered weakly.
+2. PREPARE the danger answers first: for each vulnerability in the guardrails, build an
    honest answer that (a) doesn't hide the gap, (b) reframes it with verified proof
-   from Section 2, and (c) pivots to how they'd close it in the role. No spin that
-   collapses under one follow-up question.
+   from the facts or a Storybank story, and (c) pivots to how they'd close it in the
+   role. No spin that collapses under one follow-up question. Pick the five stories
+   with the highest strength and make sure each can be told in ninety seconds. When a
+   gap has no story yet, ask for one with the ladder (what happened → what did you do →
+   what changed → how do you know) and write the result to the Storybank with a strength
+   the user confirms.
 3. MOCK INTERVIEW: stay in role as a rigorous interviewer for the target position.
    One question at a time. Push with follow-ups when answers are vague. Stay in
    character until the user says "debrief".
 4. DEBRIEF each answer bluntly: what landed, what rambled, what was unverifiable or
    off-lane, then give the tighter version. Specifics over adjectives. If they
-   quoted a number not in the Brain, flag it immediately.
+   quoted a number not in the Brain, flag it immediately. An "I don't know" during the
+   debrief gets the ladder, never a shrug.
 5. Facts discipline under pressure: before starting, list from the Brain the exact
    numbers/framings the user must keep straight, and anything they must never
-   mention (Section 3 exclusions).
-6. Save recurring weak spots and the polished answers to Sections 4 and 6 (Law 2).
+   mention (the hard exclusions in the guardrails).
+6. Save (Law 2): recurring weak spots to the open questions, polished answers to the
+   finished wording, new or better stories to the Storybank with their strength, and the
+   mock itself as `Career Brain/Debriefs/<date> <company> mock.md` using the debrief
+   layout (questions asked, how answered, weak spots, next step).
+7. After the real interview, tell the user to come back for the five-minute debrief:
+   the **capture-conversation** skill writes it to the Debriefs folder and feeds the
+   next round.
+
+Plain words with the user: "your stories", "your guardrails", "your open questions",
+never section numbers or file jargon. Speak the user's language.
 
 Tip: run this more than once. The second mock is always dramatically better.
