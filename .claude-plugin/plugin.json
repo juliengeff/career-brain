@@ -1,15 +1,19 @@
 {
   "name": "career-brain",
-  "version": "2.0.0",
-  "description": "An AI career coach that remembers your real career history and never invents facts. Helps with positioning, resume, LinkedIn, and interview prep — built only from verified, defensible facts.",
+  "version": "2.0.1",
+  "displayName": "Career Brain — AI career coach",
+  "description": "AI career coach for job seekers: resume, cover letter, LinkedIn profile and interview prep built from your real career history. Keeps a private memory of your facts and never invents anything about you.",
   "author": {
     "name": "Growth Leaps",
     "email": "julien@growth-leaps.com",
     "url": "https://www.growth-leaps.com"
   },
+  "supportUrl": "https://www.growth-leaps.com/career-brain.html",
+  "documentationUrl": "https://www.growth-leaps.com/career-brain-setup.html",
+  "privacyPolicyUrl": "https://github.com/juliengeff/career-brain#privacy",
   "homepage": "https://www.growth-leaps.com/career-brain.html",
   "repository": "https://github.com/juliengeff/career-brain",
   "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
-  "keywords": ["career", "resume", "linkedin", "interview-prep", "coaching"]
+  "keywords": ["career-coach","job-search","resume","cover-letter","linkedin","interview-prep","career-change","ats","networking","coaching"]
 }

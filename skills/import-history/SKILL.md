@@ -60,7 +60,7 @@ full, advice from years ago.
   built-in list of English, French and Portuguese words; the script's keywords option
   adds the user's own words from a file (one per line), and its keep-all option converts
   everything. Existing files are kept unless the force option is given. The script reads
-  locally, deletes nothing, and needs nothing installed beyond what runs the plugin.
+  locally, deletes nothing, and needs nothing extra on your computer.
   Then mine the index and the files, newest first.
 - **Claude, Gemini**: no converter. Copy the conversation files from the export into
   `Career Brain/imported/<tool>/` and read them in parts, keeping to chats whose title or

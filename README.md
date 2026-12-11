@@ -10,16 +10,17 @@ A [Growth Leaps](https://www.growth-leaps.com) project ·
 
 Once Career Brain is part of your Claude, open a folder Claude can work in and say **"set up my Career Brain"**. The coach interviews you and writes your Brain file. After that: **"coach me"**, **"fix my resume"**, **"rewrite my LinkedIn"**, or **"prep me for an interview"**. The beginner setup guide linked above walks through every step with pictures.
 
-## What the coach can do
+## What you can ask for
 
-- **Career coach** — the blunt coaching persona and the two rules below.
-- **Setup interview** — builds your Brain from your real history, one question at a time, in short rounds you can pause and pick up later. "I don't know" is never taken as a no: the coach asks what happened, what you did, what changed and how you know.
-- **Resume coach** — audits and rebuilds your resume from verified facts only.
-- **LinkedIn coach** — rewrites your profile section by section.
-- **Interview prep** — predicts the hard questions, prepares honest answers from your stories, and runs mock interviews.
-- **Import history** — pulls what ChatGPT, Claude, Gemini, LinkedIn and other tools already know about your career, in minutes, as candidates you confirm one by one. A full export is optional; a small converter turns a ChatGPT export into readable notes.
-- **Capture a conversation** — turns a real interview or call into notes within minutes: the questions asked, the signals, the commitments, the stories you told. The default is a five-minute spoken debrief right after the call, so nothing needs recording.
-- **Brain maintenance** — the housekeeping behind every session: files what you confirmed, keeps the main file short, asks for your wins every two weeks, and once a quarter checks what Claude's own memory believes about you against your file.
+- **"Coach me"** — the blunt coaching persona and the two rules below.
+- **"Set up my Career Brain"** — builds your Brain from your real history, one question at a time, in short rounds you can pause and pick up later. "I don't know" is never taken as a no: the coach asks what happened, what you did, what changed and how you know.
+- **"Write my cover letter"** — drafts it from your verified facts, your stories and your own voice, never from invented claims.
+- **"Fix my resume"** — audits and rebuilds your resume from verified facts only.
+- **"Rewrite my LinkedIn"** — rewrites your profile section by section.
+- **"Prep me for an interview"** — predicts the hard questions, prepares honest answers from your stories, and runs mock interviews.
+- **"Import my history"** — pulls what ChatGPT, Claude, Gemini, LinkedIn and other tools already know about your career, in minutes, as candidates you confirm one by one. A full export is optional; a small converter turns a ChatGPT export into readable notes.
+- **"Capture this conversation"** — turns a real interview or call into notes within minutes: the questions asked, the signals, the commitments, the stories you told. The default is a five-minute spoken debrief right after the call, so nothing needs recording.
+- **"Update my Brain"** — the housekeeping behind every session: files what you confirmed, keeps the main file short, asks for your wins every two weeks, and once a quarter checks what Claude's own memory believes about you against your file.
 
 Your Brain has six parts: positioning and target, verified career facts, integrity guardrails, finished assets, strategy and decisions, open questions. It stays short enough to read at the start of every session.
 
