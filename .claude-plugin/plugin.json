@@ -9,6 +9,7 @@
   },
   "homepage": "https://www.growth-leaps.com/career-brain.html",
   "repository": "https://github.com/juliengeff/career-brain",
+  "icon": "./icon.png",
   "license": "MIT",
   "keywords": ["career", "resume", "linkedin", "interview-prep", "coaching"]
 }
