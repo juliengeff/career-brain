@@ -42,6 +42,10 @@ This repository is both a Claude plugin **marketplace** (`growth-leaps`) and the
 2. **The Brain is the memory; the chat is scratch paper.** Everything important
    lives in your Brain file, not the conversation.
 
+## Privacy
+
+Career Brain runs no server and collects nothing. Everything it writes — your "My Career Brain" file and its companion notes — stays in the folder you choose on your own computer. The plugin sends no data to Growth Leaps or to any third-party service; it only uses the Claude features and connectors you have enabled yourself. Delete the folder and nothing remains. Questions: julien@growth-leaps.com.
+
 ## License
 
 MIT
