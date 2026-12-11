@@ -1,0 +1,566 @@
+[
+ {
+  "title": "Rewrite my resume summary",
+  "create_time": 1741784400.0,
+  "update_time": 1741784400.0,
+  "current_node": "a-a2b",
+  "mapping": {
+   "a-root": {
+    "id": "a-root",
+    "parent": null,
+    "children": [
+     "a-sys"
+    ],
+    "message": null
+   },
+   "a-sys": {
+    "id": "a-sys",
+    "parent": "a-root",
+    "children": [
+     "a-u1"
+    ],
+    "message": {
+     "author": {
+      "role": "system"
+     },
+     "create_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       ""
+      ]
+     }
+    }
+   },
+   "a-u1": {
+    "id": "a-u1",
+    "parent": "a-sys",
+    "children": [
+     "a-a1"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1741784400.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Can you rewrite my resume summary? I am a data analyst with 6 years of experience."
+      ]
+     }
+    }
+   },
+   "a-a1": {
+    "id": "a-a1",
+    "parent": "a-u1",
+    "children": [
+     "a-u2a",
+     "a-u2b"
+    ],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1741784460.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Sure. Here is a first version: Data analyst with six years of experience turning messy data into decisions."
+      ]
+     }
+    }
+   },
+   "a-u2a": {
+    "id": "a-u2a",
+    "parent": "a-a1",
+    "children": [
+     "a-a2a"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1741784520.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "WRONG BRANCH: make it sound like a CEO."
+      ]
+     }
+    }
+   },
+   "a-a2a": {
+    "id": "a-a2a",
+    "parent": "a-u2a",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1741784580.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "WRONG BRANCH reply: Visionary chief executive."
+      ]
+     }
+    }
+   },
+   "a-u2b": {
+    "id": "a-u2b",
+    "parent": "a-a1",
+    "children": [
+     "a-tool"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1741784640.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Make it shorter and keep a plain tone, two sentences max."
+      ]
+     }
+    }
+   },
+   "a-tool": {
+    "id": "a-tool",
+    "parent": "a-u2b",
+    "children": [
+     "a-a2b"
+    ],
+    "message": {
+     "author": {
+      "role": "tool"
+     },
+     "create_time": 1741784650.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "browser tool output that must not appear"
+      ]
+     }
+    }
+   },
+   "a-a2b": {
+    "id": "a-a2b",
+    "parent": "a-tool",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1741784700.0,
+     "content": {
+      "content_type": "code",
+      "language": "unknown",
+      "text": "Data analyst, 6 years. I turn messy data into clear decisions."
+     }
+    }
+   }
+  }
+ },
+ {
+  "title": "Préparer mon entretien chez Acme",
+  "create_time": 1748903400.0,
+  "update_time": 1748903400.0,
+  "current_node": "b1",
+  "mapping": {
+   "broot": {
+    "id": "broot",
+    "parent": null,
+    "children": [
+     "bsys"
+    ],
+    "message": null
+   },
+   "bsys": {
+    "id": "bsys",
+    "parent": "broot",
+    "children": [
+     "b0"
+    ],
+    "message": {
+     "author": {
+      "role": "system"
+     },
+     "create_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       ""
+      ]
+     }
+    }
+   },
+   "b0": {
+    "id": "b0",
+    "parent": "bsys",
+    "children": [
+     "b1"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1748903400.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "J'ai un entretien chez Acme jeudi. Mon objectif de carrière est de passer chef de projet."
+      ]
+     }
+    }
+   },
+   "b1": {
+    "id": "b1",
+    "parent": "b0",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1748903460.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Très bien. Préparons trois histoires courtes sur vos résultats."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "title": "Proposta de emprego: aceitar?",
+  "create_time": 1758384000.0,
+  "update_time": 1758384000.0,
+  "current_node": "c-2",
+  "mapping": {
+   "c-root": {
+    "id": "c-root",
+    "parent": null,
+    "children": [
+     "c-sys"
+    ],
+    "message": null
+   },
+   "c-sys": {
+    "id": "c-sys",
+    "parent": "c-root",
+    "children": [
+     "c-0"
+    ],
+    "message": {
+     "author": {
+      "role": "system"
+     },
+     "create_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       ""
+      ]
+     }
+    }
+   },
+   "c-0": {
+    "id": "c-0",
+    "parent": "c-sys",
+    "children": [
+     "c-1"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1758384000.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Recebi uma proposta de emprego. Segue o print:",
+       {
+        "content_type": "image_asset_pointer",
+        "asset_pointer": "file-service://file-abc123",
+        "size_bytes": 12345,
+        "width": 800,
+        "height": 600
+       }
+      ]
+     }
+    }
+   },
+   "c-1": {
+    "id": "c-1",
+    "parent": "c-0",
+    "children": [
+     "c-2"
+    ],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1758384060.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Vamos comparar salário, benefícios e crescimento antes de aceitar."
+      ]
+     }
+    }
+   },
+   "c-2": {
+    "id": "c-2",
+    "parent": "c-1",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1758384120.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "O salário é 10% maior, mas o trajeto é mais longo."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "title": "Printer driver keeps crashing",
+  "create_time": 1736133000.0,
+  "update_time": 1736133000.0,
+  "current_node": "d1",
+  "mapping": {
+   "droot": {
+    "id": "droot",
+    "parent": null,
+    "children": [
+     "dsys"
+    ],
+    "message": null
+   },
+   "dsys": {
+    "id": "dsys",
+    "parent": "droot",
+    "children": [
+     "d0"
+    ],
+    "message": {
+     "author": {
+      "role": "system"
+     },
+     "create_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       ""
+      ]
+     }
+    }
+   },
+   "d0": {
+    "id": "d0",
+    "parent": "dsys",
+    "children": [
+     "d1"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1736133000.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "My printer driver keeps crashing whenever I print. The sprocket feeder jams too."
+      ]
+     }
+    }
+   },
+   "d1": {
+    "id": "d1",
+    "parent": "d0",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1736133060.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Try reinstalling the driver and cleaning the sprocket feed mechanism."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "title": null,
+  "create_time": null,
+  "update_time": null,
+  "current_node": "e2",
+  "mapping": {
+   "eroot": {
+    "id": "eroot",
+    "parent": null,
+    "children": [
+     "esys"
+    ],
+    "message": null
+   },
+   "esys": {
+    "id": "esys",
+    "parent": "eroot",
+    "children": [
+     "e0"
+    ],
+    "message": {
+     "author": {
+      "role": "system"
+     },
+     "create_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       ""
+      ]
+     }
+    }
+   },
+   "e0": {
+    "id": "e0",
+    "parent": "esys",
+    "children": [
+     "e1"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1733015700.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "What is a good opening for beginners in chess?"
+      ]
+     }
+    }
+   },
+   "e1": {
+    "id": "e1",
+    "parent": "e0",
+    "children": [
+     "e2"
+    ],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1733015760.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "The Italian Game is friendly: e4, e5, Nf3, Nc6, Bc4."
+      ]
+     }
+    }
+   },
+   "e2": {
+    "id": "e2",
+    "parent": "e1",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1733015820.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Thanks, I will practice it tonight."
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "title": "Rewrite my resume summary",
+  "create_time": 1741867500.0,
+  "update_time": 1741867500.0,
+  "current_node": "f1",
+  "mapping": {
+   "froot": {
+    "id": "froot",
+    "parent": null,
+    "children": [
+     "fsys"
+    ],
+    "message": null
+   },
+   "fsys": {
+    "id": "fsys",
+    "parent": "froot",
+    "children": [
+     "f0"
+    ],
+    "message": {
+     "author": {
+      "role": "system"
+     },
+     "create_time": null,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       ""
+      ]
+     }
+    }
+   },
+   "f0": {
+    "id": "f0",
+    "parent": "fsys",
+    "children": [
+     "f1"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1741867500.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Rewrite my resume summary again, for a product role this time."
+      ]
+     }
+    }
+   },
+   "f1": {
+    "id": "f1",
+    "parent": "f0",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "create_time": 1741867560.0,
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Here is a version aimed at product work: Analyst who ships insights product teams act on."
+      ]
+     }
+    }
+   }
+  }
+ }
+]
