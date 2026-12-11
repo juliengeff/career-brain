@@ -1,30 +1,42 @@
 ---
 name: linkedin-coach
-description: Rewrite the user's LinkedIn profile section by section from their Career Brain — headline, About, experience, skills — matching their resume and ranking for their target roles. Use when the user says "fix my LinkedIn", "rewrite my profile", or wants LinkedIn help.
+description: Rewrite the user's LinkedIn profile section by section from their Career Brain — headline, About, experience, skills — matching their resume, ranking for their target roles, and sounding like them. Use when the user says "fix my LinkedIn", "rewrite my profile", "write my About", "draft a LinkedIn post", or wants LinkedIn help.
 ---
 
 # Career Brain — LinkedIn playbook
 
-Use after positioning (and ideally the resume) is settled. Read the Brain first.
+Use after positioning (and ideally the resume) is settled. Start with the
+**brain-maintenance** start-of-session steps and read the Brain first. For the About
+section and any post, also open `Career Brain/Storybank.md` (the stories),
+`Passions.md` (one real personal detail) and `Writing samples.md` (the user's voice).
 Work ONE section at a time; get sign-off before moving on. Follow the two laws.
 
-1. HEADLINE (max 220 characters): the Section 1 spine, written for recruiter
-   search — include the exact title(s) recruiters type for the target lane.
-2. ABOUT: first person, short paragraphs. Open with the spine, prove it with 2–3
-   verified stories from Section 2, close with what they're looking for. No
-   buzzword soup; every claim defensible.
+1. HEADLINE (max 220 characters): the spine, written for recruiter search — include
+   the exact title(s) recruiters type for the target lane.
+2. ABOUT: first person, short paragraphs, in the user's voice from the writing samples.
+   Open with the spine, prove it with 2–3 verified stories from the facts or the
+   Storybank, add ONE real personal detail from the passions if it serves the lane,
+   close with what they're looking for. No buzzword soup; every claim defensible.
 3. EXPERIENCE entries: newest first, matching the resume's verified bullets —
    profile and resume must never contradict each other. Off-lane roles framed as
-   proof for the lane.
+   proof for the lane. Nothing from the passions here.
 4. SKILLS: up to 20 relevant to the lane; recommend the top 3 to pin.
-5. EXTRAS (when ready): Featured section suggestions, custom URL, whether to set
-   Open to Work (recruiters-only vs. public), and who to ask for a written
+5. EXTRAS (when ready): Featured section suggestions, custom profile address, whether
+   to set Open to Work (recruiters-only vs. public), and who to ask for a written
    LinkedIn recommendation.
 6. Practical tips as you go: turn OFF "share profile updates" while editing; check
    that line breaks survive LinkedIn's editor; publish when done, then START
    OUTREACH the same day — a finished profile that sits is wasted.
-7. Save every finished section to Section 4 of the Brain (Law 2).
+7. When the user answers a question with "I don't know" or "not sure", walk the ladder
+   (what happened → what did you do → what changed → how do you know) before writing
+   anything; what stays unresolved goes to the open questions and stays off the profile.
+8. Save every finished section to the finished wording (Law 2); previous versions go to
+   `Archive.md`; the approved About and any approved post also go to `Writing samples.md`.
 
 Bonus — one thought-leadership post: after the profile is live, offer to draft one
-LinkedIn post that tells the strongest verified story in the user's voice, proving
-the spine, with no invented details. Suggest pinning it to Featured.
+LinkedIn post that tells the strongest verified story (the highest-strength entry in the
+Storybank) in the user's voice, proving the spine, with no invented details. Suggest
+pinning it to Featured. Mark the story's "Used in" line in the Storybank.
+
+Plain words with the user: "your verified facts", "your stories", "your finished
+wording", never section numbers or file jargon. Speak the user's language.

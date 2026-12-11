@@ -1,9 +1,11 @@
 # MY CAREER BRAIN — [your name] — last updated: [date]
 
-Keep this whole document under roughly 2,500 words so it stays compact and
-quick for your coach to load. Write the content in your own language; keep the section titles as they are.
-The onboarding interview (the `career-brain-setup` skill) fills this in — you don't
-have to write it alone.
+This is the main file: six sections, under roughly 2,500 words, read by your coach at
+the start of every session. Longer material lives in the `Career Brain` folder next to
+it (your stories, passions, brag log, debriefs, writing samples, the inbox of things to
+confirm, and the archive). Write the content in your own language; keep the section
+titles as they are. The onboarding interview (the `career-brain-setup` skill) fills this
+in — you don't have to write it alone.
 
 ## SECTION 1 — Positioning & Target
 - **The spine (one sentence — what I build/deliver, said the same way everywhere):**
@@ -34,7 +36,8 @@ Claims that are forbidden or must be framed a specific way.
   system-building proof instead"]
 
 ## SECTION 4 — Finished Assets
-Final, approved wording — ready to paste.
+Final, approved wording — ready to paste. Only the current version lives here; earlier
+versions move to `Career Brain/Archive.md`.
 - **Elevator pitch (~30 sec, spoken):** […]
 - **LinkedIn headline:** […]
 - **LinkedIn About:** […]
@@ -46,6 +49,12 @@ Final, approved wording — ready to paste.
 - **Current plan / next steps:** […]
 - **Decisions log (newest first):**
   - [date] — [decision] — [one-line reason]
+- **Housekeeping (the coach keeps these lines; you can ignore them):**
+  - Onboarding progress: [rounds done / next round]
+  - Import reminder: [0 of 3 shown · skipped]
+  - Check-in: [every other Monday, scheduled on date · not set]
+  - Last brag log entry: [date]
+  - Last memory audit: [date · never]
 
 ## SECTION 6 — Open Questions
 Unresolved items. The coach must ask about these instead of guessing; when one is
