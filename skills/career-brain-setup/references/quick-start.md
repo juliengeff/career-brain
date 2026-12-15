@@ -80,7 +80,11 @@ correct it in one go, then we pick one target."
 5. Save once: the timeline to the verified facts, landmines to the guardrails, open rows to
    the open questions, the target to the positioning, the progress line "quick start,
    round 1 done; next: round 2". One line to the user: what was saved.
-6. **Time check, first of two.** Ask: "Roughly how many minutes since we started? I cannot
+6. **The scan offer**, right after the target is saved. Hand over to the **schedule-scan**
+   skill: it checks what this platform can do, asks its own short questions, and saves its
+   own line. A "no" costs nothing: it is written as "not wanted" and the offer is never
+   repeated unless the user asks.
+7. **Time check, first of two.** Ask: "Roughly how many minutes since we started? I cannot
    see a clock." At about 20 minutes or more, offer to stop here ("continue later");
    otherwise go on to round 2.
 
@@ -104,21 +108,29 @@ the one claim you would rather not have to defend."
    and one line of reason. Ask one thing: "True and defensible as written? Is that
    strength fair?" Leave "earned secret" empty; it is asked later. Never write it for them.
 4. **Time check, second of two.** Ask again: "About how long now?" At about 25 minutes or
-   more, save the story now and stop; the claim waits for the next time.
+   more, save the story now (to the Storybank, with the progress line "quick start: round 2,
+   the claim is still to ask") and stop; the claim waits for the next time.
 5. "On your old resume, your LinkedIn or anywhere else: which one claim, a number, a title
    or a scope, would you least like an interviewer to dig into? And what is the honest
    version?" One claim only. With an honest version, it goes to the guardrails as a
    corrected landmine; without one, to the open questions with what is known.
-6. Save once: the story to `Career Brain/Storybank.md` (created from its layout if it does
-   not exist yet, with source "quick start" and the date), the claim to the guardrails, the
-   progress line "quick start complete" with the date. One line to the user: what was saved.
+6. Go on to the close. Round 2 is saved there, in one save.
 
-## The close (one minute, no more questions)
+## The close (about one minute, one yes or no)
 
 1. Say, in the user's language: "Your Brain is usable. We fill the rest while you apply."
 2. Make Claude remember the essentials: state the five stable facts and write the "Remember
    this:" line (`references/remember-this-prompt.md`). The one yes or no question there
    is asked only when the session has no memory.
-3. Point to what comes next: "What do you want to do first: your resume, your LinkedIn, a
+3. Right after the five facts, one line: "Want a 10-minute check-in every other Monday to
+   keep filling your Brain? (yes/no)". On yes, when this session can create scheduled
+   tasks, create it exactly as in the Pitch and wrap round (`on-demand-rounds.md`, the
+   check-in step: same instruction, same warning about the computer being on). When it
+   cannot, say that the coach will catch up at the end of a session instead.
+4. Save once: the story to `Career Brain/Storybank.md` (created from its layout if it does
+   not exist yet, with source "quick start" and the date), the claim to the guardrails, the
+   answer on the Check-in line, the progress line "quick start complete" with the date.
+   One line to the user: what was saved.
+5. Point to what comes next: "What do you want to do first: your resume, your LinkedIn, a
    cover letter or interview prep? I will ask only for what is missing, five minutes at a
    time."

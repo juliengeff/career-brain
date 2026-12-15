@@ -62,7 +62,7 @@ The coach keeps these lines; you can ignore them.
 - **Onboarding progress:** [rounds done / next round · complete on date]
 - **Import step:** [pending · done on date · none]
 - **Exports waiting:** [tool and date requested · none]
-- **Scan:** [not offered · not wanted · schedule]
+- **Scan:** [not offered · not wanted · not possible here · scheduled · set up by hand]
 - **Check-in:** [every other Monday, scheduled on date · not set]
 - **Feedback offers:** [0 of 2 shown]
 - **Last brag log entry:** [date]

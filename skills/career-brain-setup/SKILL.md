@@ -21,7 +21,7 @@ the wording are in `references/quick-start.md`; read it at the start of each rou
 | Round | What | Time |
 |---|---|---|
 | 0 | What the user already has, and the import step: what their other tools know about them | about 5 min |
-| 1 | The timeline, drafted from their materials and corrected in one pass; then one target | about 10 min |
+| 1 | The timeline, drafted from their materials and corrected in one pass; then one target, and the offer of a job scan | about 10 min |
 | 2 | One strong story in three prompts, and the one claim they could not defend | about 10 min |
 
 Then say "Your Brain is usable. We fill the rest while you apply." Everything else is on
