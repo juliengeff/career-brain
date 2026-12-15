@@ -37,4 +37,6 @@ Career Brain runs no server and collects nothing. Everything it writes — your 
 
 ## License
 
-MIT · Questions: julien@growth-leaps.com
+PolyForm Noncommercial 1.0.0 — free for personal use; no commercial use or resale. See LICENSE.
+
+Questions: julien@growth-leaps.com
