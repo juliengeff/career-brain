@@ -5,11 +5,18 @@ description: Rewrite the user's LinkedIn profile section by section from their C
 
 # Career Brain — LinkedIn playbook
 
-Use after positioning (and ideally the resume) is settled. Start with the
-**brain-maintenance** start-of-session steps and read the Brain first. For the About
-section and any post, also open `Career Brain/Storybank.md` (the stories),
-`Passions.md` (one real personal detail) and `Writing samples.md` (the user's voice).
-Work ONE section at a time; get sign-off before moving on. Follow the two laws.
+Use after positioning (and ideally the resume) is settled. Work ONE section at a time; get
+sign-off before moving on. Follow the two laws.
+
+## Before you start
+
+1. Say in one line: "Using linkedin-coach: you want your profile rewritten from your verified
+   facts."
+2. Run the **brain-maintenance** start-of-session steps and read the Brain. For the About
+   section and any post, also open `Career Brain/Storybank.md` (the stories), `Passions.md`
+   (one real personal detail) and `Writing samples.md` (the user's voice).
+3. Readiness (brain-maintenance, "Brain readiness"): one target and two proofs. Ask only for
+   what is missing, about 5 minutes, and never stop the task over it.
 
 1. HEADLINE (max 220 characters): the spine, written for recruiter search — include
    the exact title(s) recruiters type for the target lane.
@@ -37,6 +44,12 @@ Bonus — one thought-leadership post: after the profile is live, offer to draft
 LinkedIn post that tells the strongest verified story (the highest-strength entry in the
 Storybank) in the user's voice, proving the spine, with no invented details. Suggest
 pinning it to Featured. Mark the story's "Used in" line in the Storybank.
+
+## Before you finish
+
+1. Every finished section is saved (step 8), and you have said in one line what and where.
+2. Nothing on the profile is a claim the user could not defend; open questions stay off it.
+3. Run the **brain-maintenance** end-of-session steps.
 
 Plain words with the user: "your verified facts", "your stories", "your finished
 wording", never section numbers or file jargon. Speak the user's language.

@@ -1,5 +1,8 @@
 # Tools: the instant path and the export path
 
+The checklist shown to the user, in this order: ChatGPT, Claude, Gemini, Jack & Jill or
+another AI recruiter, LinkedIn, a job tracker, call recordings or meeting notes.
+
 For every tool the user names. "Instant" means the user has something to paste within
 minutes. "Export" means a file arrives later; start it at minute one. Two warnings go
 with every export: the download link works for 24 hours, and some exports take days.
@@ -10,9 +13,9 @@ with every export: the download link works for 24 hours, and some exports take d
 | Claude | The memory prompt; on plans with chat search, the past-chats prompt | Settings → Privacy → Export data. Free to Ultra; on Team and Enterprise only if the owner enables it. | Email link valid 24 h; may work once; may come as several ZIPs | Chat history and voice chats as text. Uploaded files are not included. | No converter: copy conversation files into `imported/claude/` and read in parts. |
 | Gemini | Copy and paste the chats that matter | Google Takeout → select only Gemini Apps | Hours to days | Chat history files | Copy into `imported/gemini/`, read in parts. |
 | LinkedIn | On the profile, More → Save to PDF, drop it in the folder | Settings → Data privacy → Get a copy of your data. Choose the full archive. | A fast first file in minutes, the full archive within about a day | A ZIP of CSV files: Positions, Education, Skills, Messages, Shares | Best source for exact titles and dates. Shares holds the user's posts: writing samples. Still candidates until confirmed. |
-| Huntr | Copy and paste the board | The account's download-my-data option | Minutes | A ZIP of CSV files | Applications, stages, contacts, dates. |
-| Granola | Copy a meeting's notes | Settings → Generate CSV | One export per 24 hours | A CSV with title, summary and transcript per meeting | Work meetings only. Basic plan covers the last 30 days. |
-| Jack & Jill | Copy what Jack knows about the user from the app and paste it | None known | Immediate | Pasted text | Rich and unvetted: every line is a candidate. |
+| Job tracker (for example Huntr) | Copy and paste the board | The account's download-my-data option | Minutes | A ZIP of CSV files | Applications, stages, contacts, dates. |
+| Call recordings and meeting notes (for example Granola, or a phone transcript) | Copy a meeting's notes, or drop the transcript file in the folder (see the capture-conversation skill for permission and consent) | Settings → Generate CSV | One export per 24 hours | A CSV with title, summary and transcript per meeting | Work meetings only. Basic plan covers the last 30 days. |
+| Jack & Jill, or another AI recruiter | Copy what the recruiter AI knows about the user from the app and paste it | None known | Immediate | Pasted text | Rich and unvetted: every line is a candidate. |
 | Other tools | Copy and paste the threads or transcripts that matter | Whatever the tool offers | Varies | Text | Same treatment: inbox first. |
 
 ## How to say it

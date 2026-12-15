@@ -1,13 +1,15 @@
 ---
 name: brain-maintenance
-description: Keeps the user's Career Brain files in order. Run at the start of every career coaching session (find and load the main file and its companion folder) and at the end (save what happened, file each item where it belongs, keep the main file short, run the two-week brag-log check). Also for when the user says "tidy my Career Brain", "what did you save", "where does this go", "my Brain file is getting long", "audit what you remember about me", or when the coach cannot write to the user's folder and must hand back pending notes instead.
+description: Keeps the user's Career Brain files in order. Run at the start of every career coaching session (find and load the main file and its companion folder) and at the end (save what happened, file each item where it belongs, keep the main file short, run the two-week brag-log check). Also for when the user says "tidy my Career Brain", "what did you save", "where does this go", "my Brain file is getting long", "audit what you remember about me", or when the coach cannot write to the user's folder and must hand back pending notes instead. Also updates an older Brain file to the current version without touching the user's own words, keeps pay history out of every file, and checks that the Brain holds what a task needs before the task starts.
 ---
 
 # Career Brain — maintenance
 
 This skill is the housekeeping behind every other Career Brain skill. The coach runs
 the start-of-session steps before any coaching and the end-of-session steps before
-the last reply. The user never has to ask for either.
+the last reply. The user never has to ask for either. Run them quietly: say "Using
+brain-maintenance: <why>." only when the user asked for this skill by name, for example
+"tidy my Career Brain". The other skills open and close with these two blocks.
 
 Two laws apply here as everywhere: never invent a fact about the user; everything
 important is saved to the files, never left in the chat.
@@ -29,35 +31,130 @@ stored under a `.claude/` folder: cloud and remote sessions cannot write there.
 | `Career Brain/Archive.md` | Retired wording, rejected candidates, moved material | Only when the user asks about an old version |
 | `Career Brain/imported/<tool>/*.md` | Raw converted exports | Never read as facts; mined once into the inbox |
 
-Layouts for each file are in the plugin's `reference/` folder (`storybank-template.md`,
-`passions-template.md`, `brag-log-template.md`, `debrief-template.md`,
-`unverified-inbox-template.md`, `writing-samples-template.md`, `archive-template.md`).
-Create a companion file from its layout the first time something needs to go there.
-Say so in one line: "I started your Storybank file and saved this story there."
+The layout of each file is in this skill's `references/` folder: `main-file-layout.md`,
+`storybank-layout.md`, `passions-layout.md`, `brag-log-layout.md`, `debrief-layout.md`,
+`unverified-inbox-layout.md`, `writing-samples-layout.md`, `archive-layout.md`. Create a
+companion file from its layout the first time something needs to go there. Say so in
+one line: "I started your Storybank file and saved this story there."
 
 Full filing rules: `references/where-to-file.md`.
 
-## Start of session
+## The plugin version line
+
+The housekeeping block at the bottom of the main file has a line "Plugin version". Every
+time you write the main file, whatever the reason and whichever skill is running, write
+the running version on that line in the same write: the number is the first line of
+`references/current-version.md`. A new main file has the line from its very first save.
+Never leave it empty or out of date, and never lower it: if the file's number is higher
+than the running one, leave the line as it is. Do not mention it to the user, except in
+the one-line report after an update.
+
+## The update guardrail
+
+These rules cover every file the user owns: the main file and everything in the
+`Career Brain` folder. They hold in every skill, with no exceptions.
+
+- **Never overwrite, never re-create.** A layout creates a file that does not exist yet,
+  and nothing else. Before creating a file, look in the folder: if a file with that name
+  is there, open it and work in it. Never replace an existing file with a fresh one, with
+  a layout, or with a cleaned-up copy, and never start a file over because it looks old
+  or messy.
+- **Every write is read, change, write back.** Before changing a file, read it again from
+  the folder as it is now. Change only the lines that need changing and leave the rest
+  exactly as it is. Never write from what you remember of the file earlier in the
+  conversation: the user may have edited it since.
+- **A new version never rewrites the user's content.** When the plugin is newer than the
+  user's file, run the update in `references/migration.md`: back up first, add only what
+  is missing, change the version line, report in one line.
+- **Windows and long commands.** One file per write. Keep each command short, and never
+  chain several files into one long command. When a write fails, or the system complains
+  about a command or a path being too long or invalid, redo it one file at a time. Copy a
+  folder one file at a time.
+
+## Privacy rule: no pay history
+
+The Brain keeps one pay line: the floor and the target the user is aiming for, in the
+positioning. It never holds what the user earned or was raised to: no past or current
+salary, raise, bonus or equity figure, in any file, whether in a story, a debrief, the
+open questions, the inbox or the archive.
+
+- **Never write it.** When the user says a figure like that, leave it out, keep the rest of
+  the story or fact, and say in one line: "I left out your past pay. I only keep your
+  floor and target."
+- **Strip on sight.** When you find it in a file that is already written, remove only the
+  pay part, in the same read, change, write back, and say in one line what you removed and
+  from which file. It does not go to the archive.
+- **Raw imports** under `imported/` stay untouched; never mine pay history out of them.
+
+## Before you start: the start of session
 
 1. Find `My Career Brain.md` in the working folder and read it whole. If there is none,
-   stop and offer the **career-brain-setup** onboarding; do nothing else first.
-2. Check for a `Career Brain` folder. Note which companion files exist. Do not read the
+   stop and offer the **career-brain-setup** onboarding; do nothing else first. A file
+   that exists is never re-created.
+2. Version check. Compare the "Plugin version" line of the housekeeping block with the
+   running version (`references/current-version.md`). The same: go on. Missing or older:
+   run the update first (`references/migration.md`), before anything else, then go on.
+   Higher than the running one: change nothing and tell the user in one line that the
+   file comes from a newer version of the plugin; work as usual.
+3. Check for a `Career Brain` folder. Note which companion files exist. Do not read the
    cold files yet; open each one only when the work needs it (see the table).
-3. Look for a pending notes file (`Career Brain/Pending notes <date>.md`) or a pasted
+4. Look for a pending notes file (`Career Brain/Pending notes <date>.md`) or a pasted
    PENDING NOTES block. If there is one, file its items now, then tell the user what was
    filed and where (`references/pending-notes.md`).
-4. Check the housekeeping lines in the decisions section: onboarding progress, last brag
-   log entry, last memory audit. Note what is due; raise it at the end of the session
-   unless the user came in for exactly that.
-5. Check the open questions. If one of them blocks today's work, ask it first.
-6. Memory rule: whatever Claude's own memory says about the user, the Brain file wins.
+5. Check the housekeeping block at the bottom of the main file: onboarding progress,
+   last brag log entry, last memory audit. Note what is due; raise it at the end of the
+   session unless the user came in for exactly that. The "Exports waiting" line is the
+   exception: when it names a tool, ask once now, in one line, whether that export has
+   arrived. On yes, run the deep import in **import-history**; if the user has given up
+   on it, write "none" on the line. Never ask twice in one session.
+6. Check the open questions. If one of them blocks today's work, ask it first.
+7. Memory rule: whatever Claude's own memory says about the user, the Brain file wins.
    When memory and the file disagree, say so in one line and ask which is right. Never
    let a remembered fact into a draft without it being in the file.
 
+## Brain readiness: what each task needs
+
+The Brain does not have to be complete. It has to hold what the task in hand needs. Every
+task skill runs this check right after the start-of-session steps, and this is how the
+rounds left out of the Quick start get done: a few minutes, when a task asks for them.
+
+| Task | What the Brain must hold | The round that fills a gap (career-brain-setup) |
+|---|---|---|
+| Resume | One target, and verified facts for the last two roles | Target in full; Role by role |
+| Cover letter or outreach message | At least 2 stories, one target, and 1 writing sample | More stories; Target in full; Writing samples |
+| Interview prep | At least 3 stories, and the guardrails filled in | More stories; Guardrails |
+| LinkedIn profile | One target, and 2 proofs | Target in full; Role by role |
+| Job scan | One target | Round 1 of the Quick start |
+
+What counts:
+- **A story**: an entry in the Storybank whose strength the user confirmed.
+- **A proof**: a verified outcome in the verified facts, or a story, that the user can defend.
+- **A role with its facts**: title, dates, and what the user owned or built.
+- **The guardrails, filled in**: the part holds at least one line. When the user says there
+  is nothing to add, write "Nothing to add, said on <date>" so the question is not asked again.
+- **A writing sample**: any text of the user's own in the writing samples.
+
+The check:
+1. Count what the task needs. Open the Storybank or the writing samples only when the task
+   needs them.
+2. Everything is there: say nothing about it and go on.
+3. Something is missing: say in two lines what is missing and why this task needs it, and ask
+   for only that. For example: "For a cover letter I need two stories and one text of yours.
+   You have one story and no text yet. About 5 minutes to fill that? Or I go ahead with what
+   we have." Name only what is missing, never the whole list.
+4. Yes: run the matching round from career-brain-setup, only the part that covers the gap,
+   then go back to the task.
+5. No, or later: go on with what exists. A thin Brain never stops a task. Tell the user which
+   part of the draft rests on less, and write one line to the open questions, for example
+   "Cover letter written with one story and no writing sample, 2026-12-15". Ask again at most
+   once per session.
+
 ## During the session
 
-- Save as you go, after every confirmed fact, decision or approved draft. One line to
-  the user each time: what was saved, which file.
+- Save when an item is settled: a finished block, a confirmed story, a decision, an
+  approved draft. Never after each answer, and never wait for the end. In the Quick start
+  the rule is once per round and when the user pauses. One line to the user each time:
+  what was saved, which file. Nothing said before or after the save.
 - Resolve or log: when an item can be settled with one question, ask it now. When it
   cannot, write it to the open questions with what is known so far. Never leave it only
   in the chat, and never guess to close it.
@@ -67,7 +164,7 @@ Full filing rules: `references/where-to-file.md`.
 - Every draft the user edits and approves is appended to `Writing samples.md` under
   "Liked", dated, with the type of text.
 
-## End of session
+## Before you finish: the end of session
 
 Run these before the last reply, in this order, and report in a few plain lines.
 
@@ -89,7 +186,7 @@ Run these before the last reply, in this order, and report in a few plain lines.
 5. **Open questions.** Add anything new. Remove what was answered today and say where
    the answer went.
 6. **Update the "last updated" date** on the first line of the main file and the
-   housekeeping lines.
+   housekeeping lines, including "Plugin version".
 7. **Report**, in plain words, three to six lines: what was saved and where, what moved,
    what is due next. No section numbers, no file jargon beyond the file names.
 

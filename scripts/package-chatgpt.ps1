@@ -11,7 +11,7 @@ New-Item -ItemType Directory -Force $dist | Out-Null
 $zipPath = Join-Path $dist "career-brain-$version.zip"
 if (Test-Path $zipPath) { Remove-Item $zipPath -Force }
 
-$include = @('.claude-plugin', 'plugin.json', 'assets', 'skills', 'reference', 'README.md', 'LICENSE')
+$include = @('.claude-plugin', 'plugin.json', 'assets', 'skills', 'README.md', 'LICENSE')
 $files = foreach ($item in $include) {
     $p = Join-Path $root $item
     if (Test-Path $p -PathType Container) { Get-ChildItem $p -Recurse -File } else { Get-Item $p }

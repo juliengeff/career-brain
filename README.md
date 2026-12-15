@@ -8,18 +8,20 @@ A [Growth Leaps](https://www.growth-leaps.com) project ·
 
 ## Getting started
 
-Once Career Brain is part of your Claude, open a folder Claude can work in and say **"set up my Career Brain"**. The coach interviews you and writes your Brain file. After that: **"coach me"**, **"fix my resume"**, **"rewrite my LinkedIn"**, or **"prep me for an interview"**. The beginner setup guide linked above walks through every step with pictures.
+Once Career Brain is part of your Claude, open a folder Claude can work in and say **"set up my Career Brain"**. The coach runs a Quick start of about 25 minutes and writes your Brain file; the rest is filled in a few minutes at a time while you apply. After that: **"coach me"**, **"fix my resume"**, **"rewrite my LinkedIn"**, or **"prep me for an interview"**. The beginner setup guide linked above walks through every step with pictures.
 
 ## What you can ask for
 
 - **"Coach me"** — the blunt coaching persona and the two rules below.
-- **"Set up my Career Brain"** — builds your Brain from your real history, one question at a time, in short rounds you can pause and pick up later. "I don't know" is never taken as a no: the coach asks what happened, what you did, what changed and how you know.
+- **"Set up my Career Brain"** — a Quick start of about 25 minutes: your timeline drafted from what you already have, one target, one strong story. Then your Brain is usable, and the coach fills in the rest a few minutes at a time, when a task needs it. "I don't know" is never taken as a no: the coach asks what happened, what you did, what changed and how you know.
 - **"Write my cover letter"** — drafts it from your verified facts, your stories and your own voice, never from invented claims.
 - **"Fix my resume"** — audits and rebuilds your resume from verified facts only.
 - **"Rewrite my LinkedIn"** — rewrites your profile section by section.
 - **"Prep me for an interview"** — predicts the hard questions, prepares honest answers from your stories, and runs mock interviews.
 - **"Import my history"** — pulls what ChatGPT, Claude, Gemini, LinkedIn and other tools already know about your career, in minutes, as candidates you confirm one by one. A full export is optional; a small converter turns a ChatGPT export into readable notes.
 - **"Capture this conversation"** — turns a real interview or call into notes within minutes: the questions asked, the signals, the commitments, the stories you told. The default is a five-minute spoken debrief right after the call, so nothing needs recording.
+- **"Scan for roles for me"** — sets up a recurring search for roles that fit your target, where your assistant can run scheduled tasks. It tells you plainly when it cannot, and it only looks at LinkedIn together with you, in your own browser.
+- **"Send my feedback"** — a short report about how Career Brain worked for you. You read the exact text before anything leaves, it holds no career facts, and nothing is sent without your yes.
 - **"Update my Brain"** — the housekeeping behind every session: files what you confirmed, keeps the main file short, asks for your wins every two weeks, and once a quarter checks what Claude's own memory believes about you against your file.
 
 Your Brain has six parts: positioning and target, verified career facts, integrity guardrails, finished assets, strategy and decisions, open questions. It stays short enough to read at the start of every session.
@@ -31,10 +33,20 @@ Next to it, a Career Brain folder holds the longer material: your interview stor
 1. **Never let the AI invent anything about you.** If a fact isn't in your Brain, the coach asks. If you can't defend a claim in an interview, it doesn't go in.
 2. **The Brain is the memory; the chat is scratch paper.** Everything important lives in your Brain file, not the conversation. When Claude's own memory and your file disagree, the file wins and the coach tells you.
 
+## Updates
+
+**On Claude**, Career Brain updates itself. **On ChatGPT** it does not: when a newer version is announced, upload the new zip again, the same way as the first time. The old one is replaced.
+
+An update never touches your own files. At the start of your next session the coach saves a copy of your Brain file and your Career Brain folder in a Backups folder inside Career Brain, adds only what is new, and writes the new version number on a line at the end of your Brain file. It never rewrites your own words.
+
+On ChatGPT you may see the word "By" and your own name under Career Brain. That is only a label for a plugin added by hand. Nothing is wrong.
+
 ## Privacy
 
-Career Brain runs no server and collects nothing. Everything it writes — your Brain file and its companion notes — stays in the folder you choose on your own computer. The plugin sends no data to Growth Leaps or to any third-party service; it only uses the Claude features and connectors you have enabled yourself. Delete the folder and nothing remains.
+Career Brain runs no server and collects nothing on its own. Everything it writes — your Brain file and its companion notes — stays in the folder you choose on your own computer. The plugin sends no data to Growth Leaps or to any third-party service; it only uses the Claude features and connectors you have enabled yourself. The one exception is feedback you choose to send: you read the exact text first, it holds no career facts, and nothing is sent without your yes. Delete the folder and nothing remains.
 
 ## License
 
-MIT · Questions: julien@growth-leaps.com
+PolyForm Noncommercial 1.0.0 — free for personal use; no commercial use or resale. See LICENSE.
+
+Questions: julien@growth-leaps.com

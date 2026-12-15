@@ -11,7 +11,7 @@ original wording; do not summarize a number or a claim into something sharper.
 | Fact candidate | A company, title, date, location, outcome, number, education line | Main file, verified facts (numbers only if the user can defend them today) |
 | Story | A situation the user described: what happened, what they did, what came of it | `Storybank.md`, with strength and the earned secret asked for |
 | Past draft, verbatim | A resume summary, cover letter, LinkedIn text, email, bio the tool wrote or the user wrote | `Writing samples.md` if the user wrote it or still likes it; `Archive.md` otherwise, as material |
-| Decision or preference | What the user wanted, ruled out, chose; pay numbers; constraints | Main file, positioning or decisions log, dated |
+| Decision or preference | What the user wanted, ruled out, chose; the pay floor and target; constraints | Main file, positioning or decisions log, dated |
 | Advice received | Advice the user accepted or acted on | Main file, decisions log, as "advice taken, [date]" |
 | Contradiction | Two sources that disagree: two titles for one role, two dates, two numbers | Main file, open questions, both versions shown; or guardrails as a corrected landmine once settled |
 
@@ -36,6 +36,8 @@ with all sources listed.
 - Anything the other tool invented on its own: a number the user never said, a title
   the tool "improved". When unsure whether the user said it, mark the entry "tool's
   wording, not confirmed as the user's".
+- Pay history: what the user earned, was raised to or got as a bonus or equity. Skip it
+  and say so in one line. Only the pay floor and target are kept.
 - Private matters that have nothing to do with work or the user's interests. Say they
   were skipped; do not list them.
 - Other people's confidential information from meeting transcripts.
