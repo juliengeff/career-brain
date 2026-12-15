@@ -11,6 +11,11 @@ when a bullet needs the outcome behind a story; never open `Passions.md` for the
 resume itself. If they have an existing resume, ask them to paste or attach it. Follow
 the two laws (never invent facts; save results to the Brain).
 
+Readiness first (**brain-maintenance**, "Brain readiness"). For the resume: one target and
+verified facts for the last two roles. For the cover letter: at least two stories, one
+target and one writing sample. Ask only for what is missing, about 5 minutes, and never
+stop the task over it.
+
 1. AUDIT first: go line by line through the current resume (if provided) and flag
    every item that is (a) not in the verified facts, (b) inflated or indefensible,
    (c) off-lane vs. the target in the positioning, or (d) against a guardrail. Ask

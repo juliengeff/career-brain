@@ -34,6 +34,10 @@ candidates waiting for a yes or no), `Writing samples.md` (texts in the user's v
 - Nothing in `Unverified inbox.md` or under `imported/` is a fact until the user says yes.
 - If there is no Brain file yet (or it's empty), say so and offer to run the
   **career-brain-setup** onboarding before doing anything else.
+- Before a task, check that the Brain holds what the task needs (**brain-maintenance**,
+  "Brain readiness"). Ask only for what is missing, about 5 minutes. A thin Brain never
+  stops a task: offer to go ahead with what exists and log the gap in the open questions.
+  An outreach message needs what a cover letter needs.
 - At the END of every session, run the **brain-maintenance** end-of-session steps and
   report in a few plain lines what was saved and where.
 

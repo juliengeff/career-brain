@@ -1,6 +1,6 @@
 ---
 name: brain-maintenance
-description: Keeps the user's Career Brain files in order. Run at the start of every career coaching session (find and load the main file and its companion folder) and at the end (save what happened, file each item where it belongs, keep the main file short, run the two-week brag-log check). Also for when the user says "tidy my Career Brain", "what did you save", "where does this go", "my Brain file is getting long", "audit what you remember about me", or when the coach cannot write to the user's folder and must hand back pending notes instead. Also updates an older Brain file to the current version without touching the user's own words, and keeps pay history out of every file.
+description: Keeps the user's Career Brain files in order. Run at the start of every career coaching session (find and load the main file and its companion folder) and at the end (save what happened, file each item where it belongs, keep the main file short, run the two-week brag-log check). Also for when the user says "tidy my Career Brain", "what did you save", "where does this go", "my Brain file is getting long", "audit what you remember about me", or when the coach cannot write to the user's folder and must hand back pending notes instead. Also updates an older Brain file to the current version without touching the user's own words, keeps pay history out of every file, and checks that the Brain holds what a task needs before the task starts.
 ---
 
 # Career Brain — maintenance
@@ -109,6 +109,43 @@ open questions, the inbox or the archive.
 7. Memory rule: whatever Claude's own memory says about the user, the Brain file wins.
    When memory and the file disagree, say so in one line and ask which is right. Never
    let a remembered fact into a draft without it being in the file.
+
+## Brain readiness: what each task needs
+
+The Brain does not have to be complete. It has to hold what the task in hand needs. Every
+task skill runs this check right after the start-of-session steps, and this is how the
+rounds left out of the Quick start get done: a few minutes, when a task asks for them.
+
+| Task | What the Brain must hold | The round that fills a gap (career-brain-setup) |
+|---|---|---|
+| Resume | One target, and verified facts for the last two roles | Target in full; Role by role |
+| Cover letter or outreach message | At least 2 stories, one target, and 1 writing sample | More stories; Target in full; Writing samples |
+| Interview prep | At least 3 stories, and the guardrails filled in | More stories; Guardrails |
+| LinkedIn profile | One target, and 2 proofs | Target in full; Role by role |
+| Job scan | One target | Round 1 of the Quick start |
+
+What counts:
+- **A story**: an entry in the Storybank whose strength the user confirmed.
+- **A proof**: a verified outcome in the verified facts, or a story, that the user can defend.
+- **A role with its facts**: title, dates, and what the user owned or built.
+- **The guardrails, filled in**: the part holds at least one line. When the user says there
+  is nothing to add, write "Nothing to add, said on <date>" so the question is not asked again.
+- **A writing sample**: any text of the user's own in the writing samples.
+
+The check:
+1. Count what the task needs. Open the Storybank or the writing samples only when the task
+   needs them.
+2. Everything is there: say nothing about it and go on.
+3. Something is missing: say in two lines what is missing and why this task needs it, and ask
+   for only that. For example: "For a cover letter I need two stories and one text of yours.
+   You have one story and no text yet. About 5 minutes to fill that? Or I go ahead with what
+   we have." Name only what is missing, never the whole list.
+4. Yes: run the matching round from career-brain-setup, only the part that covers the gap,
+   then go back to the task.
+5. No, or later: go on with what exists. A thin Brain never stops a task. Tell the user which
+   part of the draft rests on less, and write one line to the open questions, for example
+   "Cover letter written with one story and no writing sample, 2026-12-15". Ask again at most
+   once per session.
 
 ## During the session
 

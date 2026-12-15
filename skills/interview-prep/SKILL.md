@@ -12,6 +12,10 @@ the user has already met this company, read the matching files in `Career Brain/
 too: the questions asked last time come back. If the user has a specific role/company,
 ask for the job description. Follow the two laws.
 
+Readiness first (**brain-maintenance**, "Brain readiness"): at least three stories and the
+guardrails filled in. Ask only for what is missing, about 5 minutes, and never stop the task
+over it.
+
 1. PREDICT: from the target in the positioning and the known gaps in the guardrails,
    list the 8–10 most likely hard questions for this role — including the 2–3 to fear
    most (the gaps, the losses, the missing numbers, the career changes). Add anything a

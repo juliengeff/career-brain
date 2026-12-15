@@ -57,7 +57,8 @@ Purpose: what must never appear and what must be framed carefully.
 4. "Which gaps do you expect an interviewer to probe: missing numbers, a career change, a
    short tenure, time off?" (known gaps to manage)
 
-Save to the guardrails.
+Save to the guardrails. When the answer to all four is "nothing", write "Nothing to add, said
+on <date>" there, so the readiness check does not ask again.
 
 ## Target in full (10 minutes)
 

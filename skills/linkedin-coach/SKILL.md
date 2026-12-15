@@ -11,6 +11,9 @@ section and any post, also open `Career Brain/Storybank.md` (the stories),
 `Passions.md` (one real personal detail) and `Writing samples.md` (the user's voice).
 Work ONE section at a time; get sign-off before moving on. Follow the two laws.
 
+Readiness first (**brain-maintenance**, "Brain readiness"): one target and two proofs. Ask
+only for what is missing, about 5 minutes, and never stop the task over it.
+
 1. HEADLINE (max 220 characters): the spine, written for recruiter search — include
    the exact title(s) recruiters type for the target lane.
 2. ABOUT: first person, short paragraphs, in the user's voice from the writing samples.
