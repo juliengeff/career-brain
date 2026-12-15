@@ -101,7 +101,10 @@ open questions, the inbox or the archive.
    filed and where (`references/pending-notes.md`).
 5. Check the housekeeping block at the bottom of the main file: onboarding progress,
    last brag log entry, last memory audit. Note what is due; raise it at the end of the
-   session unless the user came in for exactly that.
+   session unless the user came in for exactly that. The "Exports waiting" line is the
+   exception: when it names a tool, ask once now, in one line, whether that export has
+   arrived. On yes, run the deep import in **import-history**; if the user has given up
+   on it, write "none" on the line. Never ask twice in one session.
 6. Check the open questions. If one of them blocks today's work, ask it first.
 7. Memory rule: whatever Claude's own memory says about the user, the Brain file wins.
    When memory and the file disagree, say so in one line and ask which is right. Never
@@ -109,8 +112,10 @@ open questions, the inbox or the archive.
 
 ## During the session
 
-- Save as you go, after every confirmed fact, decision or approved draft. One line to
-  the user each time: what was saved, which file.
+- Save when an item is settled: a finished block, a confirmed story, a decision, an
+  approved draft. Never after each answer, and never wait for the end. In the Quick start
+  the rule is once per round and when the user pauses. One line to the user each time:
+  what was saved, which file. Nothing said before or after the save.
 - Resolve or log: when an item can be settled with one question, ask it now. When it
   cannot, write it to the open questions with what is known so far. Never leave it only
   in the chat, and never guess to close it.

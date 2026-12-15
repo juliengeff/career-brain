@@ -1,6 +1,6 @@
 ---
 name: import-history
-description: Pulls what the user's other tools already know about their career into the Career Brain, as candidates to confirm. Use when the user says "import my ChatGPT history", "import from Claude", "bring in my LinkedIn data", "I have an export", "what do my other AI tools know about me", or says yes to the setup's import reminder. Covers the fast paste path (a prompt the user runs in ChatGPT or Claude and pastes back), the slow full exports from ChatGPT, Claude, Gemini, LinkedIn, Huntr and Granola, the ChatGPT export converter script, and the one-at-a-time review of the Unverified inbox.
+description: Pulls what the user's other tools already know about their career into the Career Brain, as candidates to confirm. Use when the user says "import my ChatGPT history", "import from Claude", "bring in my LinkedIn data", "I have an export", "what do my other AI tools know about me", or names tools in the setup's import step. Covers the fast paste path (a prompt the user runs in ChatGPT or Claude and pastes back), the slow full exports from ChatGPT, Claude, Gemini, LinkedIn, Huntr and Granola, the ChatGPT export converter script, and the one-at-a-time review of the Unverified inbox.
 ---
 
 # Career Brain — import history
@@ -23,21 +23,28 @@ over memory. Two laws: never invent a fact; nothing important stays only in the 
    by email, some within minutes, some after days. Say which ones to expect and the two
    warnings: the download link is valid for 24 hours, and ChatGPT's can take up to
    seven days.
-3. **Mine the paste** into the six buckets and write them to the inbox
-   (`references/mining.md`).
-4. **Review the inbox**, one item at a time, yes or no. Confirmed items move to the right
-   file; rejected ones go to the archive with the reason. Stop whenever the user wants;
-   the inbox keeps.
+3. **Mine in one pass** into the six buckets (`references/mining.md`): read what came back
+   once, write every candidate to the inbox in a single save, and say in one line how many
+   went where. No second pass over the same source, no questions about it, no long
+   back-and-forth. The same goes for what the user's AI already remembers about them: ask
+   once, take what comes back.
+4. **Review the inbox** when the user has time, never inside the Quick start (its timeline
+   table is the first review): one item at a time, yes or no. Confirmed items move to the
+   right file; rejected ones go to the archive with the reason. Stop whenever the user
+   wants; the inbox keeps.
 5. **When an export lands**, run the deep import for that tool, mine, review again.
 6. **Privacy close.** Tell the user what was read and where it was written, and offer to
    delete the raw export file. Delete only when they say yes.
 
 ## Which tools
 
-Ask once: "Which of these have you used for anything work-related? ChatGPT, Claude,
-Gemini, LinkedIn, a job tracker like Huntr, meeting notes like Granola, a job-search agent
-like Jack, anything else?" Then work only with those. The full checklist, with the
-instant path and the export path for each, is in `references/tools.md`.
+The checklist: ChatGPT, Claude, Gemini, Jack & Jill or another AI recruiter, LinkedIn, a
+job tracker, call recordings or meeting notes. When the setup's import step has already
+shown it, work with the tools the user named and do not ask again. When the user asks for
+an import on their own, show it once: "Which of these have you used for anything
+work-related? Name any, or say 'none of these'." Then work only with those. "None of these"
+ends it: do not ask a second time. The instant path and the export path for each tool are
+in `references/tools.md`.
 
 Instant paths, in short:
 - ChatGPT and Claude: the memory prompt and the history prompt, pasted back.

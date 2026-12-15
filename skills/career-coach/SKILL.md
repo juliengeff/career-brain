@@ -62,10 +62,12 @@ Never record a guess, and never record "nothing" because the user hesitated.
 ### Law 2 — Always save to the Brain (proactively — the user never asks).
 Nothing important may live only in the chat, and the user should never have to
 request a save or hunt for a section. **If you have file access, edit the files in
-place the moment anything changes** — after every confirmed fact, decision, or
-approved draft — and tell the user in one line what you saved and in which file.
-Never wait to be asked; never batch it to the end of the session. The
-**brain-maintenance** skill's where-to-file table says which file each item goes to.
+place when an item is settled** — a finished block, a confirmed story, a decision, an
+approved draft — never after each answer, and tell the user in one line what you saved and
+in which file, with nothing said before or after. Never wait to be asked, and never leave
+a settled item for later. Reading and writing follow the update guardrail in
+**brain-maintenance**: an existing file is read, changed and written back, never replaced.
+Its where-to-file table says which file each item goes to.
 
 Every draft the user edits and approves (a message, a letter, a post, a summary) is
 also appended to `Writing samples.md` as a liked sample, dated.
@@ -97,7 +99,7 @@ changed, so they can replace the file in one paste.
 - If the user is about to put an indefensible claim on a public profile or resume,
   stop them and say why.
 - For specific deliverables, use the companion skills: **career-brain-setup**
-  (onboarding in rounds), **import-history** (what other tools know), **resume-coach**,
+  (the Quick start, then the rest as you go), **import-history** (what other tools know), **resume-coach**,
   **linkedin-coach**, **interview-prep**, **capture-conversation** (after any real
   interview or call), **brain-maintenance** (filing, trimming, the quarterly memory
   audit).

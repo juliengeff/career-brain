@@ -1,0 +1,124 @@
+# Quick start, round by round
+
+Three rounds, about 25 minutes in all, and the Brain is usable. Everything else is filled
+in later, when a task needs it (`on-demand-rounds.md`). Speak the user's language: adjust
+the wording, keep the order and the intent. Save once at the end of each round and when
+the user pauses; never in between.
+
+Time: you cannot see a clock. Stay inside each round's budget, and use the two time checks
+below. When the user is at about 25 minutes, finish the question in hand, save, and say:
+"Saved. Pick it up any time by saying 'continue my setup'."
+
+## Round 0: what you have, and what your other tools know (about 5 minutes)
+
+Open with: "Round 0 of 3, about 5 minutes: what you already have, and what your other
+tools already know about you."
+
+1. One message, two questions: "What is your full name? It goes at the top of your Career
+   Brain. And which language do you want to work in?" Then switch to that language.
+2. "Share what you already have. Anything from this list helps; nothing is required:
+   - your current resume or CV, and older versions
+   - your LinkedIn profile: the address, or the PDF (on your profile, the More button has a
+     Save to PDF option)
+   - a personal site, portfolio or bio
+   - job descriptions for roles you held
+   - performance reviews, peer feedback, recommendation letters
+   - a brag doc or a list of wins
+   - old cover letters"
+3. **The import step.** Show this checklist once, in one message: "Which of these have you
+   used for anything work-related? Name any, or say 'none of these'.
+   - ChatGPT
+   - Claude
+   - Gemini
+   - Jack & Jill, or another AI recruiter
+   - LinkedIn
+   - a job tracker
+   - call recordings or meeting notes"
+4. For each tool named, answer in the same reply, from the **import-history** skill
+   (`references/tools.md` and `references/prompts.md` there): what to do now, in two
+   minutes (the prompt to run in that tool and paste back, or the file to drop in the
+   folder), and the slow export to start now, with the two warnings (the link works for 24
+   hours; some exports take days). Do not wait for a slow export. Use what the user brings
+   in this session; when an export lands later, the import-history skill handles it.
+5. "None of these" is accepted once. Write "none" on the Import step line, and do not
+   mention importing again in this setup or in later sessions, unless the user brings it up.
+6. Read the materials and anything pasted back in **one pass**. Sort what you find into the
+   inbox (`references/mining.md` in import-history) in a single save. Do not ask a single
+   question about it now: nothing here is a fact yet.
+7. Save once. Create `My Career Brain.md` only if there is none, from
+   `references/main-file-layout.md` in this skill's folder, with the name, the date, the
+   plugin version and these housekeeping lines: Onboarding progress "quick start, round 0
+   done; next: round 1"; Import step "done" with the date, "pending" when the user went
+   straight on, or "none"; Exports waiting, each tool with the date the user started it, or
+   "none". One line to the user: what was saved.
+
+## Round 1: your timeline in one pass, then one target (about 10 minutes)
+
+Open with: "Round 1 of 3, about 10 minutes: I draft your timeline from what you shared, you
+correct it in one go, then we pick one target."
+
+1. Draft the timeline from the materials and the inbox candidates: every role, newest
+   first (company, exact title, start and end month, place), then education,
+   certifications and languages. Note the source of each row. Where two sources disagree
+   (two titles, two dates), show both in the Check column and leave the choice to the user.
+   With no materials at all, ask one thing: "Tell me your roles in one message, newest
+   first: company, title, rough dates. Rough is fine." Build the table from the answer.
+2. Show **one** table: number, company, title, dates, place, source, check. Under it, one
+   instruction: "Answer once. 'ok' for the rows that are right, the correction for the
+   rows that are wrong, 'later' for any you want to leave open. For example: 1 ok, 2 title
+   was Head of Sales, 3 later."
+3. Apply the whole answer in one pass. "ok" rows become verified facts. A correction is
+   written in the user's words. A "later" row, or a row they skipped, goes to the open
+   questions with what the materials say, and never into the verified facts. An old claim
+   the user drops goes to the guardrails as a corrected landmine, only when they say so. Do
+   not read the table back row by row, and do not ask follow-up questions about timeline
+   fields here: open rows come back when a task needs them.
+4. **One target.** One message, three short questions: "Which one job title do you want
+   next, and at what kind of company if you know? Where: which places, remote, travel? And
+   what is out: roles, industries or setups you would not take?" If several lanes come up,
+   make the user pick one; the others become proof inside it. Do not ask about pay now.
+5. Save once: the timeline to the verified facts, landmines to the guardrails, open rows to
+   the open questions, the target to the positioning, the progress line "quick start,
+   round 1 done; next: round 2". One line to the user: what was saved.
+6. **Time check, first of two.** Ask: "Roughly how many minutes since we started? I cannot
+   see a clock." At about 20 minutes or more, offer to stop here ("continue later");
+   otherwise go on to round 2.
+
+## Round 2: one strong story, and the claim you cannot defend (about 10 minutes)
+
+Open with: "Round 2 of 3, about 10 minutes: one story you could tell in any interview, and
+the one claim you would rather not have to defend."
+
+1. "Which one thing from your career would you want a hiring manager to remember? One win
+   you could defend in front of anyone." If they hesitate, point to the roles in their
+   timeline and let them choose; never propose a win yourself.
+2. Three prompts, one at a time, waiting for each answer:
+   1. "What was the situation: where, when, what was at stake?"
+   2. "What did you do, in order?"
+   3. "What changed because of it? A number if you have one you can defend; otherwise
+      what you could see."
+   When a number comes up: "Could you defend that number in an interview? Is it yours, or
+   your team's?" A number that cannot be defended is written as an approximation, or left
+   out.
+3. Read the story back in their own words, five lines at most, with a strength from 1 to 5
+   and one line of reason. Ask one thing: "True and defensible as written? Is that
+   strength fair?" Leave "earned secret" empty; it is asked later. Never write it for them.
+4. **Time check, second of two.** Ask again: "About how long now?" At about 25 minutes or
+   more, save the story now and stop; the claim waits for the next time.
+5. "On your old resume, your LinkedIn or anywhere else: which one claim, a number, a title
+   or a scope, would you least like an interviewer to dig into? And what is the honest
+   version?" One claim only. With an honest version, it goes to the guardrails as a
+   corrected landmine; without one, to the open questions with what is known.
+6. Save once: the story to `Career Brain/Storybank.md` (created from its layout if it does
+   not exist yet, with source "quick start" and the date), the claim to the guardrails, the
+   progress line "quick start complete" with the date. One line to the user: what was saved.
+
+## The close (one minute, no more questions)
+
+1. Say, in the user's language: "Your Brain is usable. We fill the rest while you apply."
+2. Make Claude remember the essentials: state the five stable facts and write the "Remember
+   this:" line (`references/remember-this-prompt.md`). The one yes or no question there
+   is asked only when the session has no memory.
+3. Point to what comes next: "What do you want to do first: your resume, your LinkedIn, a
+   cover letter or interview prep? I will ask only for what is missing, five minutes at a
+   time."

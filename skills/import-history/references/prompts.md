@@ -13,7 +13,7 @@ List, verbatim and without summarizing, in one code block, everything you find a
 - outcomes and numbers I mentioned about my work
 - stories I told about work: what happened, what I did, what came of it
 - drafts you wrote for me, in full: resumes, cover letters, LinkedIn text, emails, bios
-- my preferences and decisions about my career: what I want, what I ruled out, pay
+- my preferences and decisions about my career: what I want, what I ruled out
 - advice you gave me that I accepted or acted on
 - my hobbies, interests, volunteering and personal projects
 For each item add the date of the conversation when you can, and mark anything you

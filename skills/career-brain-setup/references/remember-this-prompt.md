@@ -1,7 +1,7 @@
 # Making Claude remember the essentials
 
 Claude's own memory picks up stable facts the user and the coach state plainly. The user
-never has to type "remember this". At the end of onboarding the coach does three things.
+never has to type "remember this". At the end of the Quick start the coach does three things.
 
 ## 1. Say the five stable facts out loud
 
