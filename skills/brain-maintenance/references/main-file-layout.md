@@ -23,7 +23,7 @@ The ONLY facts the coach may use. Every number must be one I can defend under
 hostile interview questioning. For each role:
 - **[Company] — [exact title] — [start–end dates] — [location]**
   - What I built/owned: […]
-  - Verified outcomes (numbers only if defensible; note approximations as such): […]
+  - Verified outcomes (numbers only if defensible; note approximations as such; never pay figures): […]
   - What is context, not my achievement: […]
 - Education / certifications / languages: […]
 

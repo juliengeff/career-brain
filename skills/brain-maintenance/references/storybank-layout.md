@@ -11,7 +11,7 @@ Strength scale: 1 = thin, needs work · 3 = solid, usable · 5 = your best, lead
 - **Situation:** [where, when, what was at stake — two lines max]
 - **Task:** [what you were responsible for]
 - **Action:** [what you actually did, in order]
-- **Result:** [what changed; numbers only if you can defend them]
+- **Result:** [what changed; numbers only if you can defend them; never pay figures]
 - **Earned secret:** [the thing you know now that you could only have learned by doing this]
 - **Strength:** [1–5]
 - **Proves:** [which skill or claim this backs up]

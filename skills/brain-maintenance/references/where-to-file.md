@@ -9,7 +9,7 @@ text, the older text goes to the archive first.
 | A fact about a role, outcome, date, title the user confirmed | Main file, verified facts | Under the role; numbers only if the user can defend them; mark approximations |
 | A fact the user could not defend, or from an import, not yet confirmed | `Unverified inbox.md` | One block: bucket, detail, source and date, conflicts, status "waiting" |
 | A claim that must never appear, or an old inflated claim caught | Main file, guardrails | Hard exclusion or corrected landmine, one line each |
-| Target role, scope, constraints, pay range | Main file, positioning | Replace the line; old target to the archive with the date |
+| Target role, scope, constraints, pay floor and target | Main file, positioning | Replace the line; old target to the archive with the date. Never past or current pay |
 | The spine, thesis line | Main file, positioning | Replace; old version to the archive |
 | Approved headline, About, pitch, summary, bullets, letter core | Main file, finished wording | Current version only; previous one to the archive |
 | A story (situation, task, action, result) | `Storybank.md` | Full block with earned secret, strength 1–5, proves, source and date |

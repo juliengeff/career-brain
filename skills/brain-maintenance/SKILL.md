@@ -1,6 +1,6 @@
 ---
 name: brain-maintenance
-description: Keeps the user's Career Brain files in order. Run at the start of every career coaching session (find and load the main file and its companion folder) and at the end (save what happened, file each item where it belongs, keep the main file short, run the two-week brag-log check). Also for when the user says "tidy my Career Brain", "what did you save", "where does this go", "my Brain file is getting long", "audit what you remember about me", or when the coach cannot write to the user's folder and must hand back pending notes instead.
+description: Keeps the user's Career Brain files in order. Run at the start of every career coaching session (find and load the main file and its companion folder) and at the end (save what happened, file each item where it belongs, keep the main file short, run the two-week brag-log check). Also for when the user says "tidy my Career Brain", "what did you save", "where does this go", "my Brain file is getting long", "audit what you remember about me", or when the coach cannot write to the user's folder and must hand back pending notes instead. Also updates an older Brain file to the current version without touching the user's own words, and keeps pay history out of every file.
 ---
 
 # Career Brain — maintenance
@@ -43,23 +43,67 @@ The housekeeping block at the bottom of the main file has a line "Plugin version
 time you write the main file, whatever the reason and whichever skill is running, write
 the running version on that line in the same write: the number is the first line of
 `references/current-version.md`. A new main file has the line from its very first save.
-Never leave it empty or out of date. Do not mention it to the user, except in the
-one-line report after an update.
+Never leave it empty or out of date, and never lower it: if the file's number is higher
+than the running one, leave the line as it is. Do not mention it to the user, except in
+the one-line report after an update.
+
+## The update guardrail
+
+These rules cover every file the user owns: the main file and everything in the
+`Career Brain` folder. They hold in every skill, with no exceptions.
+
+- **Never overwrite, never re-create.** A layout creates a file that does not exist yet,
+  and nothing else. Before creating a file, look in the folder: if a file with that name
+  is there, open it and work in it. Never replace an existing file with a fresh one, with
+  a layout, or with a cleaned-up copy, and never start a file over because it looks old
+  or messy.
+- **Every write is read, change, write back.** Before changing a file, read it again from
+  the folder as it is now. Change only the lines that need changing and leave the rest
+  exactly as it is. Never write from what you remember of the file earlier in the
+  conversation: the user may have edited it since.
+- **A new version never rewrites the user's content.** When the plugin is newer than the
+  user's file, run the update in `references/migration.md`: back up first, add only what
+  is missing, change the version line, report in one line.
+- **Windows and long commands.** One file per write. Keep each command short, and never
+  chain several files into one long command. When a write fails, or the system complains
+  about a command or a path being too long or invalid, redo it one file at a time. Copy a
+  folder one file at a time.
+
+## Privacy rule: no pay history
+
+The Brain keeps one pay line: the floor and the target the user is aiming for, in the
+positioning. It never holds what the user earned or was raised to: no past or current
+salary, raise, bonus or equity figure, in any file, whether in a story, a debrief, the
+open questions, the inbox or the archive.
+
+- **Never write it.** When the user says a figure like that, leave it out, keep the rest of
+  the story or fact, and say in one line: "I left out your past pay. I only keep your
+  floor and target."
+- **Strip on sight.** When you find it in a file that is already written, remove only the
+  pay part, in the same read, change, write back, and say in one line what you removed and
+  from which file. It does not go to the archive.
+- **Raw imports** under `imported/` stay untouched; never mine pay history out of them.
 
 ## Start of session
 
 1. Find `My Career Brain.md` in the working folder and read it whole. If there is none,
-   stop and offer the **career-brain-setup** onboarding; do nothing else first.
-2. Check for a `Career Brain` folder. Note which companion files exist. Do not read the
+   stop and offer the **career-brain-setup** onboarding; do nothing else first. A file
+   that exists is never re-created.
+2. Version check. Compare the "Plugin version" line of the housekeeping block with the
+   running version (`references/current-version.md`). The same: go on. Missing or older:
+   run the update first (`references/migration.md`), before anything else, then go on.
+   Higher than the running one: change nothing and tell the user in one line that the
+   file comes from a newer version of the plugin; work as usual.
+3. Check for a `Career Brain` folder. Note which companion files exist. Do not read the
    cold files yet; open each one only when the work needs it (see the table).
-3. Look for a pending notes file (`Career Brain/Pending notes <date>.md`) or a pasted
+4. Look for a pending notes file (`Career Brain/Pending notes <date>.md`) or a pasted
    PENDING NOTES block. If there is one, file its items now, then tell the user what was
    filed and where (`references/pending-notes.md`).
-4. Check the housekeeping block at the bottom of the main file: onboarding progress,
+5. Check the housekeeping block at the bottom of the main file: onboarding progress,
    last brag log entry, last memory audit. Note what is due; raise it at the end of the
    session unless the user came in for exactly that.
-5. Check the open questions. If one of them blocks today's work, ask it first.
-6. Memory rule: whatever Claude's own memory says about the user, the Brain file wins.
+6. Check the open questions. If one of them blocks today's work, ask it first.
+7. Memory rule: whatever Claude's own memory says about the user, the Brain file wins.
    When memory and the file disagree, say so in one line and ask which is right. Never
    let a remembered fact into a draft without it being in the file.
 
