@@ -23,8 +23,8 @@ ten minutes. Run it only when the user agrees.
    in the chat: "Forget that I …" for each item marked forget, and "Remember that …" for
    each correction worth keeping (the five stable lines first). Also point to
    Settings → Your Claude → Manage, where memory can be viewed, edited and deleted by hand.
-6. **Log.** Write today's date on the "Last memory audit" housekeeping line in the decisions
-   section, and one decisions-log line: what was pruned, how many items.
+6. **Log.** Write today's date on the "Last memory audit" line of the housekeeping block,
+   and one decisions-log line: what was pruned, how many items.
 
 ## Standing rule, every skill
 

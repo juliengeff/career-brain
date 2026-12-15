@@ -29,13 +29,22 @@ stored under a `.claude/` folder: cloud and remote sessions cannot write there.
 | `Career Brain/Archive.md` | Retired wording, rejected candidates, moved material | Only when the user asks about an old version |
 | `Career Brain/imported/<tool>/*.md` | Raw converted exports | Never read as facts; mined once into the inbox |
 
-Layouts for each file are in the plugin's `reference/` folder (`storybank-template.md`,
-`passions-template.md`, `brag-log-template.md`, `debrief-template.md`,
-`unverified-inbox-template.md`, `writing-samples-template.md`, `archive-template.md`).
-Create a companion file from its layout the first time something needs to go there.
-Say so in one line: "I started your Storybank file and saved this story there."
+The layout of each file is in this skill's `references/` folder: `main-file-layout.md`,
+`storybank-layout.md`, `passions-layout.md`, `brag-log-layout.md`, `debrief-layout.md`,
+`unverified-inbox-layout.md`, `writing-samples-layout.md`, `archive-layout.md`. Create a
+companion file from its layout the first time something needs to go there. Say so in
+one line: "I started your Storybank file and saved this story there."
 
 Full filing rules: `references/where-to-file.md`.
+
+## The plugin version line
+
+The housekeeping block at the bottom of the main file has a line "Plugin version". Every
+time you write the main file, whatever the reason and whichever skill is running, write
+the running version on that line in the same write: the number is the first line of
+`references/current-version.md`. A new main file has the line from its very first save.
+Never leave it empty or out of date. Do not mention it to the user, except in the
+one-line report after an update.
 
 ## Start of session
 
@@ -46,9 +55,9 @@ Full filing rules: `references/where-to-file.md`.
 3. Look for a pending notes file (`Career Brain/Pending notes <date>.md`) or a pasted
    PENDING NOTES block. If there is one, file its items now, then tell the user what was
    filed and where (`references/pending-notes.md`).
-4. Check the housekeeping lines in the decisions section: onboarding progress, last brag
-   log entry, last memory audit. Note what is due; raise it at the end of the session
-   unless the user came in for exactly that.
+4. Check the housekeeping block at the bottom of the main file: onboarding progress,
+   last brag log entry, last memory audit. Note what is due; raise it at the end of the
+   session unless the user came in for exactly that.
 5. Check the open questions. If one of them blocks today's work, ask it first.
 6. Memory rule: whatever Claude's own memory says about the user, the Brain file wins.
    When memory and the file disagree, say so in one line and ask which is right. Never
@@ -89,7 +98,7 @@ Run these before the last reply, in this order, and report in a few plain lines.
 5. **Open questions.** Add anything new. Remove what was answered today and say where
    the answer went.
 6. **Update the "last updated" date** on the first line of the main file and the
-   housekeeping lines.
+   housekeeping lines, including "Plugin version".
 7. **Report**, in plain words, three to six lines: what was saved and where, what moved,
    what is due next. No section numbers, no file jargon beyond the file names.
 

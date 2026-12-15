@@ -23,9 +23,10 @@ Purpose: create the main file and gather everything that will sharpen the questi
    - old cover letters"
 4. Skim the materials. Note roles, dates, titles and claims as a draft skeleton, every
    line marked unverified in your own notes. Do not write any of it as a fact yet.
-5. Create `My Career Brain.md` from the plugin's `reference/my-career-brain-template.md`
-   with the name, the date, and the housekeeping lines ("Onboarding progress: round 0
-   done; next: quick tour", "Import reminder: 0 of 3 shown").
+5. Create `My Career Brain.md` from `references/main-file-layout.md` in this skill's
+   folder with the name, the date, the plugin version, and the housekeeping lines
+   ("Onboarding progress: round 0 done; next: quick tour", "Import reminder: 0 of 3
+   shown").
 
 Then the first import reminder (see SKILL.md). Save; close the round.
 

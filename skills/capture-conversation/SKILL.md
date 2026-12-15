@@ -38,7 +38,7 @@ speed matters more than completeness, the detail fades within hours.
 | A question the user could not answer well | Main file, open questions; and a flag for **interview-prep** |
 | Next step and date | Debrief file, "Next step"; main file, current plan |
 
-Create the debrief file from the plugin's `reference/debrief-template.md`. The file name
+Create the debrief file from `references/debrief-layout.md` in this skill's folder. The file name
 is the date plus a short suffix: `2026-12-11 Acme.md`. A second conversation the same day
 gets its own file.
 

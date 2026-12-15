@@ -38,9 +38,10 @@ verified facts: ask "Can you defend that in an interview?" and file accordingly.
 
 ## When a cold file does not exist yet
 
-Create it from the matching layout in the plugin's `reference/` folder, replace the
-name and date placeholders, remove the explanatory placeholder lines you are not using,
-and tell the user in one sentence that the file now exists and what went in.
+Create it from the matching layout in this skill's `references/` folder (named
+`<file>-layout.md`), replace the name and date placeholders, remove the explanatory
+placeholder lines you are not using, and tell the user in one sentence that the file now
+exists and what went in.
 
 ## Hot-core trimming order
 
