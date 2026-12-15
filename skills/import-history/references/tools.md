@@ -9,8 +9,8 @@ with every export: the download link works for 24 hours, and some exports take d
 
 | Tool | Instant path | Export path | How long | What arrives | Notes |
 |---|---|---|---|---|---|
-| ChatGPT | The history-and-memory prompt (`prompts.md`) | Settings → Data controls → Export data. Available on Free, Go, Plus and Pro; not on Business or Enterprise. | Minutes to several days; can take up to 7 days. Link valid 24 h. | A ZIP holding the conversations file (and an HTML copy) | Convert with the import script in this skill's scripts folder. Whether memory is in the export is unconfirmed. |
-| Claude | The memory prompt; on plans with chat search, the past-chats prompt | Settings → Privacy → Export data. Free to Ultra; on Team and Enterprise only if the owner enables it. | Email link valid 24 h; may work once; may come as several ZIPs | Chat history and voice chats as text. Uploaded files are not included. | No converter: copy conversation files into `imported/claude/` and read in parts. |
+| ChatGPT | The history-and-memory prompt (`prompts.md`) | Settings → Data controls → Export data. Available on Free, Go, Plus and Pro; not on Business or Enterprise. | Minutes to several days; can take up to 7 days. Link valid 24 h. | A ZIP holding the conversations file (and an HTML copy) | The user unzips it (say so in plain words) and puts the folder in their Career Brain folder; then read the conversations file directly, as the deep import in the skill describes. Whether memory is in the export is unconfirmed. |
+| Claude | The memory prompt; on plans with chat search, the past-chats prompt | Settings → Privacy → Export data. Free to Ultra; on Team and Enterprise only if the owner enables it. | Email link valid 24 h; may work once; may come as several ZIPs | Chat history and voice chats as text. Uploaded files are not included. | Copy conversation files into `imported/claude/` and read in parts. |
 | Gemini | Copy and paste the chats that matter | Google Takeout → select only Gemini Apps | Hours to days | Chat history files | Copy into `imported/gemini/`, read in parts. |
 | LinkedIn | On the profile, More → Save to PDF, drop it in the folder | Settings → Data privacy → Get a copy of your data. Choose the full archive. | A fast first file in minutes, the full archive within about a day | A ZIP of CSV files: Positions, Education, Skills, Messages, Shares | Best source for exact titles and dates. Shares holds the user's posts: writing samples. Still candidates until confirmed. |
 | Job tracker (for example Huntr) | Copy and paste the board | The account's download-my-data option | Minutes | A ZIP of CSV files | Applications, stages, contacts, dates. |
@@ -26,7 +26,7 @@ paste me the answer."
 
 ## Where the files go
 
-Every raw file the user drops in, and every converted file, lives under
+Every raw file the user drops in, and every note made from one, lives under
 `Career Brain/imported/<tool>/`. These files are never edited, never read as facts, and
 mined once. After mining, offer to delete the raw ZIP: "I have what I need from the
 export. Want me to delete the ZIP, or keep it?" Delete only on a yes.

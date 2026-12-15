@@ -1,6 +1,6 @@
 {
   "name": "career-brain",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "displayName": "Career Brain — AI career coach",
   "description": "AI career coach for job seekers: resume, cover letter, LinkedIn profile and interview prep built from your real career history. Keeps a private memory of your facts and is built to never invent facts about you.",
   "author": {
@@ -8,8 +8,6 @@
     "email": "julien@growth-leaps.com",
     "url": "https://www.growth-leaps.com"
   },
-  "supportUrl": "https://www.growth-leaps.com/career-brain.html",
-  "documentationUrl": "https://www.growth-leaps.com/career-brain-setup.html",
   "privacyPolicyUrl": "https://github.com/juliengeff/career-brain#privacy",
   "homepage": "https://www.growth-leaps.com/career-brain.html",
   "repository": "https://github.com/juliengeff/career-brain",

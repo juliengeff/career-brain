@@ -29,7 +29,7 @@ stored under a `.claude/` folder: cloud and remote sessions cannot write there.
 | `Career Brain/Unverified inbox.md` | Imported candidates waiting for yes/no | Whenever the user has time to confirm a few |
 | `Career Brain/Writing samples.md` | Texts in the user's voice, liked and disliked | Any draft the user will send or publish |
 | `Career Brain/Archive.md` | Retired wording, rejected candidates, moved material | Only when the user asks about an old version |
-| `Career Brain/imported/<tool>/*.md` | Raw converted exports | Never read as facts; mined once into the inbox |
+| `Career Brain/imported/<tool>/*.md` | Raw exports, as notes | Never read as facts; mined once into the inbox |
 
 The layout of each file is in this skill's `references/` folder: `main-file-layout.md`,
 `storybank-layout.md`, `passions-layout.md`, `brag-log-layout.md`, `debrief-layout.md`,

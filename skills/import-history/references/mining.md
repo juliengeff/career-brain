@@ -1,6 +1,6 @@
 # Mining: from raw text to the inbox
 
-Read the pasted answer or the converted files and sort every usable piece into one of
+Read the pasted answer or the imported notes and sort every usable piece into one of
 six buckets. Each piece becomes one inbox entry with its source and date. Keep the
 original wording; do not summarize a number or a claim into something sharper.
 

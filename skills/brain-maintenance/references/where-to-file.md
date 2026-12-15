@@ -21,7 +21,7 @@ text, the older text goes to the archive first.
 | A text the user dislikes | `Writing samples.md`, Disliked | Dated, type, one-line reason, text verbatim |
 | Anything unresolved, including "I don't know" after the ladder | Main file, open questions | One checkbox line with what is known so far |
 | Rejected candidate, retired wording, text moved out for length | `Archive.md` | Dated, what it was, where it came from, why moved, text verbatim |
-| A raw export converted from another tool | `imported/<tool>/` | Script output; never edited, never read as fact |
+| Notes made from a raw export of another tool | `imported/<tool>/` | Raw import; never edited, never read as fact |
 
 ## Brag log: the four questions
 

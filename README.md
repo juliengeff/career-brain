@@ -18,7 +18,7 @@ Once Career Brain is part of your Claude, open a folder Claude can work in and s
 - **"Fix my resume"** — audits and rebuilds your resume from verified facts only.
 - **"Rewrite my LinkedIn"** — rewrites your profile section by section.
 - **"Prep me for an interview"** — predicts the hard questions, prepares honest answers from your stories, and runs mock interviews.
-- **"Import my history"** — pulls what ChatGPT, Claude, Gemini, LinkedIn and other tools already know about your career, in minutes, as candidates you confirm one by one. A full export is optional; a small converter turns a ChatGPT export into readable notes.
+- **"Import my history"** — pulls what ChatGPT, Claude, Gemini, LinkedIn and other tools already know about your career, in minutes, as candidates you confirm one by one. A full export is optional; if you have a ChatGPT export, unzip it into your Career Brain folder and your AI reads it and turns the relevant chats into notes.
 - **"Capture this conversation"** — turns a real interview or call into notes within minutes: the questions asked, the signals, the commitments, the stories you told. The default is a five-minute spoken debrief right after the call, so nothing needs recording.
 - **"Scan for roles for me"** — sets up a recurring search for roles that fit your target, where your assistant can run scheduled tasks. It tells you plainly when it cannot, and it only looks at LinkedIn together with you, in your own browser.
 - **"Send my feedback"** — a short report about how Career Brain worked for you. You read the exact text before anything leaves, it holds no career facts, and nothing is sent without your yes.
