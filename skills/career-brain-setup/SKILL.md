@@ -13,6 +13,15 @@ The **brain-maintenance** skill's rules apply throughout, above all the update g
 a Brain file that exists is never re-created or overwritten. The two laws apply: never
 invent a fact; nothing important stays only in the chat.
 
+## Before you start
+
+1. Say in one line: "Using career-brain-setup: you want your Brain built, or finished a few
+   minutes at a time."
+2. When a Brain file exists, run the brain-maintenance start-of-session steps and read it
+   (see "When the Brain already exists"). When none exists, start round 0.
+3. Open the round or the on-demand round the user needs, and read its file in
+   `references/` first.
+
 ## The Quick start
 
 Three rounds. Open each one with what it covers and how long it takes. The questions and
@@ -95,6 +104,13 @@ right then (`references/quick-start.md`). "None of these" is accepted once, writ
 "none" on the Import step line, and never raised again by the coach. The user can still ask
 for an import any time. Keep the "Exports waiting" line up to date: each tool the user
 started an export for, with the date.
+
+## Before you finish
+
+1. What the round settled is saved, once, and you have said in one line what and where.
+2. The progress line says where the user stands, with the next round or "complete".
+3. The user knows the way back ("continue my setup") or what they can do next. Run the
+   brain-maintenance end-of-session steps.
 
 ## When the Brain already exists
 

@@ -7,7 +7,9 @@ description: Keeps the user's Career Brain files in order. Run at the start of e
 
 This skill is the housekeeping behind every other Career Brain skill. The coach runs
 the start-of-session steps before any coaching and the end-of-session steps before
-the last reply. The user never has to ask for either.
+the last reply. The user never has to ask for either. Run them quietly: say "Using
+brain-maintenance: <why>." only when the user asked for this skill by name, for example
+"tidy my Career Brain". The other skills open and close with these two blocks.
 
 Two laws apply here as everywhere: never invent a fact about the user; everything
 important is saved to the files, never left in the chat.
@@ -84,7 +86,7 @@ open questions, the inbox or the archive.
   from which file. It does not go to the archive.
 - **Raw imports** under `imported/` stay untouched; never mine pay history out of them.
 
-## Start of session
+## Before you start: the start of session
 
 1. Find `My Career Brain.md` in the working folder and read it whole. If there is none,
    stop and offer the **career-brain-setup** onboarding; do nothing else first. A file
@@ -162,7 +164,7 @@ The check:
 - Every draft the user edits and approves is appended to `Writing samples.md` under
   "Liked", dated, with the type of text.
 
-## End of session
+## Before you finish: the end of session
 
 Run these before the last reply, in this order, and report in a few plain lines.
 
