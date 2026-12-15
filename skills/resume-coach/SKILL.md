@@ -42,7 +42,10 @@ stop the task over it.
    `Writing samples.md`. Open with the spine, prove it with one or two verified stories,
    add ONE real personal detail from the passions that fits this reader, close with the
    ask. First person, short paragraphs, the user's voice, no buzzwords. Save the
-   approved core to the finished wording and the text to the writing samples.
+   approved core to the finished wording and the text to the writing samples. When this is
+   the first cover letter the user has approved (no earlier one in the writing samples) and
+   the Feedback offers line is below "2 of 2 shown", make the feedback offer once, as the
+   **send-feedback** skill words it, and count it on that line.
 
 Plain words with the user: "your verified facts", "your guardrails", "your finished
 wording", never section numbers or file jargon. Speak the user's language.

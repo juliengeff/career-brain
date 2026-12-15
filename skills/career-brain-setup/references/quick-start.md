@@ -131,6 +131,9 @@ the one claim you would rather not have to defend."
    not exist yet, with source "quick start" and the date), the claim to the guardrails, the
    answer on the Check-in line, the progress line "quick start complete" with the date.
    One line to the user: what was saved.
-5. Point to what comes next: "What do you want to do first: your resume, your LinkedIn, a
+5. **The feedback offer**, once. When the Feedback offers line says "0 of 2 shown", make the
+   offer exactly as the **send-feedback** skill words it, write "1 of 2 shown" on that line in
+   the same save as step 4, and on a yes hand over to that skill. A no costs nothing.
+6. Point to what comes next: "What do you want to do first: your resume, your LinkedIn, a
    cover letter or interview prep? I will ask only for what is missing, five minutes at a
    time."
