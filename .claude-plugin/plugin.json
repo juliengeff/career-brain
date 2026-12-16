@@ -1,7 +1,7 @@
 {
   "name": "career-brain",
-  "version": "2.1.2",
-  "displayName": "Career Brain — AI career coach",
+  "version": "2.1.3",
+  "displayName": "Career Brain",
   "description": "AI career coach for job seekers: resume, cover letter, LinkedIn profile and interview prep built from your real career history. Keeps a private memory of your facts and is built to never invent facts about you.",
   "author": {
     "name": "Growth Leaps",
