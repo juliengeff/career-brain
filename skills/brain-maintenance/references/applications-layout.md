@@ -10,7 +10,8 @@ Answers forms ask again and again. Each one is yours, confirmed by you.
 ## Queue
 Postings waiting for an application, one line each, newest first.
 - [date] — [title] | [company] | fit [n] of 5 | [source] | [address, when the listing showed one]
+- [date] — passed on: [title] at [company] — [one word on why]
 
 ## Sent
 One line per application, newest first. The outcome is added to the line when you tell your coach.
-- [date] — [role] at [company] — via [source] — readiness: [n] of [total] requirements backed — angle: [which story led, the tone, the length] — files: Career Brain/Applications/[date] [company]/ — status: [prepared · sent on date] — outcome: [waiting · reply · interview · offer · rejected · silence after three weeks, on date]
+- [date] — [role] at [company] — via [source] — readiness: [n] backed, [n] partly, [n] not backed, out of [total] must-haves — angle: [which story led, the tone, the length] — files: Career Brain/Applications/[date] [company]/ — status: [prepared · sent on date] — outcome: [waiting · reply · interview · offer · rejected · silence after three weeks, on date]

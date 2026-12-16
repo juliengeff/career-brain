@@ -20,9 +20,10 @@ ten minutes. Run it only when the user agrees.
    updates the Brain where needed (verified facts, positioning, guardrails) and marks the
    memory item keep or forget. Anything unclear goes to the open questions.
 5. **Prune.** A skill cannot edit Claude's memory. Give the user the exact sentences to say
-   in the chat: "Forget that I …" for each item marked forget, and "Remember that …" for
-   each correction worth keeping (the five stable lines first). Also point to
-   Settings → Your Claude → Manage, where memory can be viewed, edited and deleted by hand.
+   in the chat, in one copy block: "Forget that I …" for each item marked forget, and
+   "Remember that …" for each correction worth keeping (the five stable lines first). Also
+   point to the memory settings of the app, where memory can be viewed, edited and deleted by
+   hand; the menu names change, so say where to look and let the user find the exact entry.
 6. **Lessons.** When `Career Brain/Lessons.md` exists, read it whole. Merge two rules that say
    the same thing into one. Recount each rule's evidence from the log lines that back it, and
    correct the number. A rule with no new evidence in six months goes to `Archive.md` with

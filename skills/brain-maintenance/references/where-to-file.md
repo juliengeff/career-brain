@@ -57,4 +57,5 @@ When the main file is over 2,500 words, move in this order until under:
 3. Decisions older than six months that no longer shape the plan → archive.
 4. Personal context sitting in positioning or facts → Passions.
 5. Long explanations in guardrails → shorten to one line each; detail to the archive.
-Never trim verified facts or guardrails themselves.
+Verified facts and guardrails keep every line. Only a long explanation inside a guardrail may
+be shortened, as in item 5.

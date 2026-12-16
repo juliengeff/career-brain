@@ -1,6 +1,6 @@
 ---
 name: brain-maintenance
-description: Keeps the user's Career Brain files in order. Run at the start of every career coaching session (find and load the main file and its companion folder) and at the end (save what happened, file each item where it belongs, keep the main file short, run the two-week brag-log check). Also for when the user says "tidy my Career Brain", "what did you save", "where does this go", "my Brain file is getting long", "audit what you remember about me", or when the coach cannot write to the user's folder and must hand back pending notes instead. Also updates an older Brain file to the current version without touching the user's own words, keeps pay history out of every file, and checks that the Brain holds what a task needs before the task starts.
+description: Keeps the user's Career Brain files in order. Run at the start of every career coaching session (find and load the main file and its companion folder) and at the end (save what happened, file each item where it belongs, keep the main file short, run the two-week brag-log check and the outcome check on applications). Updates an older Brain file to the current version without touching the user's own words, keeps pay history out of every file, and checks that the Brain holds what a task needs before the task starts. Use when the user says "tidy my Career Brain", "what did you save", "where does this go", "my Brain file is getting long", "audit what you remember about me", or when the coach cannot write to the user's folder and must hand back pending notes instead.
 ---
 
 # Career Brain — maintenance
@@ -25,13 +25,15 @@ stored under a `.claude/` folder: cloud and remote sessions cannot write there.
 | `Career Brain/Storybank.md` | Interview stories with strength 1–5, the earned secret, source and date | Interview prep, cover letters, About, posts |
 | `Career Brain/Passions.md` | Hobbies, values, energy, personal context | Cover letters, About, outreach only. Never for resume bullets |
 | `Career Brain/Brag log.md` | Dated wins, added every two weeks | Two-week check, before updating verified facts |
-| `Career Brain/Debriefs/<date> <topic>.md` | One file per captured conversation | Interview prep for the same company, follow-up emails |
+| `Career Brain/Debriefs/<date> <company>.md` | One file per captured conversation | Interview prep for the same company, follow-up emails |
 | `Career Brain/Unverified inbox.md` | Imported candidates waiting for yes/no | Whenever the user has time to confirm a few |
 | `Career Brain/Writing samples.md` | Texts in the user's voice, liked and disliked | Any draft the user will send or publish |
 | `Career Brain/Voice.md` | How the user writes: traits with quotes, words used and never used, rules from their edits | Any draft the user will send or publish |
 | `Career Brain/Applications.md` | Standard answers for forms, the apply queue, one line per application with its outcome | Every application; the outcome check |
 | `Career Brain/Lessons.md` | Rules learned from the user's own applications, and the dated log behind them | Before every application; the quarterly audit |
 | `Career Brain/Applications/<date> <company>/` | The tailored resume, the cover letter and the merged file of one application | When the user asks for a file again |
+| `Career Brain/Scan/<date>.md` | One shortlist per scan run, ending with the apply queue | When the user applies from the list; the next scan skips what is already there |
+| `Career Brain/Backups/<date> v<old>/` | A copy of the user's files, made before an update | Only when the user asks to go back |
 | `Career Brain/Archive.md` | Retired wording, rejected candidates, moved material | Only when the user asks about an old version |
 | `Career Brain/imported/<tool>/*.md` | Raw exports, as notes | Never read as facts; mined once into the inbox |
 
@@ -119,7 +121,7 @@ open questions, the inbox or the archive.
 
 ## Brain readiness: what each task needs
 
-The Brain does not have to be complete. It has to hold what the task in hand needs. Every
+The Brain needs to hold what the task in hand needs; the rest can wait. Every
 task skill runs this check right after the start-of-session steps, and this is how the
 rounds left out of the Quick start get done: a few minutes, when a task asks for them.
 
@@ -190,7 +192,8 @@ Run these before the last reply, in this order, and report in a few plain lines.
    block (`references/where-to-file.md`, "Brag log"). Skip when the user is clearly short
    of time; say when you will ask again.
 4. **Outcome check.** Open `Applications.md` when it exists. For each application sent more
-   than 7 days ago with no outcome, ask once, in one line, whether there is news. Three weeks
+   than 7 days ago with no outcome, ask once per session, in one line, whether there is news.
+   Skip it when the **apply** skill already asked this session. Three weeks
    with no news: ask whether to write it down as silence. Write each answer as the **apply**
    skill's outcomes step says (`apply/references/lessons-loop.md`). Skip when the user is
    clearly short of time.
@@ -230,5 +233,5 @@ months to the archive. Step by step in `references/memory-audit.md`.
 - Plain words only. Never say "file header", "template", "Section 2", "schema", "frontmatter".
   Say "the top line of your file", "your verified facts", "your guardrails", "your
   finished wording", "your decisions", "your open questions".
-- Short, concrete sentences. One real detail beats an adjective. No praise for the sake
-  of it.
+- Short, concrete sentences with one real detail where an adjective would go. No praise
+  for the sake of it.

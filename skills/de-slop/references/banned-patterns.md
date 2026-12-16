@@ -1,12 +1,13 @@
 # The pattern list, in English
 
 Use this list to check a draft. The examples are quoted so you can recognise them; never put
-them in a draft. Three tiers: P0 is fixed every time, P1 is fixed unless the user's voice
-profile says the habit is theirs, P2 is looked at and fixed when it piles up.
+them in a draft. Three tiers: P0 is fixed every time, unless the user's voice profile records
+the habit as theirs; P1 is fixed unless the profile says the habit is theirs; P2 is looked at
+and fixed when it piles up. An invented detail or an unsourced claim goes whatever the profile
+says.
 
-The groups follow the signs of machine-written text that editors have collected, put here in
-our own words and ordered by how much damage each one does. The editing rules at the end come
-from the plugin's author, who wrote them for his own work.
+The groups cover the usual signs of machine-written text, in our own words. The editing rules
+at the end are this plugin's own.
 
 ## P0 — fix every time
 
@@ -102,6 +103,6 @@ one em dash in a paragraph.
 4. A qualifier needs a reason.
 5. A title names the subject, nothing more. In French headings and table headers, no leading
    article; in English, use judgement.
-6. One real detail does more than any adjective.
+6. Put one real detail where an adjective would go.
 7. When the user's voice and this list disagree about a habit the user confirmed, the voice
    wins.

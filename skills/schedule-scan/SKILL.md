@@ -83,7 +83,8 @@ Write "Scan: not possible here" and stop.
    and whether it needs their computer on. If the tool said nothing about where results
    appear, say "in the scheduled tasks area of your assistant; check after the first run".
 5. Each run gives a short list of roles that fit, and ends with an apply queue: one line per
-   role with its title, company, fit score and source (`references/task-text.md`). For a role
+   role with its title, company, fit score, source and, when the listing showed one, its address
+   (`references/task-text.md`). For a role
    they like, or for the whole list, the **apply** skill takes it from there: "apply to this
    one" or "apply to today's list".
 

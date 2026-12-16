@@ -21,8 +21,9 @@ one copy block. Its lines, in this order, are:
 > 4. [one general sentence, no personal fact]
 > 5. [one general sentence]
 
-Number the lessons after the patterns, so the user can strike any line by its number. Leave the
-last two lines out of the report when the user did not opt in.
+Number the lessons after the patterns, so the user can strike any line by its number. Share two
+lessons at most. When the user did not opt in, leave out the "Lessons shared" heading and its
+numbered lines.
 
 A pattern says what happened in general words. Good: "A number the user could not source took
 two rounds to settle." Not good: any line that names a person, a company, a title, a date, a

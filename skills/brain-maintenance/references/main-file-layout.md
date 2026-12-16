@@ -17,7 +17,7 @@ have to write it alone.
   agency roles, NOT roles requiring X"]
 - **Constraints:** [location, remote/hybrid, family, visa, languages…]
 - **Pay (floor and target only — never past salaries or raises):** [floor / target;
-  never anchor at the floor]
+  anchor at the target]
 
 ## Verified facts
 The ONLY facts the coach may use. Every number must be one I can defend under
@@ -34,7 +34,7 @@ Claims that are forbidden or must be framed a specific way.
   old claim, a role that can't be evidenced]
 - **Corrected landmines (old claims caught + purged — do not resurrect):** […]
 - **Attribution caveats (claim only what's mine):** […]
-- **Known gaps to manage, not hide:** [e.g. "no clean retention % — lead with
+- **Known gaps and how to handle them:** [e.g. "no clean retention % — lead with
   system-building proof instead"]
 
 ## Finished wording
@@ -53,7 +53,7 @@ versions move to `Career Brain/Archive.md`.
   - [date] — [decision] — [one-line reason]
 
 ## Open questions
-Unresolved items. The coach must ask about these instead of guessing; when one is
+Unresolved items. The coach asks about these; when one is
 answered, it moves to the right part with the answer.
 - [ ] [question]
 

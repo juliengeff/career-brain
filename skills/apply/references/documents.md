@@ -19,12 +19,16 @@ document, in that order, and save it as a PDF. Say plainly that you did not make
 
 ## The merged file
 
-The resume comes first, then the cover letter starting on a new page. Reason: an applicant
-tracking system reads the first page to find the name, the contact lines and the jobs, and a
-letter in front of the resume can confuse it. Make the file in one go from the two finished
+The resume comes first, then the cover letter starting on a new page. Reason: many applicant
+tracking systems read the first page to find the name, the contact lines and the jobs, and a
+letter in front of the resume may confuse them. This is the plugin's rule of thumb. Make the file in one go from the two finished
 texts. Do not retype either text while merging. Then read the merged file back: the order of
 the pages, the text on each, nothing cut. A form with two upload slots gets two files and no
 merged one.
+
+When no file can be made, the user makes it: paste the resume and then the letter into one
+document, in that order, with the letter on a new page, and save it as a PDF from text. Say
+this in two lines and give both texts in copy blocks.
 
 ## Names and places
 

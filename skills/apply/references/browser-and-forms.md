@@ -5,13 +5,19 @@
 Find out by trying, and say the result in one line. Never promise more than the tool did.
 
 1. **A browser the user is signed into.** On Claude, the Claude in Chrome extension. On ChatGPT,
-   the Chrome extension turned on under Computer Use. Try one harmless read of the posting page.
-   When it works, fill the form there and show the user what you filled.
-2. **No browser.** Before the paste route, offer to turn one on and say why in one line: "With a
-   browser I can read the form and fill it while you watch." Walk the user through it the way
-   **schedule-scan** does. When they say no, or it will not work, take the paste route.
-3. **The paste route.** The user pastes the posting. You ask them to paste the form's questions
-   one by one, since you cannot see them. The answers come back as a clipboard pack.
+   the Chrome extension turned on under Computer Use. Try one harmless read of the posting page,
+   then one harmless entry in a field that is not part of the application, when the page has
+   one. Nothing documents whether these extensions can fill a form, so find out by trying. When
+   it works, fill the form there and show the user what you filled. When it does not, take the
+   paste route and say so in one line.
+2. **No browser.** When the user pasted the posting with its questions and gave no address, go
+   straight to the pack. Otherwise, before the paste route, offer to turn a browser on and say
+   why in one line: "With a browser I can read the form and fill it while you watch." Walk the
+   user through it the way **schedule-scan** does, which describes the steps for each
+   assistant. When they say no, or it will not work, take the paste route.
+3. **The paste route.** The user pastes the posting. When the questions are not in it, you ask
+   them to paste the form's questions one by one, since you cannot see them. The answers come
+   back as a clipboard pack.
 
 ## LinkedIn
 
@@ -57,9 +63,12 @@ Hand these over in one line each and never answer them:
 
 ## Standard answers
 
-Some fields come back on every form: work authorization, notice period, earliest start date, place
-and relocation, languages, how the user heard about the job. The first time one is asked, it is
-unknown until the user answers. Save the answer in `Applications.md` under the standard answers,
+Some fields come back on every form: the name as it should be written, email, phone, city, the
+profile address, work authorization, notice period, earliest start date, relocation, languages,
+how the user heard about the job. The main file already holds the name (its top line), the
+city and the languages. The rest is not in it, so the first time one is asked, it is unknown
+until the user answers. A question about motivation ("why do you
+want to join us?") is never a standard answer: it needs the user's own reason each time. Save the answer in `Applications.md` under the standard answers,
 with the date, and use it on the next form. Ask again when the user says it changed, or when the
 answer is more than six months old.
 

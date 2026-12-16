@@ -17,8 +17,11 @@ in **apply** says what the Brain can back, and it replaces the fit score once th
 
 The queue is the scan's own files in `Career Brain/Scan/`, or a block pasted into the chat when
 the scan ran in the cloud. **apply** takes either. A line the user picks is recorded in
-`Applications.md` under "Queue" with the date, and moves to "Sent" when the application is sent.
-A line the user rejects is struck with a word on why, so the scan's next run can skip it.
+`Applications.md` under "Queue" with the date. It moves to "Sent" when the application is
+prepared, with the status "prepared", and the status becomes "sent on [date]" when the user says
+it is sent.
+A line the user passes on is written under "Queue" as "passed on" with a word on why, in the
+form given in the layout, and **apply** does not show it again.
 
 ## Bulk mode
 
@@ -41,5 +44,4 @@ The user says "apply to today's list", or names several postings. Work in this o
 6. **The user submits each one.** Log each as prepared; log it as sent when the user says so.
    Several can be reported at once.
 
-Quality comes before count. When the batch is a mix of strong and weak fits, say which ones
-deserve the user's time first.
+When the batch mixes strong and weak fits, say which ones deserve the user's time first.

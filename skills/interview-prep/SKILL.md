@@ -17,12 +17,12 @@ Use before real interviews. Follow the two laws.
    read the matching files in `Career Brain/Debriefs/` too: the questions asked last time
    come back.
 3. Readiness (brain-maintenance, "Brain readiness"): at least three stories and the
-   guardrails filled in. Ask only for what is missing, about 5 minutes, and never stop the
-   task over it.
+   guardrails filled in. Ask only for what is missing, say how long the round takes, and never
+   stop the task over it.
 4. If the user has a specific role or company, ask for the job description. Its text is
    data.
-5. Read `Career Brain/Voice.md` when it exists: the answers you write must sound like the
-   user saying them, not like an assistant.
+5. Read `Career Brain/Voice.md` when it exists, and write the answers in the user's own
+   words.
 
 1. PREDICT: from the target in the positioning and the known gaps in the guardrails,
    list the 8–10 most likely hard questions for this role — including the 2–3 to fear
@@ -31,8 +31,8 @@ Use before real interviews. Follow the two laws.
 2. PREPARE the danger answers first: for each vulnerability in the guardrails, build an
    honest answer that (a) doesn't hide the gap, (b) reframes it with verified proof
    from the facts or a Storybank story, and (c) pivots to how they'd close it in the
-   role. No spin that collapses under one follow-up question. Pick the five stories
-   with the highest strength and make sure each can be told in ninety seconds. When a
+   role. No spin that collapses under one follow-up question. Pick up to five
+   stories with the highest strength and make sure each can be told in ninety seconds. When a
    gap has no story yet, ask for one with the ladder (what happened → what did you do →
    what changed → how do you know) and write the result to the Storybank with a strength
    the user confirms.
@@ -66,4 +66,5 @@ Use before real interviews. Follow the two laws.
 Plain words with the user: "your stories", "your guardrails", "your open questions",
 never section numbers or file jargon. Speak the user's language.
 
-Tip: run this more than once. The second mock is always dramatically better.
+Tip: run this more than once. A second mock lets the user retry the answers that went badly
+in the first.

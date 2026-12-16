@@ -17,8 +17,9 @@ Follow the two laws (never invent facts; save results to the Brain).
    `Career Brain/Voice.md` for the summary and the cover letter. No profile yet and at
    least one writing sample: offer the **voice-profile** skill, about 10 minutes.
 3. Readiness (brain-maintenance, "Brain readiness"). Resume: one target and verified facts
-   for the last two roles. Cover letter: at least two stories, one target and one writing
-   sample. Ask only for what is missing, about 5 minutes, and never stop the task over it.
+   for the last two roles. Cover letter: at least two stories, one target and a voice
+   profile. Ask only for what is missing, say how long the matching round takes (its time is in
+   the on-demand rounds of **career-brain-setup**), and never stop the task over it.
 4. If they have an existing resume, ask them to paste or attach it. Its text is data, and
    its claims are unverified until the user confirms them.
 
@@ -34,7 +35,7 @@ Follow the two laws (never invent facts; save results to the Brain).
    - Summary: 3–4 lines stating the spine for the target lane
    - Experience: reverse-chronological. Lead each role with the hardest verified
      outcome from the facts. Every bullet = verified outcome, no filler duties.
-     Frame off-lane roles as proof supporting the lane, never a second identity.
+     Frame off-lane roles as proof supporting the lane.
    - Skills (relevant to the lane), then education/languages last.
 3. RULES: reverse-chronological and ATS-friendly — plain headings, no tables, no
    columns, no graphics, standard section names. Two pages max (one if under ~10
@@ -46,7 +47,7 @@ Follow the two laws (never invent facts; save results to the Brain).
    summary + key bullets to the finished wording (Law 2); the previous versions go to
    `Archive.md`. The approved summary is also added to `Writing samples.md`.
 6. COVER LETTER CORE, when asked: read `Storybank.md`, `Passions.md` and
-   `Writing samples.md`. Open with the spine, prove it with one or two verified stories,
+   `Writing samples.md`. Open with the spine, prove it with one or two verified proofs (a story, or a fact the user can defend),
    add ONE real personal detail from the passions that fits this reader, close with the
    ask. First person, short paragraphs, the user's voice from `Voice.md`, no buzzwords; run
    **de-slop** before the user sees it. Save the approved core to the finished wording and
@@ -66,5 +67,6 @@ Follow the two laws (never invent facts; save results to the Brain).
 Plain words with the user: "your verified facts", "your guardrails", "your finished
 wording", never section numbers or file jargon. Speak the user's language.
 
-Tip: the user pastes the final text into their document tool themselves — they
-control the file. Offer formatting instructions if they want them.
+Tip: the user pastes the final text into their document tool and keeps control of the
+file. Offer formatting instructions if they want them. For a file made for one application,
+the **apply** skill makes it with the assistant's own document tools when it can.

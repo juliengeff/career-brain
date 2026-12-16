@@ -20,13 +20,15 @@ Once Career Brain is part of your Claude, open a folder Claude can work in and s
 - **"Prep me for an interview"** — predicts the hard questions, prepares honest answers from your stories, and runs mock interviews.
 - **"Import my history"** — pulls what ChatGPT, Claude, Gemini, LinkedIn and other tools already know about your career, in minutes, as candidates you confirm one by one. A full export is optional; if you have a ChatGPT export, unzip it into your Career Brain folder and your AI reads it and turns the relevant chats into notes.
 - **"Capture this conversation"** — turns a real interview or call into notes within minutes: the questions asked, the signals, the commitments, the stories you told. The default is a five-minute spoken debrief right after the call, so nothing needs recording.
-- **"Scan for roles for me"** — sets up a recurring search for roles that fit your target, where your assistant can run scheduled tasks. It tells you plainly when it cannot, and it only looks at LinkedIn together with you, in your own browser.
-- **"Send my feedback"** — a short report about how Career Brain worked for you. You read the exact text before anything leaves, it holds no career facts, and nothing is sent without your yes.
+- **"Scan for roles for me"** — sets up a recurring search for roles that fit your target, where your assistant can run scheduled tasks. Each run ends with a short apply queue. It tells you plainly when it cannot, and it only looks at LinkedIn together with you, in your own browser.
+- **"Apply to this job"** — prepares one application from a posting: reads every field of the form first, answers only from your Brain, asks what is missing once, tailors your resume and cover letter from verified facts, checks them against the usual applicant-tracking problems, and stops before Submit. You click it yourself. **"Apply to today's list"** does the same for the roles your scan found, asking the shared questions once. When you tell the coach what came back, it keeps a short log of lessons from your own applications.
+- **"Build my voice profile"** — learns how you write from your own emails, posts and letters, so drafts sound like you. Every draft is then checked for the signs of machine-written text, in English and in French, before you see it. **"De-slop this"** does the same check on any text you paste.
+- **"Send my feedback"** — a short report about how Career Brain worked for you. You read the exact text before anything leaves, it holds no career facts, and nothing is sent without your yes. You can add up to two general lessons from your applications, with every personal fact removed, only when you say yes for that report.
 - **"Update my Brain"** — the housekeeping behind every session: files what you confirmed, keeps the main file short, asks for your wins every two weeks, and once a quarter checks what Claude's own memory believes about you against your file.
 
-Your Brain has six parts: positioning and target, verified career facts, integrity guardrails, finished assets, strategy and decisions, open questions. It stays short enough to read at the start of every session.
+Your Brain has six parts: positioning and target, verified career facts, integrity guardrails, finished wording, strategy and decisions, open questions. It stays short enough to read at the start of every session.
 
-Next to it, a Career Brain folder holds the longer material: your interview stories with a strength rating, your passions and personal context (used only for cover letters, your About section and outreach, never for resume bullets), a dated log of wins, one debrief per real conversation, texts in your own voice so drafts sound like you, an inbox of imported facts waiting for your yes or no, and an archive. Nothing is ever deleted, and nothing imported counts as a fact until you confirm it.
+Next to it, a Career Brain folder holds the longer material: your interview stories with a strength rating, your passions and personal context (used only for cover letters, your About section and outreach, never for resume bullets), a dated log of wins, one debrief per real conversation, texts in your own voice and a voice profile so drafts sound like you, a record of your applications and what they taught you, an inbox of imported facts waiting for your yes or no, and an archive. Nothing is deleted, except past pay figures, which the coach never saves; nothing imported counts as a fact until you confirm it.
 
 ## The two rules that make it work
 
@@ -44,6 +46,10 @@ On ChatGPT you may see the word "By" and your own name under Career Brain. That 
 ## Privacy
 
 Career Brain runs no server and collects nothing on its own. Everything it writes — your Brain file and its companion notes — stays in the folder you choose on your own computer. The plugin sends no data to Growth Leaps or to any third-party service; it only uses the Claude features and connectors you have enabled yourself. The one exception is feedback you choose to send: you read the exact text first, it holds no career facts, and nothing is sent without your yes. Delete the folder and nothing remains.
+
+## Credits
+
+The de-slop skill adapts a few ideas from open skills: the five-part score with a revise threshold from stop-slop by hardikpandya, and the three severity tiers from avoid-ai-writing by conorbronsdon (both MIT licensed). The humanizer skill by blader (MIT licensed) is the reference for English texts and has a read-aloud step of its own. The pattern groups paraphrase the Wikipedia list of signs of AI writing. The wording, the specificity gate and the French list are this project's own.
 
 ## License
 

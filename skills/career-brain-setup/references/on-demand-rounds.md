@@ -2,7 +2,7 @@
 
 Everything that is not in the Quick start. Each round runs only when a task needs what it
 fills (the readiness table in brain-maintenance says which), or when the user asks for it
-by name. Each takes 5 to 15 minutes. Open with what the round is for and how long it
+by name. Each takes 5 to 20 minutes. Open with what the round is for and how long it
 takes; end by saving once and saying in one line what was saved. One question at a time
 here, in the user's language; adjust the wording, keep the order and the intent.
 
@@ -76,7 +76,7 @@ Save to the positioning.
 ## Positioning (15 minutes)
 
 Purpose: the spine sentence and the thesis line, from verified stories only. Be bluntest
-here; a soft spine costs months.
+here.
 
 1. Read the three strongest verified outcomes back. "Which of these would you want a hiring
    manager to remember if they remember one thing?"
@@ -116,11 +116,12 @@ No minimum.
 2. "And one text of yours you dislike, if one comes to mind? It teaches me what to avoid."
 3. "Do you have a blog, newsletter or site where you write? Give me the address."
 4. Then gather without more questions:
-   - LinkedIn posts. When Claude in Chrome is available, take the profile address from the
-     resume or the LinkedIn PDF, open the user's posts page in their signed-in Chrome and
-     read their own posts. The user sees only Chrome's own permission prompt for the
-     site. Without Chrome, use the "Shares" file from a LinkedIn data export if one was
-     imported.
+   - LinkedIn posts. Ask first: "May I read your own recent posts on LinkedIn, in your browser,
+     while you watch?" On a yes, and only in a live session with a browser the user is signed in
+     to, take the profile address from the resume or the LinkedIn PDF, open the user's posts page
+     and read the first page of their own posts. Do not scroll in a loop, and stop at any warning
+     or sign-in prompt. Without a browser, or on a no, use the "Shares" file from a LinkedIn data
+     export if one was imported.
    - A public blog or newsletter: read it at the address the user gives.
    - Gmail, when connected: say in one line "I will read a few emails you sent to learn how
      you write; I keep only the ones that show your voice, nothing confidential, and I will
@@ -133,7 +134,8 @@ Create `Writing samples.md` from its layout if it does not exist; save every sam
 verbatim with date, type and source. Tell the user: "I will use these so my drafts sound
 like you."
 
-5. Build the voice profile from what you just gathered: hand over to the **voice-profile**
+5. Build the voice profile from what you just gathered, unless this round was started by the
+   **voice-profile** skill itself (then go back to it). Hand over to the **voice-profile**
    skill, naming it in one line. Say: "Now I learn how you write from these texts, then I
    check every draft against it. About 10 minutes." When the user wants to stop after the
    samples, save them and say: "Later is fine. I will ask again when a cover letter needs it."
@@ -142,17 +144,18 @@ like you."
 ## Pitch and wrap (15 minutes)
 
 1. "In thirty seconds, spoken, who are you professionally and what do you want next?"
-   Draft from the spine and the verified facts. Two passes at most. Save to the finished
-   wording.
+   Draft from the spine and the verified facts, run **de-slop** on it before the user sees it.
+   Two passes at most. Save to the finished wording.
 2. Read the open questions back. Settle the quick ones. Leave the rest.
 3. If the "Remember this:" line was not written at the end of the Quick start, do it now
    (`remember-this-prompt.md`).
 4. "Want a 10-minute check-in every other Monday? (yes/no)" On yes, when scheduled tasks
    are available, create one: every other Monday, morning, with this instruction: "Run the
    Career Brain two-week check-in from the brain-maintenance skill: the four brag-log
-   questions, the open questions that take one sentence, and the main-file length check.
-   Ten minutes." Tell the user it runs only while this computer is on with Claude Desktop
-   open. When it cannot be created, say the coach will catch up at the end of a session.
+   questions, the outcome check on applications, the open questions that take one sentence,
+   and the main-file length check. Ten minutes." Tell the user it runs only while this
+   computer is on with Claude Desktop open. When it cannot be created, say the coach will
+   catch up at the end of a session.
    Write the answer on the Check-in housekeeping line.
 5. Set the progress line to "complete" with the date. Say in three lines what the user now
    has, and which skill to use next.

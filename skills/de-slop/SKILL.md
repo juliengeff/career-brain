@@ -1,12 +1,12 @@
 ---
 name: de-slop
-description: Checks a draft for the signs of machine-written text and rewrites it so a person would say it out loud, in the user's own voice when a voice profile exists. Runs a critique, a specificity gate that asks the user for the real detail or cuts the line, a rewrite compared with the original so no fact changes, a read-aloud test and a score out of 50. Covers English and French. Use when the user says "de-slop this", "make this sound human", "this sounds like AI", "check my draft", and before any resume, letter, LinkedIn text, message or interview answer is shown.
+description: Checks a draft for the signs of machine-written text and rewrites it so a person would say it out loud, in the user's own voice when a voice profile exists. Runs a critique, a specificity gate that asks the user for the real detail or cuts the line, a rewrite compared with the original so no fact changes, a read-aloud test and a score out of 50. Covers English and French, and runs before any resume, letter, LinkedIn text, message or interview answer is shown. Use when the user says "de-slop this", "make this sound human", "this sounds like AI" or "check my draft".
 ---
 
 # Career Brain — de-slop
 
 Goal: a draft leaves the coach sounding like the user, saying something specific, and holding
-no fact that is not in the Brain. The wording changes. The facts stay the same.
+no fact that is not in the Brain. This pass changes the wording and leaves every fact as it was.
 
 The **brain-maintenance** rules apply. Two laws: never invent a fact; nothing important stays
 only in the chat. This pass never adds a fact, a number, a name or a result. A draft the user
@@ -77,12 +77,13 @@ rewrite. In every other case the text comes first.
 
 ## Rules that decide close calls
 
-- The user's habit wins when they confirmed it, and loses to the two laws.
+- The user's habit wins on style when the profile records it, whatever the tier. It loses to
+  the two laws: an invented detail or an unsourced claim goes every time.
 - A cliché in a quote from someone else stays; it is a quote.
 - A number that is not in the Brain does not stay. Ask, or cut.
 - A French formal closing such as the standard letter ending is convention. Leave it unless
   the voice profile says otherwise.
-- When the text is short (a two-line message), skip the score and the change list.
+- When the text is short (a message of a few lines), skip the score and the change list.
 
 ## Before you finish
 

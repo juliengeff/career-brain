@@ -26,11 +26,13 @@ the user in one line and go on.
 ## 1. Gather the samples
 
 Aim for 3 to 8 texts of different kinds: an email, a post, a letter, a message to a person.
-There is no minimum. With fewer than 3, every trait stays provisional and the profile says so.
+There is no minimum. A trait seen in one text stays provisional, and the profile says so.
 
-- The samples in the file count first. To find more, run the "Writing samples" round of
-  **career-brain-setup**: it asks the user, then reads their LinkedIn posts, a public blog
-  and sent mail, where the platform allows it. Do not invent a second way of gathering.
+- The samples in the file count first. To find more, run steps 1 to 4 of the "Writing samples"
+  round of **career-brain-setup**, then return here: it asks the user, then reads their
+  LinkedIn posts, a public blog and sent mail, where the platform allows it. Step 5 of that
+  round hands over to this skill, so skip it when the round was started from here. Do not
+  invent a second way of gathering.
 - Keep only texts the user wrote. When a text may have been edited by a tool or by someone
   else, ask: "Did you write this yourself?" Leave it out when the answer is no.
 - Ask for one text they are proud of in each kind they write, and one they dislike.
@@ -66,7 +68,7 @@ as they say them.
 4. "Who reads your LinkedIn posts, and how do you want to sound there?"
 5. "Who reads your cover letters, and how do you want to sound there?"
 
-## 4. Generic against personal
+## 4. The generic version and the personal one
 
 Ask the user for one real thing they need to write soon, or take a verified fact from the
 Brain that they pick. Write two versions of two or three sentences, from facts they gave
@@ -90,8 +92,10 @@ saved and where.
 - A draft the user edits and approves: compare the approved text with your draft. When the
   same kind of change shows up a second time, say it in one line and ask: "You cut the opening
   compliment again. Add it to your voice file as a rule? (yes/no)". Save on yes.
-- A change that shows up once is noted in the conversation only; it becomes a rule on its second
-  appearance.
+- A change that shows up once is saved as one dated provisional line under "Rules from my edits",
+  after the user agrees to it. It becomes a firm rule on its second appearance.
+- A rebuild from new samples adds dated lines under the existing headings. It does not replace
+  the file, and it keeps the lines the user has confirmed.
 - The user can say "that is not how I write" about any line of the profile. Take it out, and
   move the old line to "Left out on purpose" with the date.
 
