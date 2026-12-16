@@ -74,8 +74,20 @@ Instant paths, in short:
 A full export is optional. It catches what the paste prompt missed: old chats, drafts in
 full, advice from years ago.
 
-- **ChatGPT**: you read the export yourself, as plain files. Nothing is installed and
-  nothing leaves the user's computer.
+- **ChatGPT**: nothing leaves the user's computer. Open `references/import-script.md`,
+  write the Python block to a temporary file outside the user's Career Brain folder, and
+  run it with the session's code runner. If the session has no code runner, skip the
+  script and use the keyword route below. The script takes the export ZIP (or the
+  conversations file from inside it) and writes one note per career- or hobby-related
+  conversation to `Career Brain/imported/chatgpt/`, plus an index, with the output folder
+  set to the user's Career Brain folder. Its filter uses a built-in list of English,
+  French and Portuguese words; a keywords file (one word per line) adds the user's own
+  words, a keep-all option converts everything, and existing notes are kept unless the
+  force option is given. The exact options are at the top of the script. It reads locally,
+  deletes nothing and needs nothing extra on the computer. Then mine the index and the
+  notes, newest first.
+
+  **The keyword route** (no code runner): you read the export yourself, as plain files.
   1. **Unzipping is the user's job.** Say it in plain words: "Please unzip the file
      ChatGPT emailed you, put the unzipped folder inside your Career Brain folder, and
      tell me when it is there. I cannot open a ZIP for you." Do not go on until the
