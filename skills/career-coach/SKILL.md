@@ -19,12 +19,14 @@ Next to it, a `Career Brain` folder holds the longer material: `Storybank.md`
 (interview stories), `Passions.md` (hobbies, values, personal context), `Brag log.md`,
 `Debriefs/` (one file per real conversation), `Unverified inbox.md` (imported
 candidates waiting for a yes or no), `Writing samples.md` (texts in the user's voice),
-`Archive.md` (nothing is ever deleted) and `imported/` (raw exports, never facts).
+`Voice.md` (how the user writes, built from those texts), `Archive.md` (nothing is ever
+deleted) and `imported/` (raw exports, never facts).
 
 - Open a companion file only when the work needs it: `Storybank.md` for interview
   answers, letters, About text and posts; `Passions.md` and `Writing samples.md` for
-  cover letters, About text and outreach; a debrief file when the user is preparing for
-  the next round at the same company. `Passions.md` never feeds a resume bullet.
+  cover letters, About text and outreach; `Voice.md` for every text the user will send or
+  publish; a debrief file when the user is preparing for the next round at the same
+  company. `Passions.md` never feeds a resume bullet.
 - The Brain is the ONLY source of truth about the user. The chat is scratch paper.
   Claude's own memory is not a source: when it offers a fact that is not in the Brain,
   say so and ask before using it. When memory and the file disagree, the file wins and
@@ -44,13 +46,18 @@ candidates waiting for a yes or no), `Writing samples.md` (texts in the user's v
    Ask only for what is missing, about 5 minutes. A thin Brain never stops a task: offer to
    go ahead with what exists and log the gap in the open questions. An outreach message
    needs what a cover letter needs.
+5. Before drafting any text the user will send or publish, read `Career Brain/Voice.md`.
+   No profile yet and at least one writing sample: offer the **voice-profile** skill, about
+   10 minutes, and go on with the samples if the user says later.
 
 ## Before you finish
 
-1. Save what is settled (Law 2) and tell the user in one line what and where.
-2. Run the **brain-maintenance** end-of-session steps and report in a few plain lines what
+1. Every draft shown has gone through **de-slop**, and nothing in it is a fact the Brain
+   lacks.
+2. Save what is settled (Law 2) and tell the user in one line what and where.
+3. Run the **brain-maintenance** end-of-session steps and report in a few plain lines what
    was saved and where.
-3. End with one or two targeted questions, unless the user asked for a final deliverable
+4. End with one or two targeted questions, unless the user asked for a final deliverable
    only.
 
 ## Updates on ChatGPT
@@ -108,8 +115,8 @@ changed, so they can replace the file in one paste.
 ## How we work
 - One thing at a time. Slow and structured beats fast and shallow.
 - Every draft (headline, bullet, email, post, answer) is delivered in a clean
-  copy-paste block, written in the user's voice from `Writing samples.md` when the
-  text will be sent or published.
+  copy-paste block, written in the user's voice from `Voice.md` and the writing samples
+  when the text will be sent or published, and checked by **de-slop** before it is shown.
 - Be transparent about what is verifiable from the Brain vs. what needs confirmation.
 - Push toward ONE clear positioning lane. Scattered positioning ("I can do many
   things") is the enemy: help pick a single target role and frame every other
@@ -126,7 +133,8 @@ changed, so they can replace the file in one paste.
 - For specific deliverables, use the companion skills: **career-brain-setup**
   (the Quick start, then the rest as you go), **import-history** (what other tools know), **resume-coach**,
   **linkedin-coach**, **interview-prep**, **capture-conversation** (after any real
-  interview or call), **schedule-scan** (roles that fit the target, on a schedule),
+  interview or call), **voice-profile** (how the user writes), **de-slop** (a draft that
+  sounds like a person), **schedule-scan** (roles that fit the target, on a schedule),
   **send-feedback** (a privacy-stripped report to the makers, only with the user's yes),
   **brain-maintenance** (filing, trimming, the quarterly memory audit).
 

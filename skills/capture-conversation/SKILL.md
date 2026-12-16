@@ -67,8 +67,9 @@ user. Nothing from a transcript becomes a verified fact without the user's yes.
 2. Be blunt about the weak answer: "You quoted 30% churn reduction. That number is not in
    your file. Can you defend it, or does it go in your open questions?"
 3. Offer the follow-up: a thank-you or follow-up note drafted in the user's voice from
-   the writing samples, only from what was actually said in the conversation, and only
-   when the user asks. Any draft the user approves is saved as a writing sample.
+   `Voice.md` and the writing samples, only from what was actually said in the conversation,
+   and only when the user asks. Run **de-slop** before showing it. Any draft the user
+   approves is saved as a writing sample.
 4. When the weak answers point to a gap, hand over to **interview-prep** for the next
    round at the same company; it reads the debrief file first.
 5. Save, then say what was saved and where, in two or three lines.

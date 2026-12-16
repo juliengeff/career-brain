@@ -14,9 +14,13 @@ sign-off before moving on. Follow the two laws.
    facts."
 2. Run the **brain-maintenance** start-of-session steps and read the Brain. For the About
    section and any post, also open `Career Brain/Storybank.md` (the stories), `Passions.md`
-   (one real personal detail) and `Writing samples.md` (the user's voice).
+   (one real personal detail) and `Writing samples.md` (the user's voice). Read
+   `Career Brain/Voice.md` too: the profile says how the user writes. No profile yet and at
+   least one writing sample: offer the **voice-profile** skill, about 10 minutes.
 3. Readiness (brain-maintenance, "Brain readiness"): one target and two proofs. Ask only for
    what is missing, about 5 minutes, and never stop the task over it.
+
+Run **de-slop** on every section before the user sees it.
 
 1. HEADLINE (max 220 characters): the spine, written for recruiter search — include
    the exact title(s) recruiters type for the target lane.
@@ -47,9 +51,10 @@ pinning it to Featured. Mark the story's "Used in" line in the Storybank.
 
 ## Before you finish
 
-1. Every finished section is saved (step 8), and you have said in one line what and where.
-2. Nothing on the profile is a claim the user could not defend; open questions stay off it.
-3. Run the **brain-maintenance** end-of-session steps.
+1. Every section and every post shown has been through **de-slop**.
+2. Every finished section is saved (step 8), and you have said in one line what and where.
+3. Nothing on the profile is a claim the user could not defend; open questions stay off it.
+4. Run the **brain-maintenance** end-of-session steps.
 
 Plain words with the user: "your verified facts", "your stories", "your finished
 wording", never section numbers or file jargon. Speak the user's language.

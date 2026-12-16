@@ -28,12 +28,13 @@ stored under a `.claude/` folder: cloud and remote sessions cannot write there.
 | `Career Brain/Debriefs/<date> <topic>.md` | One file per captured conversation | Interview prep for the same company, follow-up emails |
 | `Career Brain/Unverified inbox.md` | Imported candidates waiting for yes/no | Whenever the user has time to confirm a few |
 | `Career Brain/Writing samples.md` | Texts in the user's voice, liked and disliked | Any draft the user will send or publish |
+| `Career Brain/Voice.md` | How the user writes: traits with quotes, words used and never used, rules from their edits | Any draft the user will send or publish |
 | `Career Brain/Archive.md` | Retired wording, rejected candidates, moved material | Only when the user asks about an old version |
 | `Career Brain/imported/<tool>/*.md` | Raw exports, as notes | Never read as facts; mined once into the inbox |
 
 The layout of each file is in this skill's `references/` folder: `main-file-layout.md`,
 `storybank-layout.md`, `passions-layout.md`, `brag-log-layout.md`, `debrief-layout.md`,
-`unverified-inbox-layout.md`, `writing-samples-layout.md`, `archive-layout.md`. Create a
+`unverified-inbox-layout.md`, `writing-samples-layout.md`, `voice-layout.md`, `archive-layout.md`. Create a
 companion file from its layout the first time something needs to go there. Say so in
 one line: "I started your Storybank file and saved this story there."
 
@@ -121,7 +122,7 @@ rounds left out of the Quick start get done: a few minutes, when a task asks for
 | Task | What the Brain must hold | The round that fills a gap (career-brain-setup) |
 |---|---|---|
 | Resume | One target, and verified facts for the last two roles | Target in full; Role by role |
-| Cover letter or outreach message | At least 2 stories, one target, and 1 writing sample | More stories; Target in full; Writing samples |
+| Cover letter or outreach message | At least 2 stories, one target, and a voice profile | More stories; Target in full; Writing samples (which ends in the voice profile) |
 | Interview prep | At least 3 stories, and the guardrails filled in | More stories; Guardrails |
 | LinkedIn profile | One target, and 2 proofs | Target in full; Role by role |
 | Job scan | One target | Round 1 of the Quick start |
@@ -132,21 +133,24 @@ What counts:
 - **A role with its facts**: title, dates, and what the user owned or built.
 - **The guardrails, filled in**: the part holds at least one line. When the user says there
   is nothing to add, write "Nothing to add, said on <date>" so the question is not asked again.
-- **A writing sample**: any text of the user's own in the writing samples.
+- **A voice profile**: `Voice.md` exists and holds at least one trait. A profile built from
+  one or two texts counts; its traits are marked provisional. A user with writing samples
+  and no profile is missing only the profile: say so, and offer to build it from the texts
+  they already gave.
 
 The check:
-1. Count what the task needs. Open the Storybank or the writing samples only when the task
+1. Count what the task needs. Open the Storybank or the voice profile only when the task
    needs them.
 2. Everything is there: say nothing about it and go on.
 3. Something is missing: say in two lines what is missing and why this task needs it, and ask
-   for only that. For example: "For a cover letter I need two stories and one text of yours.
-   You have one story and no text yet. About 5 minutes to fill that? Or I go ahead with what
-   we have." Name only what is missing, never the whole list.
+   for only that. For example: "For a cover letter I need two stories and a profile of how
+   you write. You have one story and no profile yet. About 10 minutes to fill that? Or I go
+   ahead with what we have." Name only what is missing, never the whole list.
 4. Yes: run the matching round from career-brain-setup, only the part that covers the gap,
    then go back to the task.
 5. No, or later: go on with what exists. A thin Brain never stops a task. Tell the user which
    part of the draft rests on less, and write one line to the open questions, for example
-   "Cover letter written with one story and no writing sample, 2026-12-15". Ask again at most
+   "Cover letter written with one story and no voice profile, 2026-12-15". Ask again at most
    once per session.
 
 ## During the session

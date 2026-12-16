@@ -19,6 +19,7 @@ text, the older text goes to the archive first.
 | A decision about strategy or approach | Main file, decisions log | Date, decision, one-line reason, newest first |
 | A text the user wrote and likes, or an approved draft | `Writing samples.md`, Liked | Dated, type of text, source, text verbatim |
 | A text the user dislikes | `Writing samples.md`, Disliked | Dated, type, one-line reason, text verbatim |
+| A trait of how the user writes, a word they use or never use, a rule from their edits | `Voice.md`, under its heading | One line each, with a quote from their own text; provisional until a second text or edit backs it |
 | Anything unresolved, including "I don't know" after the ladder | Main file, open questions | One checkbox line with what is known so far |
 | Rejected candidate, retired wording, text moved out for length | `Archive.md` | Dated, what it was, where it came from, why moved, text verbatim |
 | Notes made from a raw export of another tool | `imported/<tool>/` | Raw import; never edited, never read as fact |

@@ -1,6 +1,6 @@
 ---
 name: career-brain-setup
-description: Builds the user's private "My Career Brain" file through a Quick start of three short rounds, about 25 minutes in all, then fills in the rest as the user applies. Use when the user says "set up my Career Brain", "onboard me", "get me started", "continue my setup", "where were we", or when there is no Brain file in the folder yet. Also runs the on-demand rounds (stories, guardrails, target, positioning, passions, writing samples) when a task needs what is missing.
+description: Builds the user's private "My Career Brain" file through a Quick start of three short rounds, about 25 minutes in all, then fills in the rest as the user applies. Use when the user says "set up my Career Brain", "onboard me", "get me started", "continue my setup", "where were we", or when there is no Brain file in the folder yet. Also runs the on-demand rounds (stories, guardrails, target, positioning, passions, writing samples and the voice profile) when a task needs what is missing.
 ---
 
 # Career Brain — setup: Quick start, then learn as you go

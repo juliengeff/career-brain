@@ -105,9 +105,10 @@ sound like a person. It never goes in a resume bullet."
 
 Create `Passions.md` from its layout if it does not exist; save.
 
-## Writing samples (10 minutes)
+## Writing samples (10 minutes, then about 10 more for the voice profile)
 
-Purpose: `Career Brain/Writing samples.md`. No minimum.
+Purpose: `Career Brain/Writing samples.md`, and from it the voice profile, `Career Brain/Voice.md`.
+No minimum.
 
 1. "Do you have anything you wrote and liked? Old cover letters, emails you were happy with,
    LinkedIn posts, a blog or newsletter, anything. Paste or drop whatever exists. 'None' is
@@ -131,6 +132,12 @@ Purpose: `Career Brain/Writing samples.md`. No minimum.
 Create `Writing samples.md` from its layout if it does not exist; save every sample
 verbatim with date, type and source. Tell the user: "I will use these so my drafts sound
 like you."
+
+5. Build the voice profile from what you just gathered: hand over to the **voice-profile**
+   skill, naming it in one line. Say: "Now I learn how you write from these texts, then I
+   check every draft against it. About 10 minutes." When the user wants to stop after the
+   samples, save them and say: "Later is fine. I will ask again when a cover letter needs it."
+   The round counts as done when the profile is saved or the user has said later.
 
 ## Pitch and wrap (15 minutes)
 

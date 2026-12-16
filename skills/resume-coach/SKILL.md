@@ -13,7 +13,9 @@ Follow the two laws (never invent facts; save results to the Brain).
    facts." For a cover letter: "...you want a cover letter drafted from your own stories."
 2. Run the **brain-maintenance** start-of-session steps. The user's "My Career Brain" file
    is the only source of truth. Open `Career Brain/Storybank.md` when a bullet needs the
-   outcome behind a story; never open `Passions.md` for the resume itself.
+   outcome behind a story; never open `Passions.md` for the resume itself. Open
+   `Career Brain/Voice.md` for the summary and the cover letter. No profile yet and at
+   least one writing sample: offer the **voice-profile** skill, about 10 minutes.
 3. Readiness (brain-maintenance, "Brain readiness"). Resume: one target and verified facts
    for the last two roles. Cover letter: at least two stories, one target and one writing
    sample. Ask only for what is missing, about 5 minutes, and never stop the task over it.
@@ -39,24 +41,27 @@ Follow the two laws (never invent facts; save results to the Brain).
    years' experience). If a bullet has no defensible outcome, it earns its place
    another way or it goes. Nothing from `Passions.md` or `Unverified inbox.md` goes in.
 4. Any number you're tempted to sharpen: ask first (Law 1).
-5. Finish with the full resume text in one copy-paste block. Save the approved
+5. Run **de-slop** on each block before the user sees it. Finish with the full resume text
+   in one copy-paste block. Save the approved
    summary + key bullets to the finished wording (Law 2); the previous versions go to
    `Archive.md`. The approved summary is also added to `Writing samples.md`.
 6. COVER LETTER CORE, when asked: read `Storybank.md`, `Passions.md` and
    `Writing samples.md`. Open with the spine, prove it with one or two verified stories,
    add ONE real personal detail from the passions that fits this reader, close with the
-   ask. First person, short paragraphs, the user's voice, no buzzwords. Save the
-   approved core to the finished wording and the text to the writing samples. When this is
-   the first cover letter the user has approved (no earlier one in the writing samples) and
-   the Feedback offers line is below "2 of 2 shown", make the feedback offer once, as the
-   **send-feedback** skill words it, and count it on that line.
+   ask. First person, short paragraphs, the user's voice from `Voice.md`, no buzzwords; run
+   **de-slop** before the user sees it. Save the approved core to the finished wording and
+   the text to the writing samples. When this is the first cover letter the user has
+   approved (no earlier one in the writing samples) and the Feedback offers line is below
+   "2 of 2 shown", make the feedback offer once, as the **send-feedback** skill words it,
+   and count it on that line.
 
 ## Before you finish
 
-1. Everything the user approved is saved (steps 5 and 6), and you have said in one line what
+1. Every block shown has been through **de-slop**, and every line is a fact from the Brain.
+2. Everything the user approved is saved (steps 5 and 6), and you have said in one line what
    and where.
-2. After the first approved cover letter, the feedback offer has been made once (step 6).
-3. Run the **brain-maintenance** end-of-session steps.
+3. After the first approved cover letter, the feedback offer has been made once (step 6).
+4. Run the **brain-maintenance** end-of-session steps.
 
 Plain words with the user: "your verified facts", "your guardrails", "your finished
 wording", never section numbers or file jargon. Speak the user's language.
