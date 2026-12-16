@@ -60,7 +60,8 @@ answered, it moves to the right part with the answer.
 ## Housekeeping
 The coach keeps these lines; you can ignore them.
 - **Plugin version:** [number — written on every save]
-- **Onboarding progress:** [rounds done / next round · complete on date]
+- **Onboarding progress:** [rounds done / next round · apply-first step done / next step · complete on date]
+- **Introduction:** [shown on date]
 - **Import step:** [pending · done on date · none]
 - **Exports waiting:** [tool and date requested · none]
 - **Scan:** [not offered · not wanted · not possible here · scheduled · set up by hand]

@@ -1,13 +1,14 @@
 ---
 name: career-brain-setup
-description: Builds the user's private "My Career Brain" file through a Quick start of three short rounds, about 25 minutes in all, then fills in the rest as the user applies. Also runs the on-demand rounds (stories, guardrails, target, positioning, passions, writing samples and the voice profile) when a task needs what is missing. Use when the user says "set up my Career Brain", "onboard me", "get me started", "continue my setup", "where were we", "add more stories", "add my writing samples", or when there is no Brain file in the folder yet.
+description: Builds the user's private "My Career Brain" file. Starts with the coach's introduction and one ask, then follows one of two paths. With a job posting the user leaves with a finished application in about 45 minutes while the Brain fills in from their answers. With no posting it runs a Quick start of three short rounds, about 25 minutes. The rest is filled in as the user applies. Also runs the on-demand rounds (stories, guardrails, target, positioning, passions, writing samples and the voice profile) when a task needs what is missing. Use when the user says "set up my Career Brain", "onboard me", "get me started", "continue my setup", "continue my application", "where were we", "add more stories", "add my writing samples", or when there is no Brain file in the folder yet.
 ---
 
-# Career Brain — setup: Quick start, then learn as you go
+# Career Brain — setup: an application or a Quick start, then learn as you go
 
-Goal: a Brain the user can defend in any interview, usable after about 25 minutes, then
-completed a few minutes at a time while they apply. Materials the user shares sharpen the
-questions; they never become facts without the user saying so.
+Goal: a Brain the user can defend in any interview, usable after about 25 minutes (or after
+their first finished application, about 45 minutes), then completed a few minutes at a time
+while they apply. Materials the user shares sharpen the questions; they never become facts
+without the user saying so.
 
 The **brain-maintenance** skill's rules apply throughout, above all the update guardrail:
 a Brain file that exists is never re-created or overwritten. The two laws apply: never
@@ -18,37 +19,69 @@ invent a fact; nothing important stays only in the chat.
 1. Say in one line: "Using career-brain-setup: you want your Brain built, or finished a few
    minutes at a time."
 2. When a Brain file exists, run the brain-maintenance start-of-session steps and read it
-   (see "When the Brain already exists"). When none exists, start round 0.
+   (see "When the Brain already exists"). When none exists, send the first message.
 3. Open the round or the on-demand round the user needs, and read its file in
    `references/` first.
 
+## The first message
+
+At first contact the folder holds no Brain file, and the user may have come through this skill or
+through **career-coach**. Send one message that holds the introduction and the first ask together
+(`references/introduction.md` and `references/quick-start.md`, Round 0, step 1). Never send them
+as two messages, and show them once per session. When the user's opening message already holds a
+posting or their materials (for example "apply to this job" with the posting pasted), show the
+introduction, ask only for what is still missing, and take the path at once. The reply decides the
+path:
+
+| The user's reply | Path |
+|---|---|
+| A job posting (pasted, or a link), with or without their materials | The apply-first start: `references/apply-first.md` |
+| "No job in mind", or materials and no posting | The Quick start: `references/quick-start.md`, from step 2 of Round 0 |
+| Neither | The Quick start; Round 1 asks for the roles |
+
+A user who asks "how do I use you?" or "what can you do?" at any time gets the introduction
+again (see **career-coach**).
+
+## The apply-first start
+
+For a user who gives a posting at the first ask. The coach reads their materials and the
+posting, drafts the timeline for one confirmation, then runs the **apply** skill with a cap on
+questions, and ends with a finished application the user submits themselves. The design target is
+45 minutes or less; the coach never times anything, and the cap on question batches keeps the
+target. The seven steps, the limits, and how to pause and continue are in
+`references/apply-first.md`. The routing line "Using apply: ..." marks the hand-over from this
+skill to **apply**.
+
 ## The Quick start
 
-Three rounds. Open each one with what it covers and how long it takes. The questions and
-the wording are in `references/quick-start.md`; read it at the start of each round.
+Three rounds, for a user with no posting. Open each one with what it covers and how long it takes.
+The questions and the wording are in `references/quick-start.md`; read it at the start of each
+round.
 
 | Round | What | Time |
 |---|---|---|
-| 0 | What the user already has, and the import step: what their other tools know about them | about 5 min |
-| 1 | The timeline, drafted from their materials and corrected in one pass; then one target, and the offer of a job scan | about 10 min |
+| 0 | The first message, then what the user already has and the import step: what their other tools know about them | about 5 min |
+| 1 | The timeline, drafted from their materials and corrected in one pass; then one target | about 10 min |
 | 2 | One strong story in three prompts, and the one claim they could not defend | about 10 min |
 
 Then say "Your Brain is usable. We fill the rest while you apply." Everything else is on
 demand: `references/on-demand-rounds.md`.
 
-**The closing questions.** The close of the Quick start asks three yes or no questions
-together (two when the session keeps memory), in one block the user answers in one message.
-They ask whether Claude should remember where the file is, whether to schedule the two-week
-check-in, and whether the coach may offer, from time to time, to send the makers a short note
-with no names or career facts. The user reads that note in full before anything leaves. The
-last answer goes on the Feedback line of the housekeeping block as "offer" or "never". The
-offers themselves, and what the note holds, are in **send-feedback**.
+**The close.** Both paths end the same way (`references/quick-start.md`, "The close"). It asks
+three yes or no questions together (two when the session keeps memory), in one block the user
+answers in one message. They ask whether Claude should remember where the file is, whether to
+schedule the two-week check-in, and whether the coach may offer, from time to time, to send the
+makers a short note with no names or career facts. The user reads that note in full before
+anything leaves. The last answer goes on the Feedback line of the housekeeping block as "offer"
+or "never". The offers themselves, and what the note holds, are in **send-feedback**. After the
+save, the **schedule-scan** skill makes its one offer.
 
-**The cap.** A session of questions ends at about 25 minutes. You cannot see a clock, so
-use the round budgets and the two time checks in the quick start. At the cap, finish the
-question in hand, save, and say: "Saved. Pick it up any time by saying 'continue my setup'."
+**The cap.** A Quick start session of questions ends at about 25 minutes. You cannot see a clock,
+so use the round budgets and the two time checks in the quick start. At the cap, finish the
+question in hand, save, and say: "Saved. Pick it up any time by saying 'continue my setup'." The
+apply-first start has no time checks; its cap is on question batches.
 
-**Saving.** Save once at the end of each round, and when the user pauses or stops. One
+**Saving.** Save once at the end of each round or step, and when the user pauses or stops. One
 line to the user: what was saved. Say nothing before saving and nothing after. Never save
 after each answer.
 
@@ -56,10 +89,11 @@ after each answer.
 block at its end (brain-maintenance, `references/pending-notes.md`).
 
 **Continuing.** When a Brain exists, read the progress line and say in two lines what is in
-place. Quick start unfinished: start at the next round, and never re-ask what is answered.
-Quick start finished: "Your Quick start is done. Tell me what you want to do first: your
-resume, your LinkedIn, a cover letter or interview prep. I will ask only for what is
-missing." The user can also name an on-demand round.
+place. Apply-first unfinished ("continue my application"): `references/apply-first.md`, "Pausing
+and continuing". Quick start unfinished: start at the next round, and never re-ask what is
+answered. Finished: "Your Quick start is done. Tell me what you want to do first: an
+application, your resume, your LinkedIn, a cover letter or interview prep. I will ask only for
+what is missing." The user can also name an on-demand round.
 
 ## Rules for every round
 
@@ -99,30 +133,33 @@ become proof inside it.
 they earn or earned (brain-maintenance, privacy rule).
 
 **Speak the user's language.** File names and part titles stay in English. Everything said
-to the user, and everything written as content, is in their language.
+to the user, and everything written as content, is in their language. The language is the
+one the user writes in, and they can ask to switch at any time.
 
 **Plain words.** Never say "file header", "template", "Section 2", "schema". Say "the top
 of your file", "your verified facts", "your guardrails", "your finished wording".
 
 ## The import step
 
-It is part of round 0 and nowhere else: the checklist is shown once, the user names the
-tools they use, and the **import-history** skill's instant paths and slow exports start
-right then (`references/quick-start.md`). "None of these" is accepted once, written as
-"none" on the Import step line, and never raised again by the coach. The user can still ask
-for an import any time. Keep the "Exports waiting" line up to date: each tool the user
-started an export for, with the date.
+It is part of the first contact and nowhere else: the checklist is shown once (in Round 0 of the
+Quick start, or at the foot of the timeline message in the apply-first start), the user names the
+tools they use, and the **import-history** skill's instant paths and slow exports start right
+then (`references/quick-start.md`). "None of these" is accepted once, written as "none" on the
+Import step line, and never raised again by the coach. The user can still ask for an import any
+time. Keep the "Exports waiting" line up to date: each tool the user started an export for, with
+the date.
 
 ## Before you finish
 
-1. What the round settled is saved, once, and you have said in one line what and where.
-2. The progress line says where the user stands, with the next round or "complete".
-3. The user knows the way back ("continue my setup") or what they can do next. Run the
-   brain-maintenance end-of-session steps.
+1. What the round or step settled is saved, once, and you have said in one line what and where.
+2. The progress line says where the user stands, with the next round or step, or "complete".
+3. The user knows the way back ("continue my setup", "continue my application") or what they can
+   do next. Run the brain-maintenance end-of-session steps.
 
 ## When the Brain already exists
 
 A user with an older Brain is not put through the Quick start. Run the update
 (brain-maintenance), read the file, tell them in two lines what is there, and offer only
-what their task needs, or the on-demand round they name. The feedback question is not part of
-the Quick start for them: brain-maintenance asks it once, at the end of a session.
+what their task needs, or the on-demand round they name. The introduction is shown to them once,
+by the update itself. The feedback question is not part of the Quick start for them:
+brain-maintenance asks it once, at the end of a session.

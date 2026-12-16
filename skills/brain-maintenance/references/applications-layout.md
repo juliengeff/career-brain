@@ -14,4 +14,6 @@ Postings waiting for an application, one line each, newest first.
 
 ## Sent
 One line per application, newest first. The outcome is added to the line when you tell your coach.
-- [date] — [role] at [company] — via [source] — readiness: [n] backed, [n] partly, [n] not backed, out of [total] must-haves — angle: [which story led, the tone, the length] — files: Career Brain/Applications/[date] [company]/ — status: [prepared · sent on date] — outcome: [waiting · reply · interview · offer · rejected · silence after three weeks, on date]
+- [date] — [role] at [company] — via [source] — readiness: [n] backed, [n] partly, [n] not backed, out of [total] must-haves — angle: [which story led, the tone, the length] — files: Career Brain/Applications/[date] [company]/ — status: [started, with the stage reached: posting read · timeline confirmed · questions answered · documents approved; or prepared; or sent on date] — outcome: [waiting · reply · interview · offer · rejected · silence after three weeks, on date]
+
+A line with the status "started" is an application paused part way. Before the documents exist, the readiness and the angle read "not yet". The coach picks it up when you say "continue my application".

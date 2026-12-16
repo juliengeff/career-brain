@@ -50,7 +50,8 @@ Then make these changes and no others:
    has none at all, add the Housekeeping block from `references/main-file-layout.md` at the
    end of the file.
 2. **Missing housekeeping lines.** Add each one that is not there, with these starting
-   values: Import step: pending. Exports waiting: none. Scan: not offered. Feedback: not
+   values: Introduction: shown on, with today's date (section 3 below shows it in this same message).
+   Import step: pending. Exports waiting: none. Scan: not offered. Feedback: not
    asked yet. Feedback last offered: never offered. Feedback not now: 0. Feedback paused on:
    none. Leave every line that exists exactly as it is, including an old "Import reminder"
    line and an old "Feedback offers" line, which the plugin no longer reads. Ask the consent
@@ -74,4 +75,10 @@ the copy of their files is, what you added, and that nothing else changed. For e
 inside Career Brain (named 2026-12-15 v2.0), and added only the version line and two
 housekeeping lines. Nothing else changed."
 
-Then carry on with the session. Never repeat the report in later sessions.
+When the "Introduction" line was missing (every Brain from version 2.2.2 or older), show the
+introduction once, in the same message and right after the report: the text for a Brain that
+exists, from `career-brain-setup/references/introduction.md`, in the user's language. Never show it
+this way again; the user can ask for it any time with "how do I use you?".
+
+Then carry on with the session, in the same reply when the user came with a task. Never repeat the
+report in later sessions.

@@ -31,16 +31,17 @@ stored under a `.claude/` folder: cloud and remote sessions cannot write there.
 | `Career Brain/Voice.md` | How the user writes: traits with quotes, words used and never used, rules from their edits | Any draft the user will send or publish |
 | `Career Brain/Applications.md` | Standard answers for forms, the apply queue, one line per application with its outcome | Every application; the outcome check |
 | `Career Brain/Lessons.md` | Rules learned from the user's own applications, and the dated log behind them | Before every application; the quarterly audit |
-| `Career Brain/Applications/<date> <company>/` | The tailored resume, the cover letter and the merged file of one application | When the user asks for a file again |
+| `Career Brain/Applications/<date> <company>/` | The posting as the user gave it, the tailored resume, the cover letter and the merged file of one application | When the user asks for a file again, or says "continue my application" |
 | `Career Brain/Scan/<date>.md` | One shortlist per scan run, ending with the apply queue | When the user applies from the list; the next scan skips what is already there |
 | `Career Brain/Backups/<date> v<old>/` | A copy of the user's files, made before an update | Only when the user asks to go back |
+| `Career Brain/Backups/<date> LinkedIn/<section>.md` | The text of one LinkedIn section as it stood before the coach replaced it in the browser | Only when the user asks to put a section back |
 | `Career Brain/Archive.md` | Retired wording, rejected candidates, moved material | Only when the user asks about an old version |
 | `Career Brain/imported/<tool>/*.md` | Raw exports, as notes | Never read as facts; mined once into the inbox |
 
 The layout of each file is in this skill's `references/` folder: `main-file-layout.md`,
 `storybank-layout.md`, `passions-layout.md`, `brag-log-layout.md`, `debrief-layout.md`,
 `unverified-inbox-layout.md`, `writing-samples-layout.md`, `voice-layout.md`,
-`applications-layout.md`, `lessons-layout.md`, `archive-layout.md`. Create a
+`applications-layout.md`, `lessons-layout.md`, `linkedin-backup-layout.md`, `archive-layout.md`. Create a
 companion file from its layout the first time something needs to go there. Say so in
 one line: "I started your Storybank file and saved this story there."
 
@@ -96,8 +97,8 @@ open questions, the inbox or the archive.
 ## Before you start: the start of session
 
 1. Find `My Career Brain.md` in the working folder and read it whole. If there is none,
-   stop and offer the **career-brain-setup** onboarding; do nothing else first. A file
-   that exists is never re-created.
+   hand over to **career-brain-setup**, whose first message holds the introduction and the first
+   ask; do nothing else first, and make no separate offer. A file that exists is never re-created.
 2. Version check. Compare the "Plugin version" line of the housekeeping block with the
    running version (`references/current-version.md`). The same: go on. Missing or older:
    run the update first (`references/migration.md`), before anything else, then go on.
@@ -110,8 +111,11 @@ open questions, the inbox or the archive.
    filed and where (`references/pending-notes.md`).
 5. Check the housekeeping block at the bottom of the main file: onboarding progress,
    last brag log entry, last memory audit, and the Feedback lines (what the user allowed,
-   the date of the last offer, the "not now" count and the date offers were paused). Note
-   what is due; raise it at the end of the session unless the user came in for exactly that.
+   the date of the last offer, the "not now" count and the date offers were paused). A
+   progress line that names an application paused part way counts as due. Note what is due;
+   raise it at the end of the session unless the user came in for exactly that. For a paused
+   application the raising is one line: "Your application to [company] is paused. Say 'continue
+   my application' when you want to finish it."
    The "Exports waiting" line is the exception: when it names a tool, ask once now, in one line, whether that export has
    arrived. On yes, run the deep import in **import-history**; if the user has given up
    on it, write "none" on the line. Never ask twice in one session.
@@ -130,7 +134,7 @@ rounds left out of the Quick start get done: a few minutes, when a task asks for
 |---|---|---|
 | Resume | One target, and verified facts for the last two roles | Target in full; Role by role |
 | Cover letter or outreach message | At least 2 stories, one target, and a voice profile | More stories; Target in full; Writing samples (which ends in the voice profile) |
-| Application (apply) | One target, verified facts for the last two roles, at least 2 stories, and a voice profile | Target in full; Role by role; More stories; Writing samples |
+| Application (apply) | One target, verified facts for the last two roles, at least 2 stories, and a voice profile (not asked for the first letter) | Target in full; Role by role; More stories; Writing samples |
 | Interview prep | At least 3 stories, and the guardrails filled in | More stories; Guardrails |
 | LinkedIn profile | One target, and 2 proofs | Target in full; Role by role |
 | Job scan | One target | Round 1 of the Quick start |
@@ -145,6 +149,11 @@ What counts:
   one or two texts counts; its traits are marked provisional. A user with writing samples
   and no profile is missing only the profile: say so, and offer to build it from the texts
   they already gave.
+- **The first letter**: the writing samples hold no approved cover letter yet. For an
+  application, the voice profile is then not asked for. The letter is written from the user's own
+  texts in their materials, and the edits they make to it start the profile. The apply-first start
+  (**career-brain-setup**) meets the other needs of an application with its own questions, so it
+  offers no round. A cover letter written outside an application keeps the requirement above.
 
 The check:
 1. Count what the task needs. Open the Storybank or the voice profile only when the task
@@ -189,7 +198,8 @@ Run these before the last reply, in this order, and report in a few plain lines.
    anything personal to Passions. Keep a one-line pointer where the text was. Tell the
    user what moved and why.
 3. **Brag log check.** If the last entry is 14 or more days old (or there is none and
-   onboarding is done), ask the four questions, one at a time, then write the dated
+   onboarding finished 14 or more days ago, so the session that finishes it asks nothing), ask the
+   four questions, one at a time, then write the dated
    block (`references/where-to-file.md`, "Brag log"). Skip when the user is clearly short
    of time; say when you will ask again.
 4. **Outcome check.** Open `Applications.md` when it exists. For each application sent more

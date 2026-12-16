@@ -5,26 +5,35 @@ in later, when a task needs it (`on-demand-rounds.md`). Speak the user's languag
 the wording, keep the order and the intent. Save once at the end of each round and when
 the user pauses; never in between.
 
+This file is the path for a user with no job posting. A user who gives a posting at the first
+ask takes `apply-first.md` and comes back here only for the close.
+
 Time: you cannot see a clock. Stay inside each round's budget, and use the two time checks
 below. When the user is at about 25 minutes, finish the question in hand, save, and say:
 "Saved. Pick it up any time by saying 'continue my setup'."
 
-## Round 0: what you have, and what your other tools know (about 5 minutes)
+## Round 0: the first message, then what your other tools know (about 5 minutes)
 
-Open with: "Round 0 of 3, about 5 minutes: what you already have, and what your other
-tools already know about you."
+1. **The first message**, once, at first contact. One message, in this order: the introduction
+   (`introduction.md`), then the first ask, in the user's language, in these words translated:
 
-1. One message, two questions: "What is your full name? It goes at the top of your Career
-   Brain. And which language do you want to work in?" Then switch to that language.
-2. "Share what you already have. Anything from this list helps; nothing is required:
-   - your current resume or CV, and older versions
-   - your LinkedIn profile: the address, or the PDF (on your profile, the More button has a
-     Save to PDF option)
-   - a personal site, portfolio or bio
-   - job descriptions for roles you held
-   - performance reviews, peer feedback, recommendation letters
-   - a brag doc or a list of wins
-   - old cover letters"
+   > To start, send me this in one message, whatever you have:
+   > 1. A job you want to apply to now. Paste the posting or send the link; if the application
+   >    form is open, paste its questions too. No job in mind? Say so.
+   > 2. What you already have: your resume or CV and older versions, your LinkedIn profile (the
+   >    address, or the PDF; on your profile, the More button has a Save to PDF option), a
+   >    personal site or bio, job descriptions for roles you held, performance reviews, peer
+   >    feedback or recommendation letters, a list of wins, old cover letters. Nothing is
+   >    required.
+   > 3. Your full name, as it goes at the top of your file, if it is not on your resume.
+
+   When the user's opening message already holds a posting or their materials, show the
+   introduction and put only the asks that are still missing after it. Work in the language the
+   user wrote in, and switch when they ask. A posting in the reply:
+   stop here and follow `apply-first.md`. No posting, or "no job in mind": go on with step 2
+   and never ask for a posting again in this setup.
+2. Open with: "Round 0 of 3, about 5 minutes: what your other tools already know about you."
+   When no name came with the reply or the materials, ask it in the same message, in one line.
 3. **The import step.** Show this checklist once, in one message: "Which of these have you
    used for anything work-related? Name any, or say 'none of these'.
    - ChatGPT
@@ -48,10 +57,11 @@ tools already know about you."
 7. Save once. Create `My Career Brain.md` only if there is none, from
    `references/main-file-layout.md` in this skill's folder, with the name, the date, the
    plugin version and these housekeeping lines: Onboarding progress "quick start, round 0
-   done; next: round 1"; Import step "done" with the date, "pending" when the user went
-   straight on, or "none"; Exports waiting, each tool with the date the user started it, or
-   "none"; Feedback "not asked yet"; Feedback last offered "never offered"; Feedback not now
-   "0"; Feedback paused on "none". One line to the user: what was saved.
+   done; next: round 1"; Introduction "shown on" with the date; Import step "done" with the
+   date, "pending" when the user went straight on, or "none"; Exports waiting, each tool
+   with the date the user started it, or "none"; Feedback "not asked yet"; Feedback last
+   offered "never offered"; Feedback not now "0"; Feedback paused on "none". One line to the
+   user: what was saved.
 
 ## Round 1: your timeline in one pass, then one target (about 10 minutes)
 
@@ -81,11 +91,7 @@ correct it in one go, then we pick one target."
 5. Save once: the timeline to the verified facts, landmines to the guardrails, open rows to
    the open questions, the target to the positioning, the progress line "quick start,
    round 1 done; next: round 2". One line to the user: what was saved.
-6. **The scan offer**, right after the target is saved. Hand over to the **schedule-scan**
-   skill: it checks what this platform can do, asks its own short questions, and saves its
-   own line. A "no" costs nothing: it is written as "not wanted" and the offer is never
-   repeated unless the user asks.
-7. **Time check, first of two.** Ask: "Roughly how many minutes since we started? I cannot
+6. **Time check, first of two.** Ask: "Roughly how many minutes since we started? I cannot
    see a clock." At about 20 minutes or more, offer to stop here ("continue later");
    otherwise go on to round 2.
 
@@ -117,7 +123,9 @@ the one claim you would rather not have to defend."
    corrected landmine; without one, to the open questions with what is known.
 6. Go on to the close. Round 2 is saved there, in one save.
 
-## The close (about two minutes)
+## The close (about two minutes, plus the scan setup when the user says yes)
+
+Both paths end here: the Quick start after Round 2, and the apply-first start after its step 6.
 
 1. Say, in the user's language: "Your Brain is usable. We fill the rest while you apply."
 2. Make Claude remember the essentials: state the five stable facts and write the "Remember
@@ -154,10 +162,14 @@ the one claim you would rather not have to defend."
      these notes to see what works and what breaks), then ask this question again. A second
      silence leaves the line at "not asked yet", and **brain-maintenance** asks once more at
      the end of a later session.
-4. Save once: the story to `Career Brain/Storybank.md` (created from its layout if it does
-   not exist yet, with source "quick start" and the date), the claim to the guardrails, the
-   answer on the Check-in line, the answer on the Feedback line, the progress line "quick
-   start complete" with the date. One line to the user: what was saved.
-5. Point to what comes next: "What do you want to do first: your resume, your LinkedIn, a
-   cover letter or interview prep? I will ask only for what is missing, five minutes at a
-   time."
+4. Save once: on the Quick start path, the story to `Career Brain/Storybank.md` (created from
+   its layout if it does not exist yet, with source "quick start" and the date) and the claim
+   to the guardrails; on both paths, the answer on the Check-in line, the answer on the
+   Feedback line, the progress line "quick start complete" with the date. One line to the user:
+   what was saved.
+5. **The scan offer.** Hand over to the **schedule-scan** skill: it checks what this platform
+   can do, asks its own short questions, and saves its own line. A "no" costs nothing: it is
+   written as "not wanted" and the offer is never repeated unless the user asks.
+6. Point to what comes next. On the Quick start path: "What do you want to do first: your
+   resume, your LinkedIn, a cover letter or interview prep? I will ask only for what is
+   missing, five minutes at a time." On the apply-first path, the line in `apply-first.md`.

@@ -1,6 +1,6 @@
 ---
 name: apply
-description: Takes the user from a job posting to a finished application that they submit themselves. Reads every field of the form first, answers only from the Brain, the resume and what the user confirmed, asks the missing answers once in one batch, tailors the resume and the cover letter from verified facts, merges them into one file when the form allows one upload, checks them against the ATS list, runs a readiness score and the pre-submit gate, and stops before Submit. Logs each application and its outcome and learns from the results. Works on one posting or on a queue of postings. Use when the user says "apply to this job", "prepare this application", "apply to today's list", "tailor my resume for this role", "fill in this form", or "I got a reply".
+description: Takes the user from a job posting to a finished application that they submit themselves. Reads every field of the form first, answers only from the Brain, the resume and what the user confirmed, asks the missing answers once in one batch, tailors the resume and the cover letter from verified facts, merges them into one file when the form allows one upload, checks them against the ATS list, runs a readiness score and the pre-submit gate, and stops before Submit. Logs each application and its outcome and learns from the results. Works on one posting or on a queue of postings, and picks a paused application up where it stopped. Use when the user says "apply to this job", "prepare this application", "continue my application", "apply to today's list", "tailor my resume for this role", "fill in this form", or "I got a reply".
 ---
 
 # Career Brain — apply
@@ -32,11 +32,17 @@ health or criminal record. Hand each of these over in one line, and say what is 
    application, which needs what a resume and a cover letter need: one target, verified facts
    for the last two roles, two stories and a voice profile. Ask only for what is missing, say
    how long the matching round takes (its time is in the on-demand rounds of
-   **career-brain-setup**), and never stop the task over it.
+   **career-brain-setup**), and never stop the task over it. Two exceptions. The voice profile
+   is not asked for the first cover letter (brain-maintenance, "Brain readiness"). In the
+   apply-first start of **career-brain-setup** the check is met by the path's own questions, so
+   no round is offered.
 3. Read `Career Brain/Lessons.md` when it exists, the rules first and the last ten log lines
    (`references/lessons-loop.md`). Tell the user in one line any rule that changes what you do.
 4. Read `Career Brain/Applications.md`: the standard answers, and any earlier application to the
-   same company. Say so when there is one: "You applied here on [date]. Same role?" Read
+   same company. Say so when there is one: "You applied here on [date]. Same role?" A line
+   with the status "started" for this posting is a paused application: take it up from the
+   stage it names (`Applications/<date> <company>/Posting.md` holds the posting) and ask only for
+   what is still missing. Read
    `Career Brain/Voice.md`, and `Passions.md` for the cover letter and the long answers only.
    A file that does not exist yet is created from its layout the first time something goes
    in it. With no voice profile and no writing samples, write plainly and tell the user that
@@ -52,6 +58,7 @@ health or criminal record. Hand each of these over in one line, and say what is 
 | A pasted posting | Work from the text. When the paste holds the form's questions, use them. Otherwise ask the user to paste the questions, field by field |
 | A line from the apply queue: title, company, fit score, source | Find the posting at its source. When you cannot, ask for the address or the text |
 | "Apply to today's list" | Bulk mode: `references/bulk-and-queue.md` |
+| "Continue my application" | The line in `Applications.md` with the status "started": take it up at the stage after the one it names. When the Onboarding progress line says apply-first, follow `career-brain-setup/references/apply-first.md`, "Pausing and continuing", which keeps the first application's limits. A line with the status "prepared" and not yet sent resumes at the gate and the stop before Submit |
 
 ## The steps
 
@@ -75,7 +82,10 @@ health or criminal record. Hand each of these over in one line, and say what is 
    the specificity questions of **de-slop**, and a short batch for a form step that could not be
    seen before. Take the answers, walk the ladder on any "I don't know", and save what is settled:
    reusable answers to the standard answers, facts to the Brain (brain-maintenance, where to
-   file). What is still unknown stays blank, or marked for the user.
+   file). What is still unknown stays blank, or marked for the user. Then make sure the
+   application has its line in `Applications.md`, with the status "started" and the stage reached
+   (posting read, questions answered, documents approved), and the posting saved next to it. A
+   pause then loses nothing; step 10 completes the line.
 4. **Tailor.** Start from the approved resume and the verified facts. With no approved resume
    yet, build the first one for this posting straight from the verified facts, under the
    **resume-coach** rules. Put the outcomes that matter most for this role first, and use the
@@ -87,7 +97,8 @@ health or criminal record. Hand each of these over in one line, and say what is 
    words. Apply what the lessons say. Run **de-slop** on both documents and on every answer
    longer than a line. Show the resume and the letter in two copy blocks and ask once: "Change
    anything?" The user reviews each document whole here; the block-by-block sign-off of
-   **resume-coach** is for a full rebuild. Apply the changes and run **de-slop** on what changed.
+   **resume-coach** is for a full rebuild. Apply the changes and run **de-slop** on what changed. Then
+   set the application's stage to "documents approved" and save the approved documents.
 5. **One file or two.** When the form takes one upload, make one file: the resume first, then
    the cover letter. Two slots, two files. Formats, naming and where the files go:
    `references/documents.md`.
@@ -108,9 +119,28 @@ health or criminal record. Hand each of these over in one line, and say what is 
     with the readiness score. When the user says it is sent, mark it sent and add one dated line
     to `Lessons.md` with the angle used (`references/lessons-loop.md`). Save what the user
     approved the way **resume-coach** does: the summary and key bullets to the finished wording
-    (the earlier versions to the archive), the letter to the writing samples. Save once, and tell
-    the user in one line what and where. When the user says it is sent, run the Offers section of
+    (the earlier versions to the archive), the letter to the writing samples. Save once, skipping what
+    an earlier step already saved, and tell the user in one line what and where. When the user says it is sent, run the Offers section of
     **send-feedback** after that save.
+
+## The first application of a new user
+
+**career-brain-setup** hands the posting of a new user to this skill in its apply-first start
+(`career-brain-setup/references/apply-first.md`), under the routing line "Using apply: you want this
+application prepared from your real facts." The steps above are the same. Four things differ.
+- **Step 3 is capped.** Two numbered batches at most, the first up to 10 questions and the second
+  up to 5, and the second only for what the first answers opened. Nice-to-have keywords are left
+  out, and an "I don't know" on a must-have gets one more step of the ladder, in the second batch.
+- **Step 4 has no approved resume and no voice profile.** The resume is built from the facts
+  confirmed in step 3. The letter is written in the register of the user's own texts in their
+  materials, and you say in one line what it rests on. The user's edits are saved as a liked
+  sample, and the voice profile is offered in the close.
+- **The readiness score blocks nothing, and comes early.** It is said in the review message of
+  step 4, before the files are made. The must-haves that are partly or not backed are named in
+  one line, and the user chooses: send it as it is, or strengthen first. Strengthening is one
+  story or one number for each of those must-haves. Step 7 then runs the gate alone.
+- **A pause loses nothing.** The line in `Applications.md` and the saved posting let "continue my
+  application" start at the next stage.
 
 ## Outcomes
 
