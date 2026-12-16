@@ -120,11 +120,12 @@ openings, the words they use. Say in one line what the letter rests on. Score th
 the resume in one copy block, the letter in another, the two stories in five lines each with a
 strength from 1 to 5 and one line of reason, the score line, and these questions: "Change
 anything? Is the strength of each story fair?" When must-haves are partly or not backed, add the
-one line "Not backed yet: [list]." and the question "Send it as it is, or strengthen first?
-Strengthening is one story or one number for each, about five minutes apiece."
+one line "Not backed yet: [list]." (opened with "Your Brain backs [n] of [total]." when fewer than
+half are backed) and the question "Send it as it is, or strengthen first? Strengthening is one
+story or one number for each, about five minutes apiece."
 - **Readiness never blocks the first application.** The user chooses. "Send as it is" goes on.
-  "Strengthen" runs the ladder and the "More stories" round for the named must-haves only, then the affected
-  lines are rebuilt and shown in a second review message. This question replaces the "Apply
+  "Strengthen" runs the ladder and the "More stories" round for the named must-haves only, then
+  the affected lines are rebuilt and shown in a second review message. This question replaces the "Apply
   anyway?" question of `apply/references/gate-and-score.md`, and the list is said once.
 - Apply the answers, run **de-slop** on what changed, then save: the confirmed strength of each
   story, and any correction, in its Storybank entry; the summary and key bullets to the finished

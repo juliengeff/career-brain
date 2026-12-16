@@ -23,11 +23,12 @@ It says how much of this posting your verified facts can back. Nothing is invent
 5. Keep the score and write it on the application's line when the line is created (step 10 of
    the skill).
 6. **The first application of a new user.** In place of the one line each of step 3, name the
-   must-haves that are partly or not backed in one line ("Not backed yet: [list]."), and ask once:
-   "Send it as it is, or strengthen first? Strengthening is one story or one number for each,
-   about five minutes apiece." The score and this question come in the review message, before
-   the files are made, so that the files are built once. The user
-   decides, and the choice goes on the application's line. "Strengthen" runs the ladder and one
+   must-haves that are partly or not backed in one line ("Not backed yet: [list]."). When fewer
+   than half of the must-haves are backed, open that line with "Your Brain backs [n] of [total]."
+   Then ask once: "Send it as it is, or strengthen first? Strengthening is one story or one number
+   for each, about five minutes apiece." The score and this question come in the review message,
+   before the files are made, so that the files are built once. The user decides, and the choice
+   goes on the application's line. "Strengthen" runs the ladder and one
    story for each named must-have only, then rebuilds the lines that change and runs the gate
    again. The nice-to-haves stay on their one line.
 
