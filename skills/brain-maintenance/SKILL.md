@@ -109,10 +109,10 @@ open questions, the inbox or the archive.
    PENDING NOTES block. If there is one, file its items now, then tell the user what was
    filed and where (`references/pending-notes.md`).
 5. Check the housekeeping block at the bottom of the main file: onboarding progress,
-   last brag log entry, last memory audit, and the two Feedback lines (what the user
-   allowed, and the date of the last offer). Note what is due; raise it at the end of the
-   session unless the user came in for exactly that. The "Exports waiting" line is the
-   exception: when it names a tool, ask once now, in one line, whether that export has
+   last brag log entry, last memory audit, and the Feedback lines (what the user allowed,
+   the date of the last offer, the "not now" count and the date offers were paused). Note
+   what is due; raise it at the end of the session unless the user came in for exactly that.
+   The "Exports waiting" line is the exception: when it names a tool, ask once now, in one line, whether that export has
    arrived. On yes, run the deep import in **import-history**; if the user has given up
    on it, write "none" on the line. Never ask twice in one session.
 6. Check the open questions. If one of them blocks today's work, ask it first.
@@ -203,15 +203,25 @@ Run these before the last reply, in this order, and report in a few plain lines.
    (`references/memory-audit.md`). Do not run it unasked; it takes ten minutes.
 6. **Open questions.** Add anything new. Remove what was answered today and say where
    the answer went.
-7. **Feedback.** Last, so that no offer lands in the middle of the routine. When the line
-   named "Feedback" in the housekeeping block says "not asked yet" or is missing, and the user
-   is not short of time, and "Feedback last offered" is 14 or more days ago or never, ask
-   the consent question once, in the user's language, in the words of the Quick start close
-   (**career-brain-setup**, `references/quick-start.md`). Write today's date on "Feedback last
-   offered" the moment you ask, and the answer on the Feedback line as the close says. No
-   offer follows it in this session. A user who said no is never asked again. When the line
-   says "offer" and step 3 wrote a brag log block or step 4 wrote an outcome, run the Offers
-   section of **send-feedback**. Skip this step when a feedback report was just made.
+7. **Feedback.** Last, so that no offer lands in the middle of the routine. Skip this step
+   when a feedback report was just made, or when the user is short of time. Otherwise read the
+   Feedback lines of the housekeeping block and take the first case that fits:
+   - The line named "Feedback" says "not asked yet" or is missing, and "Feedback last offered"
+     is 14 or more days ago or never: ask the consent question once, in the user's language,
+     in the words of the feedback question of the Quick start close (**career-brain-setup**,
+     `references/quick-start.md`). Write today's date on "Feedback last offered" the moment you
+     ask, and the answer on the Feedback line as the close says. No offer follows it in this
+     session. A user who said no is never asked again.
+   - The line says "paused", "Feedback paused on" is 30 or more days ago and has no "reminded"
+     after the date, and step 3 wrote a brag log block (the two-week check): say once, in one
+     sentence, that the feedback offers are paused and can come back whenever the user says
+     so. Then write "reminded" after the date on "Feedback paused on". Do not mention it again.
+     A new pause writes a new date, and allows one new mention. When the user says they want
+     the offers back, do what the Offers section of **send-feedback** says for that case. When
+     the line says "paused" and "Feedback paused on" is "none" or missing, write today's date
+     there and say nothing.
+   - The line says "offer" and step 3 wrote a brag log block or step 4 wrote an outcome: run
+     the Offers section of **send-feedback**.
 8. **Update the "last updated" date** on the first line of the main file and the
    housekeeping lines, including "Plugin version".
 9. **Report**, in plain words, three to six lines: what was saved and where, what moved,

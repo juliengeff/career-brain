@@ -36,11 +36,13 @@ the wording are in `references/quick-start.md`; read it at the start of each rou
 Then say "Your Brain is usable. We fill the rest while you apply." Everything else is on
 demand: `references/on-demand-rounds.md`.
 
-**The feedback question.** The close of the Quick start holds one question: may the coach offer,
-from time to time, to send the makers a short note with no names or career facts, which the
-user reads in full before anything leaves. The answer goes on the Feedback line of the
-housekeeping block as "offer" or "never". The offers themselves, and what the note holds, are
-in **send-feedback**.
+**The closing questions.** The close of the Quick start asks three yes or no questions
+together (two when the session keeps memory), in one block the user answers in one message.
+They ask whether Claude should remember where the file is, whether to schedule the two-week
+check-in, and whether the coach may offer, from time to time, to send the makers a short note
+with no names or career facts. The user reads that note in full before anything leaves. The
+last answer goes on the Feedback line of the housekeeping block as "offer" or "never". The
+offers themselves, and what the note holds, are in **send-feedback**.
 
 **The cap.** A session of questions ends at about 25 minutes. You cannot see a clock, so
 use the round budgets and the two time checks in the quick start. At the cap, finish the

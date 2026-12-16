@@ -9,6 +9,8 @@ order, are:
 > Career Brain feedback
 > Plugin version: [number]
 > Platform: [assistant and app]
+> Skills used: [plain names, separated by commas]
+> Minutes in session: [a number]
 > What worked: [the user's words]
 > What broke: [the user's words]
 > Lessons, as patterns (only when the user said yes this time):

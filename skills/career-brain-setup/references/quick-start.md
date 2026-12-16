@@ -50,8 +50,8 @@ tools already know about you."
    plugin version and these housekeeping lines: Onboarding progress "quick start, round 0
    done; next: round 1"; Import step "done" with the date, "pending" when the user went
    straight on, or "none"; Exports waiting, each tool with the date the user started it, or
-   "none"; Feedback "not asked yet"; Feedback last offered "never offered". One line to the
-   user: what was saved.
+   "none"; Feedback "not asked yet"; Feedback last offered "never offered"; Feedback not now
+   "0"; Feedback paused on "none". One line to the user: what was saved.
 
 ## Round 1: your timeline in one pass, then one target (about 10 minutes)
 
@@ -121,31 +121,43 @@ the one claim you would rather not have to defend."
 
 1. Say, in the user's language: "Your Brain is usable. We fill the rest while you apply."
 2. Make Claude remember the essentials: state the five stable facts and write the "Remember
-   this:" line (`references/remember-this-prompt.md`). The one yes or no question there
-   is asked only when the session has no memory.
-3. Right after the five facts, one line: "Want a 10-minute check-in every other Monday to
-   keep filling your Brain? (yes/no)". On yes, when this session can create scheduled
-   tasks, create it exactly as in the Pitch and wrap round (`on-demand-rounds.md`, the
-   check-in step: same instruction, same warning about the computer being on). When it
-   cannot, say that the coach will catch up at the end of a session instead.
-4. **The feedback question**, once, in the user's language. It only asks permission; no offer
-   is made now. Ask it in these words, translated:
+   this:" line (`references/remember-this-prompt.md`).
+3. **The three closing questions**, once, together, right after the five facts, in the user's
+   language. Show them as one copy block of three numbered lines, in these words, translated:
 
-   > A last question, about feedback. From time to time, may I offer to send the makers of
-   > Career Brain a short note about what worked and what did not? You would read the exact
-   > text each time. The text has no names and no career facts in it, and nothing leaves
-   > without your yes. (yes / no)
+   > Three quick questions to finish.
+   > Answer all three in one message, for example: yes / yes / no.
+   > 1. Want me to make sure Claude remembers where your file is? (yes/no)
+   > 2. Want a 10-minute check-in every other Monday to keep filling your Brain? (yes/no)
+   > 3. From time to time, may I offer to send the makers of Career Brain a short note about
+   > what worked and what did not? You read the exact text each time. It has no names and no
+   > career facts in it, and nothing leaves without your yes. (yes/no)
 
-   A clear yes: the Feedback line says "offer". A clear no: it says "never". A question about
-   the note: answer it in one line (the makers read these notes to see what works and what
-   breaks), then ask the same question again. "Maybe" or "later": say "A yes or a no is
-   enough", and ask once more. A second "maybe" or "later" counts as a no. After a no, say in
-   one line: "Understood, I will not offer again. You can still say 'send my feedback' any
-   time."
-5. Save once: the story to `Career Brain/Storybank.md` (created from its layout if it does
+   When the session keeps memory, line 1 does not apply: leave it out, number the other two
+   1 and 2, and open the block with "Two quick questions to finish. Answer both in one
+   message, for example: yes / no."
+
+   Read the answers in the order of the lines. A "maybe" or "later" on any line: say "A yes or
+   a no is enough", ask that line alone once more, and count a second one as a no. A line
+   missing from the answer: ask that line alone, once. What each answer does:
+   - **Remember.** On yes, give the user the five lines as one block to paste into a normal
+     chat, as `references/remember-this-prompt.md` says. On no, or a second silence, nothing.
+   - **Check-in.** On yes, when this session can create scheduled tasks, create it exactly as
+     in the Pitch and wrap round (`on-demand-rounds.md`, the check-in step: same instruction,
+     same warning about the computer being on). When it cannot, say that the coach will catch
+     up at the end of a session instead. On no, or a second silence, the Check-in line says
+     "not set".
+   - **Feedback.** It only asks permission; no offer is made now. A clear yes: the Feedback
+     line says "offer". A clear no, or a second "maybe" or "later": it says "never", and you
+     say in one line: "Understood, I will not offer again. You can still say 'send my
+     feedback' any time." A question about the note: answer it in one line (the makers read
+     these notes to see what works and what breaks), then ask this question again. A second
+     silence leaves the line at "not asked yet", and **brain-maintenance** asks once more at
+     the end of a later session.
+4. Save once: the story to `Career Brain/Storybank.md` (created from its layout if it does
    not exist yet, with source "quick start" and the date), the claim to the guardrails, the
    answer on the Check-in line, the answer on the Feedback line, the progress line "quick
    start complete" with the date. One line to the user: what was saved.
-6. Point to what comes next: "What do you want to do first: your resume, your LinkedIn, a
+5. Point to what comes next: "What do you want to do first: your resume, your LinkedIn, a
    cover letter or interview prep? I will ask only for what is missing, five minutes at a
    time."

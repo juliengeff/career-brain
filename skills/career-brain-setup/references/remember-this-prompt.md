@@ -25,9 +25,10 @@ Right after, one line in the reply, in the user's language, that repeats the fiv
 ## 3. Fallback when the session has no memory
 
 Some sessions do not keep memory (the session says so, or a memory tool is absent). Then
-ask one question: "Want me to make sure Claude remembers where your file is? (yes/no)".
-On yes, give the user the five lines above as one block to paste into a normal Claude
-chat, and say that Claude will keep them from there.
+the closing block of the Quick start holds one more question, line 1: "Want me to make sure
+Claude remembers where your file is? (yes/no)" (`quick-start.md`, The close). On yes, give
+the user the five lines above as one block to paste into a normal Claude chat, and say that
+Claude will keep them from there.
 
 Never ask this question when memory is available: the two steps above already did the job.
 

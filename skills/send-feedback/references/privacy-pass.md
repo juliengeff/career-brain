@@ -21,8 +21,9 @@ own words are in French. A line in another language takes the English word.
 
 ## What stays
 
-The name Career Brain, the names of its skills, the assistant and its app (the platform line),
-and the plugin version. Everything else of the kinds above is replaced.
+The name Career Brain, the names of its skills (the skills used line), the assistant and its app
+(the platform line), the plugin version and the number of minutes in the session. These are
+facts about the plugin and the session. Everything else of the kinds above is replaced.
 
 ## How to match
 
