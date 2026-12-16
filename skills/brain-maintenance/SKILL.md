@@ -109,7 +109,8 @@ open questions, the inbox or the archive.
    PENDING NOTES block. If there is one, file its items now, then tell the user what was
    filed and where (`references/pending-notes.md`).
 5. Check the housekeeping block at the bottom of the main file: onboarding progress,
-   last brag log entry, last memory audit. Note what is due; raise it at the end of the
+   last brag log entry, last memory audit, and the two Feedback lines (what the user
+   allowed, and the date of the last offer). Note what is due; raise it at the end of the
    session unless the user came in for exactly that. The "Exports waiting" line is the
    exception: when it names a tool, ask once now, in one line, whether that export has
    arrived. On yes, run the deep import in **import-history**; if the user has given up
@@ -202,9 +203,18 @@ Run these before the last reply, in this order, and report in a few plain lines.
    (`references/memory-audit.md`). Do not run it unasked; it takes ten minutes.
 6. **Open questions.** Add anything new. Remove what was answered today and say where
    the answer went.
-7. **Update the "last updated" date** on the first line of the main file and the
+7. **Feedback.** Last, so that no offer lands in the middle of the routine. When the line
+   named "Feedback" in the housekeeping block says "not asked yet" or is missing, and the user
+   is not short of time, and "Feedback last offered" is 14 or more days ago or never, ask
+   the consent question once, in the user's language, in the words of the Quick start close
+   (**career-brain-setup**, `references/quick-start.md`). Write today's date on "Feedback last
+   offered" the moment you ask, and the answer on the Feedback line as the close says. No
+   offer follows it in this session. A user who said no is never asked again. When the line
+   says "offer" and step 3 wrote a brag log block or step 4 wrote an outcome, run the Offers
+   section of **send-feedback**. Skip this step when a feedback report was just made.
+8. **Update the "last updated" date** on the first line of the main file and the
    housekeeping lines, including "Plugin version".
-8. **Report**, in plain words, three to six lines: what was saved and where, what moved,
+9. **Report**, in plain words, three to six lines: what was saved and where, what moved,
    what is due next. No section numbers, no file jargon beyond the file names.
 
 If you have no write access to the folder, do the same steps on paper: output one
@@ -214,8 +224,8 @@ PENDING NOTES block and ask the user to drop it in the folder (`references/pendi
 
 When the user accepted a scheduled check-in during onboarding (every other Monday, ten
 minutes), that session runs: the brag log questions, the outcome check on applications, the
-open questions that can be settled in a sentence, and the main-file length check. Nothing
-else. The scheduled task
+open questions that can be settled in a sentence, the main-file length check, and the
+feedback step (step 7 of the end-of-session steps). Nothing else. The scheduled task
 runs only when the user's computer is on with Claude Desktop open; when it did not run,
 the end-of-session check above catches up.
 

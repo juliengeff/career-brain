@@ -51,17 +51,16 @@ Follow the two laws (never invent facts; save results to the Brain).
    add ONE real personal detail from the passions that fits this reader, close with the
    ask. First person, short paragraphs, the user's voice from `Voice.md`, no buzzwords; run
    **de-slop** before the user sees it. Save the approved core to the finished wording and
-   the text to the writing samples. When this is the first cover letter the user has
-   approved (no earlier one in the writing samples) and the Feedback offers line is below
-   "2 of 2 shown", make the feedback offer once, as the **send-feedback** skill words it,
-   and count it on that line.
+   the text to the writing samples. Then run the Offers section of **send-feedback**.
 
 ## Before you finish
 
 1. Every block shown has been through **de-slop**, and every line is a fact from the Brain.
 2. Everything the user approved is saved (steps 5 and 6), and you have said in one line what
    and where.
-3. After the first approved cover letter, the feedback offer has been made once (step 6).
+3. After an approved cover letter, the Offers section of **send-feedback** has run (step 6).
+   When the user said the plugin or the coach failed them, you dealt with it first and then ran
+   that section.
 4. Run the **brain-maintenance** end-of-session steps.
 
 Plain words with the user: "your verified facts", "your guardrails", "your finished

@@ -65,6 +65,7 @@ The coach keeps these lines; you can ignore them.
 - **Exports waiting:** [tool and date requested · none]
 - **Scan:** [not offered · not wanted · not possible here · scheduled · set up by hand]
 - **Check-in:** [every other Monday, scheduled on date · not set]
-- **Feedback offers:** [0 of 2 shown]
+- **Feedback:** [offer · never · not asked yet]
+- **Feedback last offered:** [date · never offered]
 - **Last brag log entry:** [date]
 - **Last memory audit:** [date · never]

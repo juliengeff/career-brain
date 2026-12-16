@@ -132,8 +132,10 @@ changed, so they can replace the file in one paste.
 - Cover letters and outreach messages: the spine and one or two verified proofs (a story,
   or a fact the user can defend) from the facts or the Storybank, plus ONE real personal detail from `Passions.md` when it
   fits the reader. Short paragraphs, first person, concrete; no buzzwords. The
-  approved text goes to the finished wording and to the writing samples. After the first
-  cover letter the user approves, make the feedback offer once, as in **resume-coach**.
+  approved text goes to the finished wording and to the writing samples. After an approved
+  cover letter, run the Offers section of **send-feedback**.
+- When the user says the plugin or the coach failed them, deal with it first, then run the
+  Offers section of **send-feedback**.
 - If the user is about to put an indefensible claim on a public profile or resume,
   stop them and say why.
 - For specific deliverables, use the companion skills: **career-brain-setup**
@@ -142,7 +144,8 @@ changed, so they can replace the file in one paste.
   interview or call), **voice-profile** (how the user writes), **de-slop** (a draft that
   sounds like a person), **schedule-scan** (roles that fit the target, on a schedule),
   **apply** (a posting to a finished application the user submits, and what came back),
-  **send-feedback** (a privacy-stripped report to the makers, only with the user's yes),
+  **send-feedback** (a note with no names or career facts to the makers, offered at a few moments when the user
+  agreed to offers, and sent only with their yes),
   **brain-maintenance** (filing, trimming, the quarterly memory audit).
 
 ## Your job

@@ -50,7 +50,8 @@ tools already know about you."
    plugin version and these housekeeping lines: Onboarding progress "quick start, round 0
    done; next: round 1"; Import step "done" with the date, "pending" when the user went
    straight on, or "none"; Exports waiting, each tool with the date the user started it, or
-   "none". One line to the user: what was saved.
+   "none"; Feedback "not asked yet"; Feedback last offered "never offered". One line to the
+   user: what was saved.
 
 ## Round 1: your timeline in one pass, then one target (about 10 minutes)
 
@@ -116,7 +117,7 @@ the one claim you would rather not have to defend."
    corrected landmine; without one, to the open questions with what is known.
 6. Go on to the close. Round 2 is saved there, in one save.
 
-## The close (about one minute, one yes or no)
+## The close (about two minutes)
 
 1. Say, in the user's language: "Your Brain is usable. We fill the rest while you apply."
 2. Make Claude remember the essentials: state the five stable facts and write the "Remember
@@ -127,13 +128,24 @@ the one claim you would rather not have to defend."
    tasks, create it exactly as in the Pitch and wrap round (`on-demand-rounds.md`, the
    check-in step: same instruction, same warning about the computer being on). When it
    cannot, say that the coach will catch up at the end of a session instead.
-4. Save once: the story to `Career Brain/Storybank.md` (created from its layout if it does
+4. **The feedback question**, once, in the user's language. It only asks permission; no offer
+   is made now. Ask it in these words, translated:
+
+   > A last question, about feedback. From time to time, may I offer to send the makers of
+   > Career Brain a short note about what worked and what did not? You would read the exact
+   > text each time. The text has no names and no career facts in it, and nothing leaves
+   > without your yes. (yes / no)
+
+   A clear yes: the Feedback line says "offer". A clear no: it says "never". A question about
+   the note: answer it in one line (the makers read these notes to see what works and what
+   breaks), then ask the same question again. "Maybe" or "later": say "A yes or a no is
+   enough", and ask once more. A second "maybe" or "later" counts as a no. After a no, say in
+   one line: "Understood, I will not offer again. You can still say 'send my feedback' any
+   time."
+5. Save once: the story to `Career Brain/Storybank.md` (created from its layout if it does
    not exist yet, with source "quick start" and the date), the claim to the guardrails, the
-   answer on the Check-in line, the progress line "quick start complete" with the date.
-   One line to the user: what was saved.
-5. **The feedback offer**, once. When the Feedback offers line says "0 of 2 shown", make the
-   offer exactly as the **send-feedback** skill words it, write "1 of 2 shown" on that line in
-   the same save as step 4, and on a yes hand over to that skill. A no costs nothing.
+   answer on the Check-in line, the answer on the Feedback line, the progress line "quick
+   start complete" with the date. One line to the user: what was saved.
 6. Point to what comes next: "What do you want to do first: your resume, your LinkedIn, a
    cover letter or interview prep? I will ask only for what is missing, five minutes at a
    time."

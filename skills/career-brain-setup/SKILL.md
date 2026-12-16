@@ -36,6 +36,12 @@ the wording are in `references/quick-start.md`; read it at the start of each rou
 Then say "Your Brain is usable. We fill the rest while you apply." Everything else is on
 demand: `references/on-demand-rounds.md`.
 
+**The feedback question.** The close of the Quick start holds one question: may the coach offer,
+from time to time, to send the makers a short note with no names or career facts, which the
+user reads in full before anything leaves. The answer goes on the Feedback line of the
+housekeeping block as "offer" or "never". The offers themselves, and what the note holds, are
+in **send-feedback**.
+
 **The cap.** A session of questions ends at about 25 minutes. You cannot see a clock, so
 use the round budgets and the two time checks in the quick start. At the cap, finish the
 question in hand, save, and say: "Saved. Pick it up any time by saying 'continue my setup'."
@@ -116,4 +122,5 @@ started an export for, with the date.
 
 A user with an older Brain is not put through the Quick start. Run the update
 (brain-maintenance), read the file, tell them in two lines what is there, and offer only
-what their task needs, or the on-demand round they name.
+what their task needs, or the on-demand round they name. The feedback question is not part of
+the Quick start for them: brain-maintenance asks it once, at the end of a session.

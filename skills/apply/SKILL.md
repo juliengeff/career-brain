@@ -108,15 +108,16 @@ health or criminal record. Hand each of these over in one line, and say what is 
     with the readiness score. When the user says it is sent, mark it sent and add one dated line
     to `Lessons.md` with the angle used (`references/lessons-loop.md`). Save what the user
     approved the way **resume-coach** does: the summary and key bullets to the finished wording
-    (the earlier versions to the archive), the letter to the writing samples. After the first
-    approved cover letter, make the feedback offer once, as **send-feedback** words it. Save
-    once, and tell the user in one line what and where.
+    (the earlier versions to the archive), the letter to the writing samples. Save once, and tell
+    the user in one line what and where. When the user says it is sent, run the Offers section of
+    **send-feedback** after that save.
 
 ## Outcomes
 
 When the user reports back (a reply, an interview, an offer, a no, or nothing after three
 weeks), write the outcome on that application's line and one dated line in `Lessons.md`, then
-judge and distill as `references/lessons-loop.md` says. An interview: offer **interview-prep**.
+judge and distill as `references/lessons-loop.md` says, then run the Offers section of
+**send-feedback**. An interview: offer **interview-prep**.
 The same news can come out of a debrief: **capture-conversation** hands it over. Ask about
 applications with no news after 7 days once per session, in one line, whichever skill reaches
 the question first (this one, or the brain-maintenance outcome check at the end of a session),
@@ -132,6 +133,7 @@ only read, with the user present.
 
 1. You submitted nothing. The files and the pack are where you said they are.
 2. The application and its angle are logged (step 10), and you have said in one line what and
-   where.
+   where. The Offers section of **send-feedback** has run when a result or a sent application
+   was logged.
 3. Every document and every long answer shown has been through **de-slop**.
 4. Run the **brain-maintenance** end-of-session steps.

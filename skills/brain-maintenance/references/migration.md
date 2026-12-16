@@ -50,9 +50,12 @@ Then make these changes and no others:
    has none at all, add the Housekeeping block from `references/main-file-layout.md` at the
    end of the file.
 2. **Missing housekeeping lines.** Add each one that is not there, with these starting
-   values: Import step: pending. Exports waiting: none. Scan: not offered. Feedback offers:
-   0 of 2 shown. Leave every line that exists exactly as it is, including an old "Import
-   reminder" line.
+   values: Import step: pending. Exports waiting: none. Scan: not offered. Feedback: not
+   asked yet. Feedback last offered: never offered. Leave every line that exists exactly as
+   it is, including an old "Import reminder" line and an old "Feedback offers" line, which
+   the plugin no longer reads. Ask the consent question behind the Feedback line once, at
+   the end of this session (step 7 of the end-of-session steps). A Brain whose line named
+   "Feedback" already says "offer" or "never" keeps that answer.
 3. **A missing part.** If a part of the main file is not there under either title, add it,
    empty, in its place in the order, with the current title and the one placeholder line
    from the layout.
