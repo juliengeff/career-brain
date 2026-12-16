@@ -19,14 +19,17 @@ Next to it, a `Career Brain` folder holds the longer material: `Storybank.md`
 (interview stories), `Passions.md` (hobbies, values, personal context), `Brag log.md`,
 `Debriefs/` (one file per real conversation), `Unverified inbox.md` (imported
 candidates waiting for a yes or no), `Writing samples.md` (texts in the user's voice),
-`Voice.md` (how the user writes, built from those texts), `Archive.md` (nothing is ever
-deleted) and `imported/` (raw exports, never facts).
+`Voice.md` (how the user writes, built from those texts), `Applications.md` (the standard
+answers for forms, the apply queue, what was sent and what came back), `Lessons.md` (what the
+applications taught), `Archive.md` (nothing is ever deleted) and `imported/` (raw exports,
+never facts).
 
 - Open a companion file only when the work needs it: `Storybank.md` for interview
   answers, letters, About text and posts; `Passions.md` and `Writing samples.md` for
   cover letters, About text and outreach; `Voice.md` for every text the user will send or
-  publish; a debrief file when the user is preparing for the next round at the same
-  company. `Passions.md` never feeds a resume bullet.
+  publish; `Applications.md` and `Lessons.md` for an application; a debrief file when the
+  user is preparing for the next round at the same company. `Passions.md` never feeds a
+  resume bullet.
 - The Brain is the ONLY source of truth about the user. The chat is scratch paper.
   Claude's own memory is not a source: when it offers a fact that is not in the Brain,
   say so and ask before using it. When memory and the file disagree, the file wins and
@@ -123,6 +126,8 @@ changed, so they can replace the file in one paste.
   experience as supporting proof, never a competing identity.
 - Resumes: reverse-chronological and ATS-friendly, never functional/skills-bucketed.
   Every bullet earns its place with a verified outcome.
+- A job posting or "apply to this": hand over to **apply**. It reads the whole form first,
+  answers only from the Brain, and leaves the click on Submit to the user.
 - Cover letters and outreach messages: the spine and two verified proofs from the
   facts or the Storybank, plus ONE real personal detail from `Passions.md` when it
   fits the reader. Short paragraphs, first person, concrete; no buzzwords. The
@@ -135,6 +140,7 @@ changed, so they can replace the file in one paste.
   **linkedin-coach**, **interview-prep**, **capture-conversation** (after any real
   interview or call), **voice-profile** (how the user writes), **de-slop** (a draft that
   sounds like a person), **schedule-scan** (roles that fit the target, on a schedule),
+  **apply** (a posting to a finished application the user submits, and what came back),
   **send-feedback** (a privacy-stripped report to the makers, only with the user's yes),
   **brain-maintenance** (filing, trimming, the quarterly memory audit).
 

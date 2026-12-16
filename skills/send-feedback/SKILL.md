@@ -52,6 +52,27 @@ offer; do not repeat it.
 
 The layout is in `references/report-layout.md`.
 
+## The optional lessons section
+
+When `Career Brain/Lessons.md` holds at least one rule, ask once, in the same session as the
+report: "You have [n] lessons from your applications. Want to share them with the makers,
+stripped of anything personal? They add a pattern to a later version only when more than one
+person's results back it. (yes/no)". The answer holds for this report only. Ask again at the
+next report; never remember a yes.
+
+- **Opt-in, each time.** Without a clear yes the section is left out, and nothing is said to
+  the user about what they declined.
+- **Pattern level only.** Rewrite each rule you share as a general sentence about how the work
+  went. Take out names of people, employers and schools, job titles, dates, places, figures and
+  counts, including the number of applications behind the rule. A kind of role or company stays
+  only in the plainest words (an agency, a start-up, a large company), never a specific title or
+  a niche that could point to one person. When a rule cannot be said without a personal fact,
+  leave it out.
+- **The user sees the exact text** before anything leaves, numbered, each line strikable, as
+  with the patterns.
+- **The makers curate.** Say it in one line: the makers read the lessons they receive and add
+  one to a later version of the plugin only when more than one person's results back it.
+
 ## What the report never holds
 
 No career facts. Leave out, and replace with "[removed]" when it appears in the user's own
@@ -61,7 +82,8 @@ line what you removed. When in doubt, take it out.
 
 ## The steps
 
-1. Ask the questions above, one at a time, and write down the answers.
+1. Ask the questions above, one at a time, and write down the answers. When `Lessons.md`
+   holds a rule, ask the lessons question last.
 2. Build the report from the layout. Show it whole, in one copy block, with the patterns
    numbered. Say: "This is exactly what would be sent. To take a line out, give me its number.
    If it is fine, say 'ok'." Apply every change and show it again when something changed.

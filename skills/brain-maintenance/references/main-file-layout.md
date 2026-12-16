@@ -3,7 +3,8 @@
 This is the main file: six parts and a short housekeeping block, under roughly 2,500
 words, read by your coach at the start of every session. Longer material lives in the
 `Career Brain` folder next to it (your stories, passions, brag log, debriefs, writing
-samples, the inbox of things to confirm, and the archive). Write the content in your own
+samples, your voice profile, your applications and what they taught you, the inbox of
+things to confirm, and the archive). Write the content in your own
 language; keep the part titles as they are. The coach fills this in with you; you don't
 have to write it alone.
 

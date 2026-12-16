@@ -20,6 +20,11 @@ text, the older text goes to the archive first.
 | A text the user wrote and likes, or an approved draft | `Writing samples.md`, Liked | Dated, type of text, source, text verbatim |
 | A text the user dislikes | `Writing samples.md`, Disliked | Dated, type, one-line reason, text verbatim |
 | A trait of how the user writes, a word they use or never use, a rule from their edits | `Voice.md`, under its heading | One line each, with a quote from their own text; provisional until a second text or edit backs it |
+| An answer a form asks again and again (notice period, work authorization), confirmed by the user | `Applications.md`, Standard answers | The question as forms word it, the answer, the date. Never pay history |
+| A posting picked from the apply queue | `Applications.md`, Queue | One line: date, title, company, fit, source, address if shown |
+| An application prepared or sent, and its outcome | `Applications.md`, Sent | One line, newest first; the outcome is added to the same line |
+| The angle of an application, a result that came in | `Lessons.md`, Log | One dated line each, newest first |
+| A pattern that at least two applications support, approved by the user | `Lessons.md`, Rules | One plain sentence, the number of applications behind it, the date |
 | Anything unresolved, including "I don't know" after the ladder | Main file, open questions | One checkbox line with what is known so far |
 | Rejected candidate, retired wording, text moved out for length | `Archive.md` | Dated, what it was, where it came from, why moved, text verbatim |
 | Notes made from a raw export of another tool | `imported/<tool>/` | Raw import; never edited, never read as fact |

@@ -23,7 +23,11 @@ ten minutes. Run it only when the user agrees.
    in the chat: "Forget that I …" for each item marked forget, and "Remember that …" for
    each correction worth keeping (the five stable lines first). Also point to
    Settings → Your Claude → Manage, where memory can be viewed, edited and deleted by hand.
-6. **Log.** Write today's date on the "Last memory audit" line of the housekeeping block,
+6. **Lessons.** When `Career Brain/Lessons.md` exists, read it whole. Merge two rules that say
+   the same thing into one. Recount each rule's evidence from the log lines that back it, and
+   correct the number. A rule with no new evidence in six months goes to `Archive.md` with
+   its date and the reason; the log lines stay where they are. Say in two lines what changed.
+7. **Log.** Write today's date on the "Last memory audit" line of the housekeeping block,
    and one decisions-log line: what was pruned, how many items.
 
 ## Standing rule, every skill

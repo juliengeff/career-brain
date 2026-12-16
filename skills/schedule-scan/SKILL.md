@@ -1,6 +1,6 @@
 ---
 name: schedule-scan
-description: Sets up a recurring scan for job openings that fit the user's target. Checks what this platform can do, asks four short questions (do they want it, how often, what time, which sources), proposes the exact task, and creates the scheduled task where the platform allows. Use right after the target is known (the Quick start offers it), or when the user says "scan for roles for me", "find jobs every morning", "set up a job alert", "schedule a job search".
+description: Sets up a recurring scan for job openings that fit the user's target. Checks what this platform can do, asks four short questions (do they want it, how often, what time, which sources), proposes the exact task, and creates the scheduled task where the platform allows. Each run ends with an apply queue that the apply skill takes. Use right after the target is known (the Quick start offers it), or when the user says "scan for roles for me", "find jobs every morning", "set up a job alert", "schedule a job search".
 ---
 
 # Career Brain — schedule a job scan
@@ -82,8 +82,10 @@ Write "Scan: not possible here" and stop.
 4. Tell the user exactly what the tool reported: when it first runs, where results appear,
    and whether it needs their computer on. If the tool said nothing about where results
    appear, say "in the scheduled tasks area of your assistant; check after the first run".
-5. Each run gives a short list of roles that fit. For a role they like, "prepare this one" is
-   not built yet: say "Preparing an application from a role arrives in the next version."
+5. Each run gives a short list of roles that fit, and ends with an apply queue: one line per
+   role with its title, company, fit score and source (`references/task-text.md`). For a role
+   they like, or for the whole list, the **apply** skill takes it from there: "apply to this
+   one" or "apply to today's list".
 
 ## LinkedIn, together
 

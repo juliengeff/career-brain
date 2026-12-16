@@ -29,12 +29,16 @@ stored under a `.claude/` folder: cloud and remote sessions cannot write there.
 | `Career Brain/Unverified inbox.md` | Imported candidates waiting for yes/no | Whenever the user has time to confirm a few |
 | `Career Brain/Writing samples.md` | Texts in the user's voice, liked and disliked | Any draft the user will send or publish |
 | `Career Brain/Voice.md` | How the user writes: traits with quotes, words used and never used, rules from their edits | Any draft the user will send or publish |
+| `Career Brain/Applications.md` | Standard answers for forms, the apply queue, one line per application with its outcome | Every application; the outcome check |
+| `Career Brain/Lessons.md` | Rules learned from the user's own applications, and the dated log behind them | Before every application; the quarterly audit |
+| `Career Brain/Applications/<date> <company>/` | The tailored resume, the cover letter and the merged file of one application | When the user asks for a file again |
 | `Career Brain/Archive.md` | Retired wording, rejected candidates, moved material | Only when the user asks about an old version |
 | `Career Brain/imported/<tool>/*.md` | Raw exports, as notes | Never read as facts; mined once into the inbox |
 
 The layout of each file is in this skill's `references/` folder: `main-file-layout.md`,
 `storybank-layout.md`, `passions-layout.md`, `brag-log-layout.md`, `debrief-layout.md`,
-`unverified-inbox-layout.md`, `writing-samples-layout.md`, `voice-layout.md`, `archive-layout.md`. Create a
+`unverified-inbox-layout.md`, `writing-samples-layout.md`, `voice-layout.md`,
+`applications-layout.md`, `lessons-layout.md`, `archive-layout.md`. Create a
 companion file from its layout the first time something needs to go there. Say so in
 one line: "I started your Storybank file and saved this story there."
 
@@ -123,6 +127,7 @@ rounds left out of the Quick start get done: a few minutes, when a task asks for
 |---|---|---|
 | Resume | One target, and verified facts for the last two roles | Target in full; Role by role |
 | Cover letter or outreach message | At least 2 stories, one target, and a voice profile | More stories; Target in full; Writing samples (which ends in the voice profile) |
+| Application (apply) | One target, verified facts for the last two roles, at least 2 stories, and a voice profile | Target in full; Role by role; More stories; Writing samples |
 | Interview prep | At least 3 stories, and the guardrails filled in | More stories; Guardrails |
 | LinkedIn profile | One target, and 2 proofs | Target in full; Role by role |
 | Job scan | One target | Round 1 of the Quick start |
@@ -184,14 +189,19 @@ Run these before the last reply, in this order, and report in a few plain lines.
    onboarding is done), ask the four questions, one at a time, then write the dated
    block (`references/where-to-file.md`, "Brag log"). Skip when the user is clearly short
    of time; say when you will ask again.
-4. **Memory audit check.** If the last memory audit is 90 or more days old, or "never"
+4. **Outcome check.** Open `Applications.md` when it exists. For each application sent more
+   than 7 days ago with no outcome, ask once, in one line, whether there is news. Three weeks
+   with no news: ask whether to write it down as silence. Write each answer as the **apply**
+   skill's outcomes step says (`apply/references/lessons-loop.md`). Skip when the user is
+   clearly short of time.
+5. **Memory audit check.** If the last memory audit is 90 or more days old, or "never"
    and onboarding was more than 90 days ago, offer the quarterly audit
    (`references/memory-audit.md`). Do not run it unasked; it takes ten minutes.
-5. **Open questions.** Add anything new. Remove what was answered today and say where
+6. **Open questions.** Add anything new. Remove what was answered today and say where
    the answer went.
-6. **Update the "last updated" date** on the first line of the main file and the
+7. **Update the "last updated" date** on the first line of the main file and the
    housekeeping lines, including "Plugin version".
-7. **Report**, in plain words, three to six lines: what was saved and where, what moved,
+8. **Report**, in plain words, three to six lines: what was saved and where, what moved,
    what is due next. No section numbers, no file jargon beyond the file names.
 
 If you have no write access to the folder, do the same steps on paper: output one
@@ -200,8 +210,9 @@ PENDING NOTES block and ask the user to drop it in the folder (`references/pendi
 ## The two-week check-in
 
 When the user accepted a scheduled check-in during onboarding (every other Monday, ten
-minutes), that session runs: the brag log questions, the open questions that can be
-settled in a sentence, and the main-file length check. Nothing else. The scheduled task
+minutes), that session runs: the brag log questions, the outcome check on applications, the
+open questions that can be settled in a sentence, and the main-file length check. Nothing
+else. The scheduled task
 runs only when the user's computer is on with Claude Desktop open; when it did not run,
 the end-of-session check above catches up.
 
@@ -209,7 +220,9 @@ the end-of-session check above catches up.
 
 Claude's own memory drifts: it keeps old titles, remembers a draft as a fact, loses a
 constraint. Once a quarter, compare what Claude believes with what the Brain says, prune
-the memory, and log the date. Step by step in `references/memory-audit.md`.
+the memory, and log the date. The same audit tidies `Lessons.md`: merge rules that say the
+same thing, recount the evidence from the log, and move a rule with no new evidence in six
+months to the archive. Step by step in `references/memory-audit.md`.
 
 ## Wording rules
 
