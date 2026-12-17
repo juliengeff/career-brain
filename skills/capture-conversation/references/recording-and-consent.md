@@ -30,6 +30,9 @@ Before the call, in writing, or at the top of the call, in the user's language:
 > share it, and I will delete it once I have made my notes. Happy to skip it if you
 > prefer."
 
+The promise to delete is the user's own, spoken in their words. After the debrief, remind the
+user to delete the recording themselves; the coach deletes no file.
+
 A "no", a pause or a "let me check" is a no. Say thanks and move on.
 
 ## Three routes
@@ -65,4 +68,5 @@ the prep for the next round needs. Nothing of value is lost.
   own stories and facts. Other people's personal or confidential details are not written
   anywhere.
 - Stores the transcript, when the user wants it kept, next to the debrief file as
-  `Career Brain/Debriefs/<date> <company> transcript.md`. Offers to delete the audio.
+  `Career Brain/Debriefs/<date> <company> transcript.md`. Says that the audio is the user's to
+  keep or to delete; the coach deletes no file.

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "career-brain",
-  "version": "2.2.3",
+  "version": "2.2.4",
   "description": "AI career coach for job seekers: resume, cover letter, LinkedIn profile and interview prep built from your real career history. Keeps a private memory of your facts and is built to never invent facts about you.",
   "author": {
     "name": "Growth Leaps",

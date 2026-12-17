@@ -11,20 +11,32 @@
 
 ## Format
 
-Use the format the form asks for. When it accepts several, make a PDF from text, unless the
-posting asks for Word. Make the file with the assistant's own document tools. This plugin
-carries no program that makes files. When the assistant has no way to make a file, give the
-resume and then the letter as text in copy blocks, and tell the user to paste both into one
-document, in that order, and save it as a PDF. Say plainly that you did not make the file.
+**One format for each document.** A PDF made from text when the form accepts it, and when it
+accepts several formats. A Word file only when the form asks for Word, or refuses PDF, or the
+user asks for it. Make the file once, straight from the finished text, in that format: no
+Word file made first and turned into a PDF, no second copy in another format kept just in
+case. The coach never deletes a file in the user's folder (brain-maintenance, the update
+guardrail), so a file made on the way would stay there.
+
+Make the file with the assistant's own document tools. This plugin carries no program that
+makes files. When the assistant has no way to make a file, give the resume and then the letter
+as text in copy blocks, and tell the user to paste both into one document, in that order, and
+save it as a PDF. Say plainly that you did not make the file.
+
+**Write the text ready for the checklist.** The finished text already has the checklist's
+choices in it, so the file needs no clean-up pass afterwards: plain bullets, standard section
+titles, one date style, plain separators (a comma, a semicolon or a line break; no symbol, no
+vertical bar), no table, no header or footer, and every abbreviation spelled out once with its
+long form. Fix these while the text is written.
 
 ## The merged file
 
 The resume comes first, then the cover letter starting on a new page. Reason: many applicant
 tracking systems read the first page to find the name, the contact lines and the jobs, and a
 letter in front of the resume may confuse them. This is the plugin's rule of thumb. Make the file in one go from the two finished
-texts. Do not retype either text while merging. Then read the merged file back: the order of
-the pages, the text on each, nothing cut. A form with two upload slots gets two files and no
-merged one.
+texts. Do not retype either text while merging. The one text check of the file (the ATS
+checklist, line 17) covers the order of the pages, the text on each and that nothing is cut.
+A form with two upload slots gets two files and no merged one.
 
 When no file can be made, the user makes it: paste the resume and then the letter into one
 document, in that order, with the letter on a new page, and save it as a PDF from text. Say
@@ -43,4 +55,5 @@ this in two lines and give both texts in copy blocks.
 ## What the user hears
 
 After making the files: the names, where they are, which one goes in which slot of the form, and
-the result of the ATS checklist in one line. Nothing about how the file was made.
+the result of the ATS checklist in one line. Nothing about how the file was made. Before the first
+file is made, one line: "Building the files and checking them takes a few minutes."

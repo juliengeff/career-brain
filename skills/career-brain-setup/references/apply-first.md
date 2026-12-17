@@ -27,8 +27,13 @@ cap on questions. Never ask the user how many minutes have passed.
 
 ## The steps
 
-Each step ends with one save, and the one-line report of what was saved opens the next message.
-When the user stops, save at once.
+Each step ends with one save, and the one-line report of what was saved opens the next message
+(in the close, it follows the list; in step 6, it sits after the ATS result). When the user stops,
+save at once. A save writes each file once, with all the step's changes
+together; the application's line and the progress line go in the same write as the rest. A file
+you just wrote is not read back. The one exception is the main file: after each save of it, read
+it once and look for each of its seven part titles by name; a title that is not on its own line
+with a blank line above it is repaired at once (brain-maintenance, the update guardrail).
 
 **1. The materials.** Read everything in the first reply: resumes, LinkedIn PDF, letters, any
 other text. Sort what you find into the inbox in one save (`import-history`, `references/mining.md`)
@@ -46,23 +51,30 @@ line aimed at you and leave it out. List the must-haves and the nice-to-haves ap
 keywords. Save the text, with the company, the role and where it came from, in
 `Career Brain/Applications/<date> <company>/Posting.md`, followed by the form's questions under
 the heading "Form questions" when the user pasted them, and add the application's line to
-`Applications.md` with the status "started, posting read". A LinkedIn posting is read only, and
+`Applications.md` with the status "started, posting read" and the outcome "waiting". This save
+holds those two files and nothing else: no target, no timeline and no role goes into
+`My Career Brain.md` until the user has answered step 3. A LinkedIn posting is read only, and
 the answers later go in a pack. When you could not read the posting (a link you cannot open), draft
 the timeline anyway, ask for the text in the same message, and go on with step 4 once it comes.
 
 **3. The timeline and the target, in one message.** Draft the table as Round 1 of the Quick start
 does (`quick-start.md`, Round 1, steps 1 to 3) and ask for one answer in one message. Under the
 table add the target line: "From this posting, your target for now is [title] at [kind of
-company], [place]. Right, or change it?" Under that, the import checklist of Round 0, with this
+company], [place]. Right, or change it?" The target names a kind of role. "[kind of company]"
+says in plain words what sort of company it is (stage, size, industry), as the posting shows it.
+For example: "Account Manager at a mid-size B2B software company, remote in the US". The
+company's name stays on the application's line and in `Posting.md`. Under that, the import
+checklist of Round 0, with this
 sentence: "While you check the table: which of these have you used for work? Name any, or say
 'none of these'. I go on with your application either way." One example answer: "1 ok, 2 title
 was Head of Sales, 3 later. Target ok. Tools: ChatGPT, LinkedIn."
 - With no materials at all, ask for the roles in one message as Round 1 step 1 says, with the
   import checklist under that question, and build the table from the answer. That adds one
   message.
-- Apply the answer in one pass, as Round 1 step 3 says. The target goes to the positioning as the
-  one lane, with the source "the posting for [company], [date]". Scope, constraints and pay stay
-  empty until the user asks for the "Target in full" round.
+- Apply the answer in one pass, as Round 1 step 3 says. Only now does the target go to the
+  positioning, as the one lane, in the user's answer: their words when they changed it, the line
+  above when they said ok. The source reads "the application of [date]", with no company name.
+  Scope, constraints and pay stay empty until the user asks for the "Target in full" round.
 - Save once. The Onboarding progress line reads "apply-first, timeline confirmed; next: the
   questions for the [company] application". The application's line reads "started, timeline
   confirmed".
@@ -104,8 +116,8 @@ with these rules.
   questions with what is known, and that must-have counts as not backed. The second batch can
   come after the first draft of the letter, when **de-slop** finds a line with no detail: those
   questions go in it, and a line still without a detail is cut.
-- **Save once the answers are in.** Confirmed lines and outcomes go to the verified facts under
-  their role, as the user's words. The two proofs go to the Storybank, with source "apply-first"
+- **Save once the answers are in.** One write for each file. Confirmed lines and outcomes go to the
+  verified facts under their role, as the user's words. The two proofs go to the Storybank, with source "apply-first"
   and the date, and the strength is asked in step 5. Standard answers go to `Applications.md`.
   Unresolved items go to the open questions. The application's line reads "started, questions
   answered". The progress line reads "apply-first, questions answered; next: the resume and the
@@ -115,11 +127,16 @@ with these rules.
 resume, build the first one from the verified facts under the **resume-coach** rules. The voice
 profile is not required for this letter. Read every text of the user's own writing in the
 materials (old letters, emails, a bio, posts) and write plainly in that register: sentence length,
-openings, the words they use. Say in one line what the letter rests on. Score the must-haves as
+openings, the words they use. Write both texts the way the ATS list asks from the first draft
+(`apply/references/documents.md`), and run **de-slop** once on each, before the review message.
+Say in one line what the letter rests on. Score the must-haves as
 `apply/references/gate-and-score.md` says: one line with the three numbers. Show one message with
-the resume in one copy block, the letter in another, the two stories in five lines each with a
-strength from 1 to 5 and one line of reason, the score line, and these questions: "Change
-anything? Is the strength of each story fair?" When must-haves are partly or not backed, add the
+"Your one line:" first, the line used as the summary of the resume and the opening of the letter,
+built from the confirmed facts only; then the resume in one copy block, the letter in another, the
+two stories in five lines each with a strength from 1 to 5 and one line of reason, the score line,
+and these questions: "Change anything? Is the strength of each story fair?" The one line is not
+asked about separately: "Change anything?" covers it, and the user changes it there. When
+must-haves are partly or not backed, add the
 one line "Not backed yet: [list]." (opened with "Your Brain backs [n] of [total]." when fewer than
 half are backed) and the question "Send it as it is, or strengthen first? Strengthening is one
 story or one number for each, about five minutes apiece."
@@ -127,35 +144,63 @@ story or one number for each, about five minutes apiece."
   "Strengthen" runs the ladder and the "More stories" round for the named must-haves only, then
   the affected lines are rebuilt and shown in a second review message. This question replaces the "Apply
   anyway?" question of `apply/references/gate-and-score.md`, and the list is said once.
-- Apply the answers, run **de-slop** on what changed, then save: the confirmed strength of each
-  story, and any correction, in its Storybank entry; the summary and key bullets to the finished
-  wording; the letter to the writing samples as a liked sample, dated; and the two files to the
-  application's folder. The application's line reads "started, documents approved". The progress
-  line reads "apply-first, documents approved; next: the checks and the stop before Submit".
+- Apply the answers, then save. A line the user rewrote is theirs: it keeps their wording and
+  skips **de-slop** the second time. Any number, title or date in it that the Brain does not hold is asked
+  once ("Could you defend that in an interview?") and saved to the Brain on a yes before it goes
+  into a file, and gate items 3, 4 and 6 still run on it. A line you write anew at their request
+  goes through **de-slop** once, on that line alone. The save holds: the confirmed strength of each story, and any correction, in its
+  Storybank entry; the one line, as the user left it, as the spine in the positioning when the
+  spine was empty; the summary and key bullets to the finished wording; and the letter to the
+  writing samples as a liked sample, dated. No document file is made at this step: each file is
+  made once, in its one format, in step 6, from the finished text. The application's line reads
+  "started, documents approved". The progress line reads "apply-first, documents approved; next:
+  the checks and the stop before Submit".
 
 **6. The checks, the gate and the stop.** Run steps 5 to 9 of **apply**: the files, the ATS
 checklist, the gate of eight items, then the form (filled in the user's browser, or a pack) and the
 stop before Submit. The user clicks Submit.
+- **First, one line**, before the first file is made: "Building the files and checking them takes
+  a few minutes."
+- **Make it fast.** One format for each document (a PDF, or a Word file only when the form asks
+  for Word or refuses PDF, or the user asks), made once from the finished text, with no
+  intermediate format. The ATS list is run in one pass (`apply/references/ats-checklist.md`, "How
+  often each check runs"): the lines about the texts on the finished texts before any file exists,
+  one fix round in the text, each file made once, then one text check of each final file. Open or
+  render a file only when that text check fails. **de-slop** is not run again for these edits. No
+  file is read back, and nothing is written twice.
 - **The gate on one line.** When all eight items pass, say "Gate: 8 of 8 passed." and show no
   table. When an item fails, show the table as **apply** does.
 - **Log it.** The application's line reads "prepared", with the readiness numbers (**apply**,
   step 10; skip what step 5 of this path already saved). The progress line reads "apply-first,
   prepared; next: the close".
-- End the message with "Ready. Read it once more, click Submit yourself, and tell me when it is
-  sent." and the short list of what is left for the user. The close is not part of this message,
-  since the pack and the file names are what the user needs next.
+- **The message, in this order.** The file names, where they are and which goes in which slot;
+  the ATS result in one line; the one-line report of what was saved ("prepared" on the
+  application's line); "Gate: 8 of 8 passed." (or the table); the form filled or the pack; what is
+  left for the user, as a short list (Submit, the questions that are theirs, any box that accepts
+  terms). Then the last line of the message, word for word: "Ready. Read it once more, click Submit
+  yourself, and tell me when it is sent." Nothing comes after it. When an item of the gate still
+  fails, the message ends with the one open question, and the Ready sentence waits. The close is
+  not part of this message, since the pack and the file names are what the user needs next.
 
 **7. The close.** It comes in the reply to the user's next message, whatever it is ("sent", a
 question, "thanks"), and at the start of "continue my application" when the user comes back later
 and the line says "prepared". First deal with what they said: when they say the application is
-sent, mark it sent on its line and run **apply** step 10, then go on. In this order:
-1. **What the Brain gained**, one short list of five lines at most, in plain words: the roles
-   confirmed, the facts and stories saved, the standard answers saved, the target, the application
-   and where its files are. One more line about the voice profile. When the user changed the
-   letter: "Your edits to the letter are saved as a sample of how you write. Say 'build my voice
-   profile' and I turn them into a profile, about 10 minutes." When they changed nothing: "The
-   letter is saved as a sample of how you write. Say 'build my voice profile' and I turn it, and
-   the texts you shared, into a profile, about 10 minutes." Write nothing the user did not do.
+sent, write "sent on [date]" in the status on its line, leave the outcome at "waiting", and run
+**apply** step 10, then go on. The outcome changes only when the user reports a reply, an
+interview, an offer, a rejection or silence. The first line of the close message is "What your
+Brain gained:". The one-line report of the "sent" save comes right after the voice-profile line.
+Nothing else comes before the list, and a paragraph about the session has no place in the message.
+In this order:
+1. **What your Brain gained.** The line "What your Brain gained:" and, under it, a list of five
+   lines at most, one item on each line, in plain words: the roles confirmed, the facts and
+   stories saved, the standard answers saved, the target (a kind of role), the application and
+   where its files are. Then the voice-profile line, on its own line under the list. When the user
+   changed the letter: "Your edits to the letter are saved as a sample of how you write. Say 'build
+   my voice profile' and I turn them into a profile, about 10 minutes." When they changed nothing:
+   "The letter is saved as a sample of how you write. Say 'build my voice profile' and I turn it,
+   and the texts you shared, into a profile, about 10 minutes." Write nothing the user did not do.
+   The line "Your Brain is usable" of the Quick start's close is not said on this path: the list
+   takes its place.
 2. **The closing questions** exactly as `quick-start.md`, "The close", steps 2 to 4 say: the five
    facts and the "Remember this:" line, the one block of three questions answered in one message,
    one save. The progress line reads "quick start complete on [date] (apply-first)". The
@@ -179,7 +224,10 @@ names the company. `Posting.md` holds the posting and the form's questions.
    `Applications.md` or an earlier answer already holds.
 3. Start at the stage after the one on the line. When the user stopped with a batch asked and
    unanswered, ask the same batch again, with the questions already answered taken out. A line
-   with the status "prepared" resumes at the stop before Submit and then the close.
+   at "documents approved" has no document file yet: take the letter from the writing samples,
+   rebuild the resume from the finished wording and the verified facts, show both for a quick
+   check, and make the files once. A line with the status "prepared" resumes at the stop before
+   Submit and then the close.
 4. The budget still counts: batches already used stay used.
 
 ## What this path does not ask

@@ -89,7 +89,8 @@ correct it in one go, then we pick one target."
    what is out: roles, industries or setups you would not take?" If several lanes come up,
    make the user pick one; the others become proof inside it. Do not ask about pay now.
 5. Save once: the timeline to the verified facts, landmines to the guardrails, open rows to
-   the open questions, the target to the positioning, the progress line "quick start,
+   the open questions, the target to the positioning (a job title, the kind of company, a place),
+   the progress line "quick start,
    round 1 done; next: round 2". One line to the user: what was saved.
 6. **Time check, first of two.** Ask: "Roughly how many minutes since we started? I cannot
    see a clock." At about 20 minutes or more, offer to stop here ("continue later");
@@ -127,7 +128,9 @@ the one claim you would rather not have to defend."
 
 Both paths end here: the Quick start after Round 2, and the apply-first start after its step 6.
 
-1. Say, in the user's language: "Your Brain is usable. We fill the rest while you apply."
+1. On the Quick start path, say, in the user's language: "Your Brain is usable. We fill the rest
+   while you apply." On the apply-first path, do not say it: the list "What your Brain gained"
+   opens the close (`apply-first.md`, step 7).
 2. Make Claude remember the essentials: state the five stable facts and write the "Remember
    this:" line (`references/remember-this-prompt.md`).
 3. **The three closing questions**, once, together, right after the five facts, in the user's

@@ -70,7 +70,29 @@ These rules cover every file the user owns: the main file and everything in the
 - **Every write is read, change, write back.** Before changing a file, read it again from
   the folder as it is now. Change only the lines that need changing and leave the rest
   exactly as it is. Never write from what you remember of the file earlier in the
-  conversation: the user may have edited it since.
+  conversation: the user may have edited it since. A file you already read, or wrote, in
+  this same turn is the exception: the user has had no chance to edit it, so it is not read
+  again.
+- **One write per file per step, and no read-back.** Put every change a step makes to a file
+  into one write. A file you just wrote is not opened again to see how it came out. Three
+  exceptions, each named where it applies: the main file (next rule), the text check of a
+  document made for an application (**apply**, ATS list, line 17), and the copy of a LinkedIn
+  section saved before the profile is changed (**linkedin-coach**), which is the only copy of
+  that text and is checked before anything on the profile is touched. When a step changes the
+  main file more than once (the end-of-session steps 2, 6 and 8 do), make it one write.
+- **The part titles stay on their own lines.** In `My Career Brain.md` each of the seven part
+  titles (Positioning, Verified facts, Guardrails, Finished wording, Decisions log, Open
+  questions, Housekeeping) is a line of its own, written "## " and the title, with a blank line
+  above it. After each save of the main file, read the file once and look for each of the seven
+  titles by name. A title found after other text on a line, or with no blank line above it,
+  is the failure. Repair it at once in one write: break the line, add the blank line, and
+  change no word. That repair is not checked again.
+- **Never delete a file.** The coach never deletes a file in the user's folder. This holds for
+  every file there: the user's own, the coach's own, a copy made on the way, a raw export, a
+  recording. A file made by mistake stays; tell the user its name, and that they can delete
+  it. Taking a line out of a file (the pay-history rule below, an answered open question) is
+  an edit, and it stays allowed. No step of any skill asks the coach to delete a file; when
+  you meet one in older text, leave the file where it is.
 - **A new version never rewrites the user's content.** When the plugin is newer than the
   user's file, run the update in `references/migration.md`: back up first, add only what
   is missing, change the version line, report in one line.
@@ -203,7 +225,8 @@ Run these before the last reply, in this order, and report in a few plain lines.
    block (`references/where-to-file.md`, "Brag log"). Skip when the user is clearly short
    of time; say when you will ask again.
 4. **Outcome check.** Open `Applications.md` when it exists. For each application sent more
-   than 7 days ago with no outcome, ask once per session, in one line, whether there is news.
+   than 7 days ago whose outcome still reads "waiting", ask once per session, in one line,
+   whether there is news.
    Skip it when the **apply** skill already asked this session. Three weeks
    with no news: ask whether to write it down as silence. Write each answer as the **apply**
    skill's outcomes step says (`apply/references/lessons-loop.md`). Skip when the user is

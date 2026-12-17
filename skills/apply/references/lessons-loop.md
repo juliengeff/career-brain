@@ -17,7 +17,9 @@ nothing.
 When the user says an application is sent, add one dated line to the log, newest first:
 the date, "sent", the role and the company, and the angle in a few words: which story led, the
 tone, the length, the one thing that was different about this one. Describe the angle from the
-documents you made. Leave out any guess about why it might work.
+documents you made. Leave out any guess about why it might work. On the application's line in
+`Applications.md`, "sent on [date]" goes in the status; the outcome stays "waiting" until the
+user reports a reply, an interview, an offer, a rejection or silence.
 
 ## When a result comes in: judge, then distill
 
@@ -41,7 +43,7 @@ user says nothing has come after three weeks.
 
 - **At once.** The log line and the application's line, saved when the user tells you.
 - **At the end of a session.** The brain-maintenance outcome check: applications sent more than
-  7 days ago with no result are asked about, once per session, in one line.
+  7 days ago whose outcome still reads "waiting" are asked about, once per session, in one line.
 - **Every quarter.** With the memory audit, tidy the rules: merge two that say the same thing,
   recount the evidence from the log, and move a rule with no new evidence in six months to the
   archive. Say what changed in two lines.

@@ -64,8 +64,24 @@ Then make these changes and no others:
 4. **Companion files.** Do not create any in advance. Each is created from its layout the
    first time something needs to go in it.
 5. **Pay history.** If you meet any while reading, follow the privacy rule in SKILL.md.
+6. **A target that names a company (a Brain at version 2.2.3 only).** Version 2.2.3 could save
+   the target of a first application as one company: "[title] at [company]". When the version found
+   on the file before this update was 2.2.3 and the "Target role" line holds the name of a
+   company that is also on a line of `Applications.md` or in the name of a folder in
+   `Career Brain/Applications/`, change nothing on that line now. After the report (section 3), in the same message, ask once: "Your target says
+   [company]. Keep it as a role type: [title] at [kind of company]?" Take [title] from the target
+   line, and [kind of company] from the `Posting.md` of that application, in plain words (stage,
+   size, industry); when that file is missing, ask for the kind of company in the same question.
+   When the old line holds a place, the place stays on the line after the new wording. On yes: replace the line, with the old
+   one going to the archive with the date (`where-to-file.md`), in one read, change, write back,
+   and add one line to the decisions log: "[date] — target reworded from one company to a role
+   type — on the user's yes". When the user answers with their own wording, write theirs and the
+   same log line. On "later" or no answer: add one line to the open questions and do not ask
+   again. Brains from any other version, and targets that already name a kind of company, get
+   no question.
 
-Write the main file once, as one read, change, write back.
+Write the main file once, as one read, change, write back. The change in item 6 is a later,
+separate write, after the user's answer.
 
 ## 3. Report, in one line
 

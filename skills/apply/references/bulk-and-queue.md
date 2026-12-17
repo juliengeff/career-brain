@@ -19,7 +19,7 @@ The queue is the scan's own files in `Career Brain/Scan/`, or a block pasted int
 the scan ran in the cloud. **apply** takes either. A line the user picks is recorded in
 `Applications.md` under "Queue" with the date. It moves to "Sent" when the application is
 prepared, with the status "prepared", and the status becomes "sent on [date]" when the user says
-it is sent.
+it is sent. The outcome reads "waiting" until the user reports news.
 A line the user passes on is written under "Queue" as "passed on" with a word on why, in the
 form given in the layout, and **apply** does not show it again.
 
@@ -40,7 +40,8 @@ The user says "apply to today's list", or names several postings. Work in this o
    now is set aside with the reason in one line, and the others go on.
 5. **The list of what is ready.** With a browser: one tab per posting, form filled, not
    submitted. Without one: one clipboard pack per posting. Say for each: company, role, what is
-   left for the user, and where the files are.
+   left for the user, and where the files are. The message ends with the sentence "Ready. Read
+   it once more, click Submit yourself, and tell me when it is sent." as its last line.
 6. **The user submits each one.** Log each as prepared; log it as sent when the user says so.
    Several can be reported at once.
 

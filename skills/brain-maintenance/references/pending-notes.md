@@ -35,6 +35,7 @@ replace the file in one paste.
 ## What the coach does next time it can write
 
 At the start of the session, look for `Career Brain/Pending notes *.md`. File every
-section into its target, following `where-to-file.md`, move the pending file to the
-archive with the date, and tell the user in one line: "Filed your notes from the 11th:
-one verified fact, one story, one open question."
+section into its target, following `where-to-file.md`. Leave the pending file where it is, add
+one line to `Archive.md` ("Pending notes of [date] filed on [date]"), and tell the user in one
+line: "Filed your notes from the 11th: one verified fact, one story, one open question. The
+notes file is yours to delete."

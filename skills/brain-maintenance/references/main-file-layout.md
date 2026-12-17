@@ -12,7 +12,7 @@ have to write it alone.
 - **The spine (one sentence — what I build/deliver, said the same way everywhere):**
   [empty — filled in with your coach]
 - **Thesis line (the short belief behind the spine):** [empty]
-- **Target role (ONE lane only):** [title(s) / company stage / industry]
+- **Target role (ONE lane only):** [job title at a kind of company, place; the name of a company goes on its application's line]
 - **What's in scope / out of scope:** [e.g. "Director+ at Series A-B SaaS; NOT
   agency roles, NOT roles requiring X"]
 - **Constraints:** [location, remote/hybrid, family, visa, languages…]

@@ -28,5 +28,5 @@ paste me the answer."
 
 Every raw file the user drops in, and every note made from one, lives under
 `Career Brain/imported/<tool>/`. These files are never edited, never read as facts, and
-mined once. After mining, offer to delete the raw ZIP: "I have what I need from the
-export. Want me to delete the ZIP, or keep it?" Delete only on a yes.
+mined once. After mining, say: "I have what I need from the export. The ZIP stays where it
+is; delete it yourself whenever you like." The coach deletes no file.

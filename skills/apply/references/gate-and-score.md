@@ -34,7 +34,9 @@ It says how much of this posting your verified facts can back. Nothing is invent
 
 ## 2. The pre-submit gate
 
-Every item must pass. Show the result as a short table: item, pass or fail, and what you did.
+Every item must pass. Check all eight, every time. All eight pass: show one line, "Gate: 8 of 8
+passed.", and no table. One or more fail: show the table of eight, item, pass or fail, and what
+you did.
 
 | # | Item | Passes when |
 |---|---|---|
@@ -48,7 +50,7 @@ Every item must pass. Show the result as a short table: item, pass or fail, and 
 | 8 | Files ready | One file where the form takes one, two where it has two slots; each saved, named and readable, or given as text for the user to save when no file could be made. |
 
 When one item fails, say which in one line, fix it or ask the question that settles it, and run
-the whole table again. Do not fill the form, and do not give the pack, while an item fails. When
+the eight items again. Do not fill the form, and do not give the pack, while an item fails. When
 the user says to go ahead anyway on an item that is theirs to decide (a field they want to leave
 empty), write it on the application's line.
 
@@ -57,5 +59,7 @@ interview.
 
 ## What the user sees at the end
 
-A table of eight lines, the score line, and the next step: either "Ready" with the list of what
-is left for them, or the one question that is still open.
+The line "Gate: 8 of 8 passed." (the table of eight only when an item fails), the score line when
+it was not said earlier, and the next step: either the list of what is left for the user followed
+by the sentence "Ready. Read it once more, click Submit yourself, and tell me when it is sent." as
+the last line of the message, or the one question that is still open.

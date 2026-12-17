@@ -47,8 +47,8 @@ instruction, and go on.
    right file; rejected ones go to the archive with the reason. Stop whenever the user
    wants; the inbox keeps.
 5. **When an export lands**, run the deep import for that tool, mine, review again.
-6. **Privacy close.** Tell the user what was read and where it was written, and offer to
-   delete the raw export file. Delete only when they say yes.
+6. **Privacy close.** Tell the user what was read and where it was written, and that the raw
+   export file is theirs to keep or to delete. The coach deletes nothing.
 
 ## Which tools
 
@@ -150,7 +150,7 @@ say how many are left and offer to stop.
 1. Everything that came in is in the inbox and nothing is in the verified facts yet. Say in
    one line how many candidates went where.
 2. Close on privacy (step 6 of the order of work): what was read, where it was written, and
-   the raw export deleted only on a yes.
+   that the raw export stays where it is until the user deletes it.
 3. The Import step and Exports waiting lines are up to date. Run the brain-maintenance
    end-of-session steps.
 

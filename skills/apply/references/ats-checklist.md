@@ -1,9 +1,27 @@
 # The ATS checklist
 
 Run it on the resume, on the cover letter and on the merged file, before anything is filled or
-copied. Report each line as pass or fail, in a short table: item, result, what you changed.
-A line you could not check is "could not check" and never a pass; say what the user should
-look at. Fix every fail, run the list once more, and report both runs.
+copied. A line you could not check is "could not check" and never a pass; say what the user
+should look at.
+
+**How often each check runs.** The texts are already written the way the list asks
+(`documents.md`, "Write the text ready for the checklist"). The list is run in one pass, in this
+order:
+1. The lines about the texts (1 to 14, 19 and 20) are checked on the finished texts, before any
+   file exists. Fix every fail in the text, in one round.
+2. Each file is made once, in one format, from the fixed text. Lines 15, 16 and 18 are read off
+   the file as made.
+3. The text of each final file is checked once (line 17).
+Nothing runs a second time: no second pass over the list, no clean-up pass for abbreviations or
+separators. When a file fails line 15, 16 or 18 after it was made, make it once more under the
+same name with "v2" at the end, tell the user which name goes in the form and that the first
+file is theirs to delete, and check its text once. Open or render a file to look at it only when
+the text check fails: then look, fix once, and check the text once more. A second failure is
+"could not check" for that line, and the user gets the instruction under line 17. The checks on
+facts (lines 12 to 14, and the gate) are never cut short by this.
+
+**What the user sees.** One line: "ATS list: every line that applies passes." When a line failed
+and was fixed, or could not be checked, the short table follows: item, result, what you changed.
 
 Which lines apply to which file: the resume takes lines 1 to 18. The cover letter takes lines
 1 to 6, 12 to 14, 15 to 17 when it is a file of its own, 19 and 20, and one page for line 7. The
@@ -49,11 +67,12 @@ order or hide text, and a scrambled resume can lose a line, a date or a job.
     images counts as a fail, because many systems cannot read it.
 16. **A plain file name.** First name, last name, then resume, cover letter, or resume and cover
     letter. No symbols.
-17. **Read it back.** After making the file, open it again and read the text as a machine would.
-    Check that the order is right, the sections are in place, no line is cut or doubled, and the
-    dates and the contact lines are there. When the assistant cannot read its own file back, the
-    result of this line is "could not check", and the user gets one instruction: open the file,
-    select all, copy into a plain text window, and look at the order.
+17. **The text check, once.** After the last version of the file is made, extract its text as a
+    machine would, and read that text. Check that the order is right,
+    the sections are in place, no line is cut or doubled, and the dates and the contact lines are
+    there. This is the only read of a file you just made. When the assistant cannot read its own
+    file back, the result of this line is "could not check", and the user gets one instruction:
+    open the file, select all, copy into a plain text window, and look at the order.
 18. **One file when the form takes one.** The merged file starts with the resume, then the cover
     letter on a new page, and both pass lines 1 to 17.
 

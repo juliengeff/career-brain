@@ -22,6 +22,15 @@ voice profile, or the user's own messages to you.
 Two passes at most per draft. After the second pass, show the draft with what still looks
 weak, named in one line.
 
+Inside an application it is one run for each document (with its second pass when the score is
+under 35), before the review message. Changes made afterwards to make the file pass the ATS list
+(an abbreviation spelled out, a separator, a heading, a date style) do not run it again; those are
+written into the text from the first draft. A line the user rewrites is theirs: it is not
+restyled. Any number, title or date in it that the Brain does not hold is asked once ("Could you
+defend that in an interview?") and saved to the Brain on a yes before it goes into a file, and the
+gate items 3, 4 and 6 still run on it. A line you write anew at their request runs through de-slop
+once, alone.
+
 ## Before you start
 
 1. Say in one line, once per session: "Using de-slop: checking this draft before you see it."

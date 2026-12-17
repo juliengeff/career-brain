@@ -64,8 +64,9 @@ round.
 | 1 | The timeline, drafted from their materials and corrected in one pass; then one target | about 10 min |
 | 2 | One strong story in three prompts, and the one claim they could not defend | about 10 min |
 
-Then say "Your Brain is usable. We fill the rest while you apply." Everything else is on
-demand: `references/on-demand-rounds.md`.
+Then say "Your Brain is usable. We fill the rest while you apply." (On the apply-first path the
+close opens with the list "What your Brain gained" instead.) Everything else is on demand:
+`references/on-demand-rounds.md`.
 
 **The close.** Both paths end the same way (`references/quick-start.md`, "The close"). It asks
 three yes or no questions together (two when the session keeps memory), in one block the user
@@ -83,7 +84,9 @@ apply-first start has no time checks; its cap is on question batches.
 
 **Saving.** Save once at the end of each round or step, and when the user pauses or stops. One
 line to the user: what was saved. Say nothing before saving and nothing after. Never save
-after each answer.
+after each answer. A save writes each file once, with all the changes for it together. A file
+you just wrote is not read back; the one exception is the main file, whose seven part titles are
+looked for by name after each save (brain-maintenance, the update guardrail).
 
 **If you cannot write to the folder**, run the round anyway and hand back a PENDING NOTES
 block at its end (brain-maintenance, `references/pending-notes.md`).
