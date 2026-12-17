@@ -41,8 +41,8 @@ and ask nothing about it yet. Create `My Career Brain.md` from its layout, as st
 `quick-start.md` says, with the Onboarding progress line "apply-first, materials read; next: the
 posting and the timeline", and the Import step line "pending". The name comes from the reply or
 from the materials; when neither holds it, ask it in one line in the next message. The import
-checklist is shown once, in the first message after the materials, at the bottom of the step 3
-message, so that it costs no turn of its own.
+checklist comes once on this path, at the bottom of the step 3 message, so that it costs no
+turn of its own. The message that holds the first ask has none.
 
 **2. The posting.** Read it where it is: pasted text, or a page opened in the user's browser when
 **apply** can use one (`apply/references/browser-and-forms.md`). A link you cannot open gets one
@@ -63,14 +63,18 @@ table add the target line: "From this posting, your target for now is [title] at
 company], [place]. Right, or change it?" The target names a kind of role. "[kind of company]"
 says in plain words what sort of company it is (stage, size, industry), as the posting shows it.
 For example: "Account Manager at a mid-size B2B software company, remote in the US". The
-company's name stays on the application's line and in `Posting.md`. Under that, the import
-checklist of Round 0, with this
+company's name stays on the application's line and in `Posting.md`. Then, at the very bottom of
+the message and once on this path, the import checklist (the list of Round 0, step 3, in
+`quick-start.md`), with this
 sentence: "While you check the table: which of these have you used for work? Name any, or say
 'none of these'. I go on with your application either way." One example answer: "1 ok, 2 title
-was Head of Sales, 3 later. Target ok. Tools: ChatGPT, LinkedIn."
+was Head of Sales, 3 later. Target ok. Tools: ChatGPT, LinkedIn." When the user already named
+tools in an earlier message, show no checklist: say in one line that you have them ("You named
+ChatGPT and LinkedIn. Their steps come at the bottom of my next message.") and treat them as the
+answer.
 - With no materials at all, ask for the roles in one message as Round 1 step 1 says, with the
   import checklist under that question, and build the table from the answer. That adds one
-  message.
+  message, and the checklist is then not shown again in the table message.
 - Apply the answer in one pass, as Round 1 step 3 says. Only now does the target go to the
   positioning, as the one lane, in the user's answer: their words when they changed it, the line
   above when they said ok. The source reads "the application of [date]", with no company name.
@@ -125,7 +129,9 @@ with these rules.
 
 **5. The resume, the letter and the readiness line.** Run step 4 of **apply**. With no approved
 resume, build the first one from the verified facts under the **resume-coach** rules. The voice
-profile is not required for this letter. Read every text of the user's own writing in the
+profile is not required for this letter. Every date the user confirmed in the timeline goes on
+the resume with its role, degree or certification, a graduation year included; the user removes
+one in the review if they want to. Read every text of the user's own writing in the
 materials (old letters, emails, a bio, posts) and write plainly in that register: sentence length,
 openings, the words they use. Write both texts the way the ATS list asks from the first draft
 (`apply/references/documents.md`), and run **de-slop** once on each, before the review message.
@@ -161,8 +167,9 @@ checklist, the gate of eight items, then the form (filled in the user's browser,
 stop before Submit. The user clicks Submit.
 - **First, one line**, before the first file is made: "Building the files and checking them takes
   a few minutes."
-- **Make it fast.** One format for each document (a PDF, or a Word file only when the form asks
-  for Word or refuses PDF, or the user asks), made once from the finished text, with no
+- **Make it fast.** One format for each document: PDF when the form accepts PDF; Word when it
+  asks for Word, or takes Word and refuses PDF; plain text only when it takes neither; and the
+  format the user asks for, when the form takes it (`apply/references/documents.md`, "Format"). Made once from the finished text, with no
   intermediate format. The ATS list is run in one pass (`apply/references/ats-checklist.md`, "How
   often each check runs"): the lines about the texts on the finished texts before any file exists,
   one fix round in the text, each file made once, then one text check of each final file. Open or
@@ -202,10 +209,13 @@ In this order:
    The line "Your Brain is usable" of the Quick start's close is not said on this path: the list
    takes its place.
 2. **The closing questions** exactly as `quick-start.md`, "The close", steps 2 to 4 say: the five
-   facts and the "Remember this:" line, the one block of three questions answered in one message,
-   one save. The progress line reads "quick start complete on [date] (apply-first)". The
+   facts and the "Remember this:" line, the one block of four questions answered in one message
+   (the last line is the scan: "4. Want me to look for roles like this on a schedule? (yes/no)";
+   it is line 3 in a session that keeps memory), one save. The progress line reads "quick start complete on [date] (apply-first)". The
    application's line stays "prepared" until the user says it was sent.
-3. **The scan offer**, as `quick-start.md`, "The close", step 5 says.
+3. **The scan setup**, as `quick-start.md`, "The close", step 5 says: only after a yes to the
+   scan question. Before that answer, no scan offer, no check of the platform for the scan and
+   no browser question for the scan comes up. After a no, nothing more is said about scans.
 4. **What comes next**: "Tell me when the application is sent, and what you want to do after it:
    another application, your resume, your LinkedIn or interview prep." When the user has already
    said it was sent, leave out the first half.

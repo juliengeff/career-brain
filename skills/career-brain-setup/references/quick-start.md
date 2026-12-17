@@ -27,15 +27,18 @@ below. When the user is at about 25 minutes, finish the question in hand, save, 
    >    required.
    > 3. Your full name, as it goes at the top of your file, if it is not on your resume.
 
-   When the user's opening message already holds a posting or their materials, show the
-   introduction and put only the asks that are still missing after it. Work in the language the
+   The first message holds the introduction and the asks, and nothing else: the checklist of
+   step 3 does not go in it. When the user's opening message already holds a posting or their
+   materials, show the introduction and put only the asks that are still missing after it. Work in the language the
    user wrote in, and switch when they ask. A posting in the reply:
    stop here and follow `apply-first.md`. No posting, or "no job in mind": go on with step 2
    and never ask for a posting again in this setup.
 2. Open with: "Round 0 of 3, about 5 minutes: what your other tools already know about you."
    When no name came with the reply or the materials, ask it in the same message, in one line.
-3. **The import step.** Show this checklist once, in one message: "Which of these have you
-   used for anything work-related? Name any, or say 'none of these'.
+3. **The import step.** On the apply-first path this step does not run: `apply-first.md`, step 3,
+   shows the checklist there, once. On the Quick start path, show this checklist once, in one
+   message: "Which of these have you used for anything work-related? Name any, or say 'none of
+   these'.
    - ChatGPT
    - Claude
    - Gemini
@@ -43,6 +46,8 @@ below. When the user is at about 25 minutes, finish the question in hand, save, 
    - LinkedIn
    - a job tracker
    - call recordings or meeting notes"
+
+   When the user already named tools in an earlier message, skip the list and go on with step 4.
 4. For each tool named, answer in the same reply, from the **import-history** skill
    (`references/tools.md` and `references/prompts.md` there): what to do now, in two
    minutes (the prompt to run in that tool and paste back, or the file to drop in the
@@ -133,20 +138,27 @@ Both paths end here: the Quick start after Round 2, and the apply-first start af
    opens the close (`apply-first.md`, step 7).
 2. Make Claude remember the essentials: state the five stable facts and write the "Remember
    this:" line (`references/remember-this-prompt.md`).
-3. **The three closing questions**, once, together, right after the five facts, in the user's
-   language. Show them as one copy block of three numbered lines, in these words, translated:
+3. **The four closing questions**, once, together, right after the five facts, in the user's
+   language. Show them as one copy block of four numbered lines, in these words, translated:
 
-   > Three quick questions to finish.
-   > Answer all three in one message, for example: yes / yes / no.
+   > Four quick questions to finish.
+   > Answer all four in one message, for example: yes / yes / no / yes.
    > 1. Want me to make sure Claude remembers where your file is? (yes/no)
    > 2. Want a 10-minute check-in every other Monday to keep filling your Brain? (yes/no)
    > 3. From time to time, may I offer to send the makers of Career Brain a short note about
    > what worked and what did not? You read the exact text each time. It has no names and no
    > career facts in it, and nothing leaves without your yes. (yes/no)
+   > 4. Want me to look for roles like this on a schedule? (yes/no)
 
-   When the session keeps memory, line 1 does not apply: leave it out, number the other two
-   1 and 2, and open the block with "Two quick questions to finish. Answer both in one
-   message, for example: yes / no."
+   On the Quick start path there is no posting, so the last line reads "Want me to look for
+   roles that fit your target on a schedule? (yes/no)". The scan question is the last line of
+   the block and the only scan offer. Before the user answers it, no scan offer, no check of the
+   platform for the scan and no browser question for the scan comes up. The browser route of
+   **apply** is a separate matter (`apply/references/browser-and-forms.md`).
+
+   When the session keeps memory, line 1 does not apply: leave it out, number the other three
+   1, 2 and 3, and open the block with "Three quick questions to finish. Answer all three in one
+   message, for example: yes / no / yes."
 
    Read the answers in the order of the lines. A "maybe" or "later" on any line: say "A yes or
    a no is enough", ask that line alone once more, and count a second one as a no. A line
@@ -165,14 +177,18 @@ Both paths end here: the Quick start after Round 2, and the apply-first start af
      these notes to see what works and what breaks), then ask this question again. A second
      silence leaves the line at "not asked yet", and **brain-maintenance** asks once more at
      the end of a later session.
+   - **Scan.** A yes: the save in step 4 leaves the Scan line as it is, and step 5 sets the scan
+     up. A no, or a second silence, is written as "not wanted" on the Scan line in step 4, and
+     the offer is never repeated unless the user asks. Say nothing more about scans.
 4. Save once: on the Quick start path, the story to `Career Brain/Storybank.md` (created from
    its layout if it does not exist yet, with source "quick start" and the date) and the claim
    to the guardrails; on both paths, the answer on the Check-in line, the answer on the
-   Feedback line, the progress line "quick start complete" with the date. One line to the user:
-   what was saved.
-5. **The scan offer.** Hand over to the **schedule-scan** skill: it checks what this platform
-   can do, asks its own short questions, and saves its own line. A "no" costs nothing: it is
-   written as "not wanted" and the offer is never repeated unless the user asks.
+   Feedback line, "not wanted" on the Scan line after a no, the progress line "quick start
+   complete" with the date. One line to the user: what was saved.
+5. **The scan setup**, only after a yes to the scan question. Hand over to the **schedule-scan**
+   skill with the yes already given: it does not ask again whether the user wants a scan. It
+   checks what this platform can do at this point, and asks about a browser only when none
+   works. It asks its own short questions and saves its own line. After a no, skip this step.
 6. Point to what comes next. On the Quick start path: "What do you want to do first: your
    resume, your LinkedIn, a cover letter or interview prep? I will ask only for what is
    missing, five minutes at a time." On the apply-first path, the line in `apply-first.md`.

@@ -69,13 +69,15 @@ close opens with the list "What your Brain gained" instead.) Everything else is 
 `references/on-demand-rounds.md`.
 
 **The close.** Both paths end the same way (`references/quick-start.md`, "The close"). It asks
-three yes or no questions together (two when the session keeps memory), in one block the user
+four yes or no questions together (three when the session keeps memory), in one block the user
 answers in one message. They ask whether Claude should remember where the file is, whether to
-schedule the two-week check-in, and whether the coach may offer, from time to time, to send the
-makers a short note with no names or career facts. The user reads that note in full before
-anything leaves. The last answer goes on the Feedback line of the housekeeping block as "offer"
-or "never". The offers themselves, and what the note holds, are in **send-feedback**. After the
-save, the **schedule-scan** skill makes its one offer.
+schedule the two-week check-in, whether the coach may offer, from time to time, to send the
+makers a short note with no names or career facts, and whether to look for roles on a schedule.
+The user reads that note in full before anything leaves. The answer about the note goes on the
+Feedback line of the housekeeping block as "offer" or "never". The offers themselves, and what
+the note holds, are in **send-feedback**. The scan question is the only scan offer. After the
+save, on a yes, the **schedule-scan** skill sets the scan up; it checks the platform and asks
+about a browser only then.
 
 **The cap.** A Quick start session of questions ends at about 25 minutes. You cannot see a clock,
 so use the round budgets and the two time checks in the quick start. At the cap, finish the
@@ -144,8 +146,9 @@ of your file", "your verified facts", "your guardrails", "your finished wording"
 
 ## The import step
 
-It is part of the first contact and nowhere else: the checklist is shown once (in Round 0 of the
-Quick start, or at the foot of the timeline message in the apply-first start), the user names the
+It is part of the first contact and nowhere else: the checklist is shown once on each path (in
+Round 0 of the Quick start, or, in the apply-first start, at the foot of the step 3 message and
+never in the message that holds the first ask), the user names the
 tools they use, and the **import-history** skill's instant paths and slow exports start right
 then (`references/quick-start.md`). "None of these" is accepted once, written as "none" on the
 Import step line, and never raised again by the coach. The user can still ask for an import any

@@ -51,7 +51,8 @@ order or hide text, and a scrambled resume can lose a line, a date or a job.
    A title like "My journey" may not be recognised as a section.
 9. **Reverse-chronological order.** The newest role first.
 10. **One date format, used everywhere.** The same style for every role and every degree, with the
-    month and the year.
+    month and the year when the user gave both. A year given alone stays a year. Every date the user
+    confirmed for something on the resume is on it, a graduation year included.
 11. **Each role has a title, a company, a place and dates,** in the same order every time.
 12. **Keywords from the posting, word for word, where the Brain backs them.** List the posting's
     keywords, mark each as used or not. A keyword the Brain does not back stays out and goes to
@@ -63,7 +64,9 @@ order or hide text, and a scrambled resume can lose a line, a date or a job.
 
 ## The file
 
-15. **A file made from text.** A PDF made from text, or a Word file. A scan or a PDF made from
+15. **The right kind of file.** The format that `documents.md` picks from the form: a PDF
+    that holds real text, a Word file, or a plain text file when the form takes neither. A
+    plain text file for a form that accepts PDF counts as a fail. A scan or a PDF made from
     images counts as a fail, because many systems cannot read it.
 16. **A plain file name.** First name, last name, then resume, cover letter, or resume and cover
     letter. No symbols.

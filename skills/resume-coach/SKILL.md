@@ -40,7 +40,9 @@ Follow the two laws (never invent facts; save results to the Brain).
 3. RULES: reverse-chronological and ATS-friendly — plain headings, no tables, no
    columns, no graphics, standard section names. Two pages max (one if under ~10
    years' experience). If a bullet has no defensible outcome, it earns its place
-   another way or it goes. Nothing from `Passions.md` or `Unverified inbox.md` goes in.
+   another way or it goes. Nothing from `Passions.md` or `Unverified inbox.md` goes in. Every
+   date the user confirmed stays on the resume, a graduation year included; a date comes off only
+   when the user says to remove it.
 4. Any number you're tempted to sharpen: ask first (Law 1).
 5. Run **de-slop** on each block before the user sees it. Finish with the full resume text
    in one copy-paste block. Save the approved

@@ -96,7 +96,9 @@ back. Three reads of a file you just wrote stay: the text check of a document (A
    yet, build the first one for this posting straight from the verified facts, under the
    **resume-coach** rules. Put the outcomes that matter most for this role first, and use the
    posting's keywords word for word where the Brain backs them. Change no title, date or
-   number. Write each text the way the ATS list asks from the first draft
+   number, and keep every date the user confirmed for a role, a degree or a certification,
+   a graduation year included. A date comes off the resume only when the user removes it in the
+   review. Write each text the way the ATS list asks from the first draft
    (`references/documents.md`), so the file needs no clean-up later. When the spine in the
    positioning is empty, write one line built only from verified outcomes, use it as the summary
    line of the resume and the opening of the letter, and show it at the top of the review message
@@ -120,8 +122,10 @@ back. Three reads of a file you just wrote stay: the text check of a document (A
    ATS list that are about the texts (`references/ats-checklist.md`, "How often each check runs")
    and fix them in the text. Then make the files. When the form takes one upload, make one file:
    the resume first, then the cover letter. Two slots, two files. One format for each document,
-   made once from the finished text, with no intermediate format. Formats, naming and where the
-   files go: `references/documents.md`.
+   made once from the finished text, with no intermediate format. The format: PDF when the form
+   accepts PDF; Word when it asks for Word, or takes Word and refuses PDF; plain text only when
+   it takes neither; and the format the user asks for, when the form takes it. Formats, naming
+   and where the files go: `references/documents.md`.
 6. **ATS checks on the files.** Read lines 15, 16 and 18 off each file as made, then check the
    text of each final file once (line 17). That completes the one pass of the list. A file is
    opened or looked at only when the text check fails. **de-slop** does not run again for these

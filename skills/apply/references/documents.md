@@ -3,7 +3,9 @@
 ## What gets made
 
 - **The tailored resume.** Built from the approved resume and the verified facts, as **apply**
-  step 4 says. Reordered and sharpened for this posting; no new fact.
+  step 4 says. Reordered and sharpened for this posting; no new fact, and no confirmed date
+  dropped: every role, degree and certification on it keeps the dates the user confirmed, a
+  graduation year included. The user removes a date in the review, and only then does it go.
 - **The cover letter.** About 250 words, one page at most, in the user's voice, after **de-slop**.
 - **The merged file**, when the form takes one upload.
 - **A short answers sheet** when the form has long-text questions: each question with the answer
@@ -11,17 +13,31 @@
 
 ## Format
 
-**One format for each document.** A PDF made from text when the form accepts it, and when it
-accepts several formats. A Word file only when the form asks for Word, or refuses PDF, or the
-user asks for it. Make the file once, straight from the finished text, in that format: no
-Word file made first and turned into a PDF, no second copy in another format kept just in
-case. The coach never deletes a file in the user's folder (brain-maintenance, the update
-guardrail), so a file made on the way would stay there.
+**The format, chosen once from the file types each upload slot takes** (the field sheet holds
+them, `browser-and-forms.md`). A format the user asks for wins when the form takes it.
+Otherwise take the first line that fits:
+1. **PDF**, when the form accepts PDF. A form that accepts pdf, doc, docx, txt and rtf gets a
+   PDF. A form that does not say what it takes gets a PDF.
+2. **Word (.docx)**, when the form asks for Word, or takes Word and refuses PDF.
+3. **Plain text (.txt)**, when the form takes neither PDF nor Word, for example a form that
+   takes only rtf and txt. A recruiter who opens a text file sees bare lines with no layout, so
+   it comes last.
+
+This is the choice for the resume and the letter, the files the user uploads. Each gets one
+format. The answers sheet is for pasting, so it stays text.
+
+Make each file once, straight from the finished text, in that format: no Word file made first
+and turned into a PDF, no second copy in another format kept just in case. The coach never
+deletes a file in the user's folder (brain-maintenance, the update guardrail), so a file made
+on the way would stay there.
 
 Make the file with the assistant's own document tools. This plugin carries no program that
-makes files. When the assistant has no way to make a file, give the resume and then the letter
-as text in copy blocks, and tell the user to paste both into one document, in that order, and
-save it as a PDF. Say plainly that you did not make the file.
+makes files. A tool that writes plain text files only is not a document tool. When the
+assistant can make a Word file and no PDF, and the form takes Word, make the Word file and say
+so in one line. When the assistant has no way to make the format the form calls for, give the resume
+and then the letter as text in copy blocks, and tell the user to paste both into one document,
+in that order, and save it as a PDF. Say plainly that you did not make the file. A form that
+takes neither PDF nor Word is the one case where a plain text file is the right file.
 
 **Write the text ready for the checklist.** The finished text already has the checklist's
 choices in it, so the file needs no clean-up pass afterwards: plain bullets, standard section

@@ -3,7 +3,7 @@
 ## The task text
 
 The scheduled run starts fresh each time and cannot see this conversation, so the text must
-stand alone. Fill the brackets from the user's positioning and their four answers. Put in
+stand alone. Fill the brackets from the user's positioning and their three answers. Put in
 nothing else from the Brain: no name, no employers, no facts about their career. Show it to
 the user in one copy block, in their language, before creating anything. The text, with its
 brackets, reads:
